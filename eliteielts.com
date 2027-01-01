@@ -1,2 +1,2 @@
 # elitezone.com
-Platform for IELTS learners 
+💎 ELITE IELTS ZONE — A premium online IELTS learning platform offering Reading, Listening, Writing, Speaking, Vocabulary, Mock Exams, Student Accounts and Personal Learning Dashboards. Learn. Practise. Achieve.
