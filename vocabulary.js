@@ -3,8 +3,9 @@ window.VOCAB_SETS = [];
 
 function createVocabSet(level, name, words) {
   return {
-    level,
-    name,
+    level: level,
+    name: name,
+    title: name,
     words: words.map(w => ({
       word: w[0],
       type: w[1],
@@ -13,8 +14,6 @@ function createVocabSet(level, name, words) {
       definition: w[4],
       example: w[5]
     }))
-  };
-}
 
 const beginnerSets = [
   {
