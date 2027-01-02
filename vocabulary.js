@@ -1387,4 +1387,68 @@ advancedSetsPart2.forEach(set => {
 });
 
 console.log("EIZ Advanced vocabulary: 100 words loaded.");
-Add Advanced vocabulary database - Part 2 (50 words)
+const advancedSetsPart3 = [
+  {
+    name: "Business, Leadership and Strategic Thinking",
+    words: [
+      ["Acumen", "noun", "Zehn; ishbilarmonlik qobiliyati", "Проницательность", "The ability to make good judgements in a particular field.", "Business acumen is essential for successful entrepreneurs."],
+      ["Acumen-driven", "adjective", "Zehn va tajribaga asoslangan", "Основанный на деловой проницательности", "Guided by practical understanding and sound judgement.", "Acumen-driven decisions can improve organisational performance."],
+      ["Strategic", "adjective", "Strategik", "Стратегический", "Relating to long-term aims and plans.", "Strategic planning helps organisations remain competitive."],
+      ["Strategy", "noun", "Strategiya", "Стратегия", "A plan designed to achieve a particular objective.", "The company developed a strategy for international expansion."],
+      ["Strategise", "verb", "Strategiya ishlab chiqmoq", "Разрабатывать стратегию", "To plan actions carefully to achieve a goal.", "Businesses must strategise before entering new markets."],
+      ["Visionary", "adjective/noun", "Uzoqni ko‘ra oladigan; ilg‘or fikrli", "Дальновидный; визионер", "Able to imagine and plan for future developments.", "Visionary leaders often introduce transformative ideas."],
+      ["Foresight", "noun", "Oldindan ko‘ra bilish", "Предусмотрительность", "The ability to anticipate future events or needs.", "Effective leadership requires considerable foresight."],
+      ["Pragmatic", "adjective", "Amaliy; pragmatik", "Прагматичный", "Focused on practical solutions rather than theory.", "The organisation adopted a pragmatic approach."],
+      ["Pragmatism", "noun", "Amaliy yondashuv; pragmatizm", "Прагматизм", "A practical approach to solving problems.", "Pragmatism can help managers handle uncertainty."],
+      ["Innovation", "noun", "Innovatsiya; yangilik", "Инновация", "The introduction of new ideas or methods.", "Innovation is central to long-term business growth."],
+      ["Innovative", "adjective", "Innovatsion; yangicha", "Инновационный", "Introducing original ideas or methods.", "The company developed an innovative business model."],
+      ["Disruptive", "adjective", "Mavjud tizimni tubdan o‘zgartiruvchi", "Подрывной; революционный", "Causing major changes to an established industry or system.", "Disruptive technology can transform entire industries."],
+      ["Disruption", "noun", "Keskin o‘zgarish; izdan chiqish", "Нарушение; преобразование", "A significant interruption or change to an existing system.", "Digital disruption has reshaped traditional retail."],
+      ["Entrepreneurial", "adjective", "Tadbirkorlikka oid", "Предпринимательский", "Showing initiative and willingness to develop business opportunities.", "Entrepreneurial thinking encourages creative problem-solving."],
+      ["Initiative", "noun", "Tashabbus", "Инициатива", "The ability to act independently and begin something.", "Employees are encouraged to demonstrate initiative."],
+      ["Proactive", "adjective", "Oldindan chora ko‘ruvchi", "Проактивный", "Taking action before problems occur.", "Proactive management can prevent serious difficulties."],
+      ["Proactivity", "noun", "Oldindan harakat qilish qobiliyati", "Проактивность", "The practice of anticipating and addressing future needs.", "Proactivity is valued in effective leadership."],
+      ["Delegation", "noun", "Vazifalarni topshirish", "Делегирование", "The process of assigning responsibilities to others.", "Effective delegation improves team efficiency."],
+      ["Delegate", "verb/noun", "Vazifa topshirmoq; vakil", "Делегировать; представитель", "To give responsibility or authority to another person.", "Managers should delegate tasks appropriately."],
+      ["Accountable", "adjective", "Hisobdor; javobgar", "Подотчётный; ответственный", "Responsible for actions and expected to explain them.", "Managers should remain accountable for their decisions."],
+      ["Transparent", "adjective", "Ochiq; shaffof", "Прозрачный", "Operating openly without hiding important information.", "Transparent communication builds employee trust."],
+      ["Transparency", "noun", "Ochiqlik; shaffoflik", "Прозрачность", "The quality of being open and clear.", "Financial transparency strengthens investor confidence."],
+      ["Stakeholder", "noun", "Manfaatdor tomon", "Заинтересованная сторона", "A person or group affected by an organisation's activities.", "Stakeholders should participate in major decisions."],
+      ["Shareholder", "noun", "Aksiyador", "Акционер", "A person who owns shares in a company.", "Shareholders expect responsible financial management."],
+      ["Merger", "noun", "Kompaniyalarning birlashuvi", "Слияние", "The combination of two organisations into one.", "The merger created a larger international business."],
+      ["Acquisition", "noun", "Sotib olish; kompaniyani qo‘lga kiritish", "Приобретение; поглощение", "The process of purchasing another company.", "The acquisition expanded the firm's international presence."],
+      ["Conglomerate", "noun", "Turli sohalardagi kompaniyalar guruhi", "Конгломерат", "A large company consisting of several different businesses.", "The conglomerate operates across multiple industries."],
+      ["Diversification", "noun", "Faoliyatni turli yo‘nalishlarga kengaytirish", "Диверсификация", "The process of developing a wider range of products or activities.", "Diversification can reduce business risk."],
+      ["Diversify", "verb", "Turli yo‘nalishlarga kengaytirmoq", "Диверсифицировать", "To develop a wider range of activities or products.", "The company plans to diversify its services."],
+      ["Scalability", "noun", "Kengayish imkoniyati", "Масштабируемость", "The ability to grow without losing efficiency.", "Scalability is important for technology businesses."],
+      ["Scalable", "adjective", "Kengaytirish mumkin bo‘lgan", "Масштабируемый", "Able to grow while maintaining performance.", "The platform offers a scalable business solution."],
+      ["Sustainability", "noun", "Barqarorlik", "Устойчивость", "The ability to continue over time without exhausting resources.", "Environmental sustainability is a business priority."],
+      ["Viability", "noun", "Hayotiylik; amalga oshirish imkoniyati", "Жизнеспособность", "The ability to work successfully or continue existing.", "The company assessed the viability of the proposal."],
+      ["Viable", "adjective", "Amalga oshirish mumkin bo‘lgan", "Жизнеспособный", "Capable of working successfully.", "The proposal offers a viable alternative."],
+      ["Feasibility", "noun", "Amalga oshirish imkoniyati", "Осуществимость", "The possibility of successfully carrying out a plan.", "The team conducted a feasibility study."],
+      ["Feasible", "adjective", "Amalga oshirish mumkin bo‘lgan", "Осуществимый", "Possible and practical to achieve.", "The deadline is ambitious but feasible."],
+      ["Optimisation", "noun", "Optimallashtirish", "Оптимизация", "The process of making something as effective as possible.", "Process optimisation reduced operating costs."],
+      ["Optimise", "verb", "Optimallashtirmoq", "Оптимизировать", "To make something as effective as possible.", "The company aims to optimise its resources."],
+      ["Efficiency", "noun", "Samaradorlik", "Эффективность", "The ability to achieve results without wasting resources.", "Operational efficiency can improve profitability."],
+      ["Inefficiency", "noun", "Samarasizlik", "Неэффективность", "The failure to achieve results without wasting resources.", "Administrative inefficiency can increase business costs."],
+      ["Bottleneck", "noun", "Jarayonni sekinlashtiruvchi to‘siq", "Узкое место", "A point that restricts the progress of a process.", "Limited staffing became a bottleneck in production."],
+      ["Overhead", "noun", "Umumiy operatsion xarajatlar", "Накладные расходы", "Regular costs of operating a business.", "The firm reduced its administrative overhead."],
+      ["Profitability", "noun", "Daromadlilik", "Рентабельность", "The ability of a business to generate profit.", "The new strategy improved profitability."],
+      ["Competitive advantage", "noun", "Raqobat ustunligi", "Конкурентное преимущество", "A quality that makes a business more successful than competitors.", "Customer service can provide a competitive advantage."],
+      ["Market penetration", "noun", "Bozorga chuqur kirib borish", "Проникновение на рынок", "The extent to which a product gains customers in a market.", "The firm increased market penetration through lower prices."],
+      ["Market saturation", "noun", "Bozorning to‘yinishi", "Насыщение рынка", "A situation where most potential customers already use a product.", "Market saturation can limit further growth."],
+      ["Brand equity", "noun", "Brendning bozordagi qiymati", "Капитал бренда", "The value a brand gains from public recognition and trust.", "Strong brand equity can increase customer loyalty."],
+      ["Brand loyalty", "noun", "Brendga sodiqlik", "Лояльность к бренду", "The tendency of customers to repeatedly choose a particular brand.", "Consistent quality helps develop brand loyalty."],
+      ["Corporate governance", "noun", "Korporativ boshqaruv", "Корпоративное управление", "The system used to direct and control a company.", "Good corporate governance promotes accountability."],
+      ["Succession planning", "noun", "Rahbarlar almashinuvini rejalashtirish", "Планирование преемственности", "Preparing people to take over important organisational roles.", "Succession planning protects long-term organisational stability."]
+    ]
+  }
+];
+
+advancedSetsPart3.forEach(set => {
+  window.VOCAB_SETS.push(
+    createVocabSet("Advanced", set.name, set.words)
+  );
+});
+
+console.log("EIZ Advanced vocabulary: 150 words loaded.");
