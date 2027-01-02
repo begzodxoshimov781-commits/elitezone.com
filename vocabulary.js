@@ -345,3 +345,69 @@ beginnerSetsPart5.forEach(set => {
 });
 
 console.log("EIZ Beginner vocabulary: 250 words loaded.");
+
+const beginnerSetsPart6 = [
+  {
+    name: "Time and Weather",
+    words: [
+      ["Time","noun","vaqt","время","The thing measured in hours, minutes and seconds.","Time is very valuable."],
+      ["Day","noun","kun","день","A period of 24 hours.","I study every day."],
+      ["Week","noun","hafta","неделя","A period of seven days.","I have an exam next week."],
+      ["Month","noun","oy","месяц","One of the twelve periods in a year.","January is the first month."],
+      ["Year","noun","yil","год","A period of twelve months.","I was born in 2009."],
+      ["Today","adverb/noun","bugun","сегодня","On this day.","Today is a busy day."],
+      ["Tomorrow","adverb/noun","ertaga","завтра","On the day after today.","We have a meeting tomorrow."],
+      ["Yesterday","adverb/noun","kecha","вчера","On the day before today.","Yesterday was cold."],
+      ["Weekend","noun","dam olish kunlari","выходные","Saturday and Sunday in many countries.","I play volleyball at the weekend."],
+      ["Weekday","noun","ish kuni","будний день","A day from Monday to Friday.","I go to school on weekdays."],
+      ["Monday","noun","dushanba","понедельник","The day after Sunday.","Our English lesson is on Monday."],
+      ["Tuesday","noun","seshanba","вторник","The day after Monday.","I have mathematics on Tuesday."],
+      ["Wednesday","noun","chorshanba","среда","The day after Tuesday.","Wednesday is a busy day."],
+      ["Thursday","noun","payshanba","четверг","The day after Wednesday.","We have a test on Thursday."],
+      ["Friday","noun","juma","пятница","The day after Thursday.","Friday is the last school day for me."],
+      ["Saturday","noun","shanba","суббота","The day after Friday.","I visit my grandparents on Saturday."],
+      ["Sunday","noun","yakshanba","воскресенье","The day after Saturday.","We relax on Sunday."],
+      ["January","noun","yanvar","январь","The first month of the year.","January is often cold."],
+      ["February","noun","fevral","февраль","The second month of the year.","February has fewer days than most months."],
+      ["March","noun","mart","март","The third month of the year.","Spring begins in March."],
+      ["April","noun","aprel","апрель","The fourth month of the year.","It often rains in April."],
+      ["May","noun","may","май","The fifth month of the year.","May is a pleasant month."],
+      ["June","noun","iyun","июнь","The sixth month of the year.","Summer starts in June."],
+      ["July","noun","iyul","июль","The seventh month of the year.","July can be very hot."],
+      ["August","noun","avgust","август","The eighth month of the year.","Many people travel in August."],
+      ["September","noun","sentabr","сентябрь","The ninth month of the year.","School often starts in September."],
+      ["October","noun","oktabr","октябрь","The tenth month of the year.","Leaves fall in October."],
+      ["November","noun","noyabr","ноябрь","The eleventh month of the year.","November can be rainy."],
+      ["December","noun","dekabr","декабрь","The twelfth month of the year.","December is the last month."],
+      ["Spring","noun","bahor","весна","The season between winter and summer.","Flowers grow in spring."],
+      ["Summer","noun","yoz","лето","The warmest season of the year.","We travel during summer."],
+      ["Autumn","noun","kuz","осень","The season between summer and winter.","The leaves change colour in autumn."],
+      ["Winter","noun","qish","зима","The coldest season of the year.","It sometimes snows in winter."],
+      ["Morning","noun","ertalab","утро","The early part of the day.","I read in the morning."],
+      ["Afternoon","noun","tushdan keyin","день, после полудня","The part of the day after midday.","I study in the afternoon."],
+      ["Evening","noun","kechqurun","вечер","The later part of the day.","We have dinner in the evening."],
+      ["Midnight","noun","yarim tun","полночь","Twelve o'clock at night.","The streets were quiet at midnight."],
+      ["Noon","noun","tush payti","полдень","Twelve o'clock in the daytime.","We eat lunch at noon."],
+      ["Early","adverb/adjective","erta","рано","Before the usual or expected time.","She arrived early."],
+      ["Late","adverb/adjective","kech","поздно","After the usual or expected time.","Don't be late for class."],
+      ["Soon","adverb","tez orada","скоро","In a short time.","The bus will arrive soon."],
+      ["Always","adverb","har doim","всегда","At every time or on every occasion.","I always brush my teeth."],
+      ["Usually","adverb","odatda","обычно","In most cases.","I usually walk to school."],
+      ["Sometimes","adverb","ba'zan","иногда","On some occasions.","Sometimes I read novels."],
+      ["Never","adverb","hech qachon","никогда","Not at any time.","I never miss my lessons."],
+      ["Weather","noun","ob-havo","погода","The condition of the atmosphere.","The weather is pleasant today."],
+      ["Sun","noun","quyosh","солнце","The star that gives Earth light and heat.","The sun is shining."],
+      ["Rain","noun/verb","yomg‘ir; yomg‘ir yog‘moq","дождь; идти о дожде","Water falling from clouds.","Heavy rain started in the evening."],
+      ["Snow","noun/verb","qor; qor yog‘moq","снег; идти о снеге","Soft white ice crystals falling from the sky.","Snow covered the streets."],
+      ["Wind","noun","shamol","ветер","Moving air.","The wind is strong today."]
+    ]
+  }
+];
+
+beginnerSetsPart6.forEach(set => {
+  window.VOCAB_SETS.push(
+    createVocabSet("Beginner", set.name, set.words)
+  );
+});
+
+console.log("EIZ Beginner vocabulary: 300 words loaded.");
