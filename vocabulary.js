@@ -477,3 +477,69 @@ beginnerSetsPart7.forEach(set => {
 });
 
 console.log("EIZ Beginner vocabulary: 350 words loaded.");
+
+const beginnerSetsPart8 = [
+  {
+    name: "Basic Adjectives",
+    words: [
+      ["Good","adjective","yaxshi","хороший","Having a positive quality.","She is a good student."],
+      ["Bad","adjective","yomon","плохой","Not good or pleasant.","The weather is bad today."],
+      ["Big","adjective","katta","большой","Large in size.","They live in a big house."],
+      ["Small","adjective","kichik","маленький","Little in size.","I have a small bag."],
+      ["Large","adjective","katta, keng","большой","Big in size or amount.","This is a large room."],
+      ["Long","adjective","uzun","длинный","Having great length.","The road is long."],
+      ["Short","adjective","qisqa, kalta","короткий","Not long in length or time.","The film was short."],
+      ["Tall","adjective","baland bo‘yli","высокий","Having greater than average height.","My brother is tall."],
+      ["Low","adjective","past","низкий","Not high.","The table is too low."],
+      ["High","adjective","baland","высокий","Far above the ground or usual level.","The mountain is very high."],
+      ["Old","adjective","eski, qari","старый","Having existed for a long time.","This is an old building."],
+      ["New","adjective","yangi","новый","Recently made or obtained.","I bought a new notebook."],
+      ["Young","adjective","yosh","молодой","Having lived for a short time.","The young boy is cheerful."],
+      ["Beautiful","adjective","chiroyli","красивый","Very attractive to look at.","Samarkand is a beautiful city."],
+      ["Ugly","adjective","xunuk","некрасивый","Unpleasant to look at.","The building looked ugly."],
+      ["Easy","adjective","oson","лёгкий","Not difficult to do or understand.","This question is easy."],
+      ["Difficult","adjective","qiyin","трудный","Not easy to do or understand.","The exam was difficult."],
+      ["Hard","adjective","qattiq, qiyin","твёрдый, трудный","Not soft or requiring much effort.","Learning a language takes hard work."],
+      ["Soft","adjective","yumshoq","мягкий","Easy to press or change in shape.","This pillow is soft."],
+      ["Hot","adjective","issiq","горячий","Having a high temperature.","The tea is hot."],
+      ["Cold","adjective","sovuq","холодный","Having a low temperature.","It is cold outside."],
+      ["Warm","adjective","iliq","тёплый","Having a comfortably high temperature.","The room is warm."],
+      ["Cool","adjective","salqin","прохладный","Slightly cold.","The evening air is cool."],
+      ["Fast","adjective/adverb","tez","быстрый","Moving or happening quickly.","That car is very fast."],
+      ["Slow","adjective","sekin","медленный","Moving or happening without speed.","The internet is slow today."],
+      ["Quick","adjective","tez, chaqqon","быстрый","Done or happening in a short time.","Let's have a quick break."],
+      ["Strong","adjective","kuchli","сильный","Having great physical or mental power.","She is a strong athlete."],
+      ["Weak","adjective","kuchsiz","слабый","Not strong.","The signal is weak."],
+      ["Rich","adjective","boy","богатый","Having a lot of money or valuable possessions.","The city has a rich history."],
+      ["Poor","adjective","kambag‘al","бедный","Having little money or resources.","The organisation helps poor families."],
+      ["Happy","adjective","xursand","счастливый","Feeling pleasure or joy.","I am happy to see you."],
+      ["Sad","adjective","xafa","грустный","Feeling unhappy.","He felt sad after the film."],
+      ["Angry","adjective","jahli chiqqan","злой","Feeling strong displeasure.","She was angry about the mistake."],
+      ["Tired","adjective","charchagan","уставший","Needing rest or sleep.","I feel tired after school."],
+      ["Busy","adjective","band","занятой","Having a lot of things to do.","My father is busy today."],
+      ["Free","adjective","bo‘sh, bepul","свободный, бесплатный","Not busy or not costing money.","Are you free this afternoon?"],
+      ["Interesting","adjective","qiziqarli","интересный","Making you want to know more.","The book is interesting."],
+      ["Boring","adjective","zerikarli","скучный","Not interesting or exciting.","The lesson was boring."],
+      ["Funny","adjective","kulgili","смешной","Making people laugh.","That story is funny."],
+      ["Kind","adjective","mehribon","добрый","Friendly and helpful.","Our neighbour is kind."],
+      ["Friendly","adjective","do‘stona","дружелюбный","Acting in a pleasant and welcoming way.","The people here are friendly."],
+      ["Polite","adjective","odobli","вежливый","Showing good manners and respect.","Be polite to other people."],
+      ["Rude","adjective","qo‘pol","грубый","Not showing respect or good manners.","It is rude to interrupt."],
+      ["Clever","adjective","aqlli","умный","Quick to learn and understand.","She is a clever student."],
+      ["Smart","adjective","aqlli","умный","Intelligent or well presented.","He is a smart young man."],
+      ["Careful","adjective","ehtiyotkor","осторожный","Taking care to avoid mistakes or danger.","Be careful when crossing the road."],
+      ["Important","adjective","muhim","важный","Having great value or meaning.","Education is important."],
+      ["Different","adjective","har xil, boshqacha","разный, другой","Not the same as something else.","We have different opinions."],
+      ["Same","adjective","bir xil","одинаковый","Not different.","We study at the same school."],
+      ["Ready","adjective","tayyor","готовый","Prepared for something.","I am ready for the lesson."]
+    ]
+  }
+];
+
+beginnerSetsPart8.forEach(set => {
+  window.VOCAB_SETS.push(
+    createVocabSet("Beginner", set.name, set.words)
+  );
+});
+
+console.log("EIZ Beginner vocabulary: 400 words loaded.");
