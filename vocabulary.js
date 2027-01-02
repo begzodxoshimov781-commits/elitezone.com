@@ -279,3 +279,69 @@ beginnerSetsPart4.forEach(set => {
 });
 
 console.log("EIZ Beginner vocabulary: 200 words loaded.");
+
+const beginnerSetsPart5 = [
+  {
+    name: "Travel and Transport",
+    words: [
+      ["Travel","verb/noun","sayohat qilmoq; sayohat","путешествовать; путешествие","To go from one place to another.","I love to travel with my family."],
+      ["Trip","noun","sayohat","поездка","A journey to a place and back.","We planned a trip to Bukhara."],
+      ["Journey","noun","safar","путешествие","The act of travelling from one place to another.","The journey took three hours."],
+      ["Tour","noun","sayohat, ekskursiya","тур, экскурсия","A visit to several places for pleasure or education.","We went on a city tour."],
+      ["Tourist","noun","sayyoh","турист","A person who visits places for pleasure.","Many tourists visit Samarkand."],
+      ["Airport","noun","aeroport","аэропорт","A place where aircraft take off and land.","We arrived at the airport early."],
+      ["Airplane","noun","samolyot","самолёт","A vehicle that flies through the air.","The airplane landed safely."],
+      ["Flight","noun","aviaqatnov, parvoz","рейс, полёт","A journey made by aircraft.","Our flight leaves at noon."],
+      ["Pilot","noun","uchuvchi","пилот","A person who flies an aircraft.","The pilot welcomed the passengers."],
+      ["Passenger","noun","yo‘lovchi","пассажир","A person travelling in a vehicle.","Every passenger needs a ticket."],
+      ["Train","noun","poyezd","поезд","A series of connected railway vehicles.","The train arrived on time."],
+      ["Railway","noun","temiryo‘l","железная дорога","A system of tracks used by trains.","The railway connects two cities."],
+      ["Station","noun","bekat, vokzal","станция, вокзал","A place where trains or buses stop.","Meet me at the station."],
+      ["Bus","noun","avtobus","автобус","A large vehicle that carries passengers.","I take the bus to school."],
+      ["Bus stop","noun","avtobus bekati","автобусная остановка","A place where people wait for buses.","The bus stop is nearby."],
+      ["Taxi","noun","taksi","такси","A car that carries passengers for payment.","We took a taxi home."],
+      ["Car","noun","mashina","машина","A road vehicle with four wheels.","My uncle bought a new car."],
+      ["Bicycle","noun","velosiped","велосипед","A vehicle with two wheels and pedals.","She rides her bicycle every morning."],
+      ["Motorcycle","noun","mototsikl","мотоцикл","A two-wheeled motor vehicle.","He travels by motorcycle."],
+      ["Boat","noun","qayiq","лодка","A small vehicle used on water.","They travelled across the lake by boat."],
+      ["Ship","noun","kema","корабль","A large vessel that travels on water.","The ship crossed the sea."],
+      ["Road","noun","yo‘l","дорога","A route for vehicles and people.","This road leads to the city."],
+      ["Street","noun","ko‘cha","улица","A public road in a town or city.","Our school is on this street."],
+      ["Bridge","noun","ko‘prik","мост","A structure built over a river or road.","The bridge is very old."],
+      ["Traffic","noun","transport harakati","дорожное движение","Vehicles moving along roads.","There is heavy traffic today."],
+      ["Traffic light","noun","svetofor","светофор","A signal that controls road traffic.","Stop when the traffic light is red."],
+      ["Map","noun","xarita","карта","A drawing showing places and locations.","I checked the map before leaving."],
+      ["Direction","noun","yo‘nalish","направление","The way in which someone or something moves.","Which direction should we take?"],
+      ["Address","noun","manzil","адрес","The details of where someone lives or a place is located.","Please write your address here."],
+      ["Ticket","noun","chipta","билет","A document that allows someone to travel or enter a place.","I bought a train ticket."],
+      ["Passport","noun","pasport","паспорт","An official document used for international travel.","Do not forget your passport."],
+      ["Suitcase","noun","chamadon","чемодан","A case used for carrying clothes when travelling.","My suitcase is full."],
+      ["Luggage","noun","bagaj, yuk","багаж","Bags and cases carried during a journey.","Our luggage is in the car."],
+      ["Hotel","noun","mehmonxona","отель","A place where travellers can stay.","We booked a hotel room."],
+      ["Room reservation","noun","xona band qilish","бронирование номера","An arrangement to keep a room for someone.","I made a room reservation online."],
+      ["Guide","noun","gid, yo‘lboshchi","гид","A person who shows visitors around a place.","Our guide explained the history."],
+      ["Museum","noun","muzey","музей","A place where historical or artistic objects are displayed.","We visited a history museum."],
+      ["Beach","noun","plyaj","пляж","An area of sand or stones beside water.","The beach was beautiful."],
+      ["Mountain","noun","tog‘","гора","A very high natural area of land.","We climbed a mountain."],
+      ["Village","noun","qishloq","деревня","A small community in the countryside.","My grandparents live in a village."],
+      ["City","noun","shahar","город","A large and important town.","Samarkand is a historic city."],
+      ["Country","noun","mamlakat","страна","A nation with its own government.","Uzbekistan is my country."],
+      ["Abroad","adverb","chet elda","за границей","In or to another country.","She wants to study abroad."],
+      ["Arrive","verb","yetib kelmoq","прибывать","To reach a place.","We arrive at school at eight."],
+      ["Depart","verb","jo‘nab ketmoq","отправляться","To leave a place.","The train will depart soon."],
+      ["Leave","verb","ketmoq","уходить","To go away from a place.","We leave home early."],
+      ["Visit","verb","tashrif buyurmoq","посещать","To go to see a person or place.","I want to visit London."],
+      ["Explore","verb","o‘rganmoq, kezib chiqmoq","исследовать","To travel around a place to learn about it.","We explored the old city."],
+      ["Lost","adjective","adashgan","потерявшийся","Unable to find the correct way.","We got lost in the city."],
+      ["Nearby","adverb/adjective","yaqin atrofda","поблизости","Not far away.","There is a shop nearby."]
+    ]
+  }
+];
+
+beginnerSetsPart5.forEach(set => {
+  window.VOCAB_SETS.push(
+    createVocabSet("Beginner", set.name, set.words)
+  );
+});
+
+console.log("EIZ Beginner vocabulary: 250 words loaded.");
