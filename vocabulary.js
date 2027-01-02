@@ -1062,3 +1062,68 @@ preAdvancedSetsPart7.forEach(set => {
 });
 
 console.log("EIZ Pre-Advanced vocabulary: 350 words loaded.");
+const preAdvancedSetsPart8 = [
+  {
+    name: "Travel and Globalisation",
+    words: [
+      ["Globalisation", "noun", "Globallashuv", "Глобализация", "The increasing connection between countries worldwide.", "Globalisation has transformed international trade."],
+      ["Global", "adjective", "Global; butun dunyoga oid", "Глобальный", "Relating to the whole world.", "Climate change is a global concern."],
+      ["International", "adjective", "Xalqaro", "Международный", "Involving two or more countries.", "International cooperation is essential."],
+      ["Domestic", "adjective", "Ichki; mamlakat ichidagi", "Внутренний", "Relating to one country rather than other countries.", "Domestic tourism supports local businesses."],
+      ["Overseas", "adjective/adverb", "Xorijdagi; xorijga", "Зарубежный; за границей", "In or to a foreign country.", "Many students pursue overseas education."],
+      ["Migration", "noun", "Migratsiya; ko‘chish", "Миграция", "The movement of people from one place to another.", "Migration can affect population growth."],
+      ["Migrate", "verb", "Ko‘chib o‘tmoq", "Мигрировать; переселяться", "To move to another region or country.", "Many families migrate for employment."],
+      ["Immigration", "noun", "Immigratsiya", "Иммиграция", "The process of entering another country to live there.", "Immigration contributes to cultural diversity."],
+      ["Emigration", "noun", "Emigratsiya", "Эмиграция", "The act of leaving one's country to live elsewhere.", "Emigration may affect a country's workforce."],
+      ["Immigrant", "noun", "Immigrant; ko‘chib kelgan shaxs", "Иммигрант", "A person who moves to another country to live.", "The city has welcomed many immigrants."],
+      ["Emigrant", "noun", "Emigrant; ko‘chib ketgan shaxs", "Эмигрант", "A person who leaves their country to live elsewhere.", "The emigrant settled in another country."],
+      ["Refugee", "noun", "Qochoq; qochqin", "Беженец", "A person forced to leave their country for safety.", "Refugees may need international assistance."],
+      ["Displacement", "noun", "Majburiy ko‘chish", "Перемещение; вынужденное переселение", "The forced movement of people from their homes.", "Conflict can cause large-scale displacement."],
+      ["Urbanisation", "noun", "Urbanizatsiya; shaharlashuv", "Урбанизация", "The growth of towns and cities.", "Urbanisation creates new economic opportunities."],
+      ["Infrastructure", "noun", "Infratuzilma", "Инфраструктура", "The basic systems and facilities of a country or area.", "Tourism depends on reliable infrastructure."],
+      ["Destination", "noun", "Manzil; sayohat joyi", "Место назначения", "A place that someone travels to.", "Samarkand is a popular tourist destination."],
+      ["Tourism", "noun", "Turizm", "Туризм", "Travel for leisure or business.", "Tourism provides income for local communities."],
+      ["Tourist attraction", "noun", "Sayyohlik maskani", "Туристическая достопримечательность", "A place that visitors are interested in seeing.", "The historic square is a major tourist attraction."],
+      ["Hospitality", "noun", "Mehmondo‘stlik", "Гостеприимство", "Friendly treatment of guests and visitors.", "Hospitality is an important part of tourism."],
+      ["Accommodation", "noun", "Turar joy", "Жильё; размещение", "A place where someone stays temporarily.", "Affordable accommodation attracts more visitors."],
+      ["Itinerary", "noun", "Sayohat rejasi", "Маршрут; план поездки", "A planned route or schedule for a journey.", "We prepared a detailed travel itinerary."],
+      ["Excursion", "noun", "Qisqa sayohat; ekskursiya", "Экскурсия", "A short journey made for pleasure or education.", "The students went on an excursion."],
+      ["Pilgrimage", "noun", "Ziyorat", "Паломничество", "A journey to a place of religious or personal importance.", "The city attracts visitors on pilgrimage."],
+      ["Landmark", "noun", "Mashhur tarixiy joy", "Достопримечательность; ориентир", "A well-known building or feature of a place.", "The monument is a famous local landmark."],
+      ["Heritage", "noun", "Madaniy meros", "Наследие", "Traditions and features passed down from previous generations.", "The country protects its cultural heritage."],
+      ["Cultural exchange", "noun", "Madaniy almashinuv", "Культурный обмен", "The sharing of traditions and ideas between cultures.", "Student programmes encourage cultural exchange."],
+      ["Cultural diversity", "noun", "Madaniy xilma-xillik", "Культурное разнообразие", "The presence of different cultures in one society.", "Cultural diversity can enrich communities."],
+      ["Multicultural", "adjective", "Ko‘p madaniyatli", "Мультикультурный", "Including people from different cultural backgrounds.", "London is a multicultural city."],
+      ["Integration", "noun", "Integratsiya; uyg‘unlashuv", "Интеграция", "The process of becoming part of a larger group or society.", "Successful integration requires mutual understanding."],
+      ["Integrate", "verb", "Birlashtirmoq; uyg‘unlashtirmoq", "Интегрировать; объединять", "To combine or become part of a group.", "Schools help newcomers integrate into society."],
+      ["Assimilation", "noun", "Madaniy singish", "Ассимиляция", "The process of adopting another group's culture.", "Assimilation can change traditional identities."],
+      ["Cross-cultural", "adjective", "Madaniyatlararo", "Межкультурный", "Involving different cultures.", "Cross-cultural communication requires sensitivity."],
+      ["Language barrier", "noun", "Til to‘sig‘i", "Языковой барьер", "A difficulty caused by not sharing a language.", "Language barriers can complicate international travel."],
+      ["Communication gap", "noun", "Aloqa uzilishi; tushunmovchilik", "Коммуникационный разрыв", "A lack of effective communication between people.", "A communication gap can cause misunderstandings."],
+      ["Expatriate", "noun/adjective", "Xorijda yashovchi shaxs", "Экспатриант", "A person living outside their native country.", "The expatriate community organised a cultural event."],
+      ["Nomadic", "adjective", "Ko‘chmanchi", "Кочевой", "Moving from place to place rather than living permanently in one location.", "Some communities maintain nomadic traditions."],
+      ["Rural", "adjective", "Qishloqqa oid", "Сельский", "Relating to the countryside.", "Rural areas may have fewer transport options."],
+      ["Metropolitan", "adjective", "Yirik shaharga oid", "Столичный; городской", "Relating to a large city and its surrounding areas.", "Metropolitan regions often attract investment."],
+      ["Transport network", "noun", "Transport tarmog‘i", "Транспортная сеть", "A system of connected transport routes.", "An efficient transport network supports tourism."],
+      ["Accessibility", "noun", "Qulay foydalanish imkoniyati", "Доступность", "How easy it is to reach or use something.", "Improved accessibility benefits travellers."],
+      ["Accessible", "adjective", "Foydalanish uchun qulay", "Доступный", "Easy to reach, enter or use.", "The museum is accessible by public transport."],
+      ["Sustainable tourism", "noun", "Barqaror turizm", "Устойчивый туризм", "Tourism that considers environmental and social impacts.", "Sustainable tourism protects natural resources."],
+      ["Ecotourism", "noun", "Ekoturizm", "Экологический туризм", "Tourism that focuses on nature and environmental responsibility.", "Ecotourism can support conservation projects."],
+      ["Overcrowding", "noun", "Haddan tashqari gavjumlik", "Переполненность", "The presence of too many people in one place.", "Overcrowding can damage popular destinations."],
+      ["Peak season", "noun", "Eng gavjum mavsum", "Пиковый сезон", "The period when travel demand is highest.", "Hotels are more expensive during peak season."],
+      ["Off-season", "noun", "Sayyohlik mavsumidan tashqari davr", "Несезон", "A period when fewer people travel to a destination.", "Travelling off-season can be more peaceful."],
+      ["Travel restrictions", "noun", "Sayohat cheklovlari", "Ограничения на поездки", "Rules that limit people's ability to travel.", "Travel restrictions affected international tourism."],
+      ["Visa requirement", "noun", "Viza talabi", "Визовое требование", "An official condition for entering a country.", "Travellers should check visa requirements in advance."],
+      ["Cross-border", "adjective", "Chegaralararo", "Трансграничный", "Taking place between different countries or regions.", "Cross-border trade supports regional development."],
+      ["Interconnected", "adjective", "O‘zaro bog‘langan", "Взаимосвязанный", "Connected with and affecting one another.", "Modern economies are highly interconnected."]
+    ]
+  }
+];
+
+preAdvancedSetsPart8.forEach(set => {
+  window.VOCAB_SETS.push(
+    createVocabSet("Pre-Advanced", set.name, set.words)
+  );
+});
+
+console.log("EIZ Pre-Advanced vocabulary: 400 words loaded.");
