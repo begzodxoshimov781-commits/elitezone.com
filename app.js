@@ -1318,3 +1318,27 @@ function initializeVocabularyLevels() {
 
   console.log("EIZ vocabulary levels successfully connected.");
 })();
+/* VOCABULARY LEVEL DATA CHECK */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+  const sets = window.VOCAB_SETS || [];
+
+  console.log("Vocabulary sets loaded:", sets.length);
+
+  console.log(
+    "Beginner:",
+    sets.filter(set => set.level === "Beginner").length
+  );
+
+  console.log(
+    "Pre-Advanced:",
+    sets.filter(set => set.level === "Pre-Advanced").length
+  );
+
+  console.log(
+    "Advanced:",
+    sets.filter(set => set.level === "Advanced").length
+  );
+
+});
