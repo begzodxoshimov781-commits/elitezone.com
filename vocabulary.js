@@ -933,3 +933,67 @@ preAdvancedSetsPart5.forEach(set => {
 });
 
 console.log("EIZ Pre-Advanced vocabulary: 250 words loaded.");
+const preAdvancedSetsPart6 = [
+  {
+    name: "Health, Medicine and Lifestyle",
+    words: [
+      ["Healthcare", "noun", "sog‘liqni saqlash", "здравоохранение", "The services provided to maintain or improve people's health.", "Access to healthcare should be affordable."],
+      ["Healthcare system", "noun", "sog‘liqni saqlash tizimi", "система здравоохранения", "The organisations and services responsible for medical care.", "The healthcare system needs more investment."],
+      ["Medical", "adjective", "tibbiy", "медицинский", "Related to medicine or the treatment of illness.", "She received medical assistance."],
+      ["Medical treatment", "noun", "tibbiy davolash", "медицинское лечение", "Care given to someone who is ill or injured.", "The patient received medical treatment."],
+      ["Diagnosis", "noun", "tashxis", "диагноз", "The identification of an illness or medical condition.", "An accurate diagnosis is important."],
+      ["Diagnose", "verb", "tashxis qo‘ymoq", "диагностировать", "To identify an illness or medical condition.", "Doctors diagnose illnesses using different tests."],
+      ["Symptom", "noun", "alomat", "симптом", "A sign that someone may have an illness.", "A headache can be a symptom of illness."],
+      ["Disease", "noun", "kasallik", "болезнь", "An illness that affects the body or mind.", "Some diseases can be prevented."],
+      ["Infection", "noun", "infeksiya", "инфекция", "An illness caused by harmful microorganisms.", "The infection required medical attention."],
+      ["Infectious", "adjective", "yuqumli", "инфекционный", "Able to spread from one person or organism to another.", "Some infectious diseases spread quickly."],
+      ["Chronic", "adjective", "surunkali", "хронический", "Continuing for a long time or frequently returning.", "Chronic conditions may require ongoing care."],
+      ["Acute", "adjective", "o‘tkir", "острый", "Severe or sudden in its development.", "The patient experienced acute pain."],
+      ["Prevention", "noun", "oldini olish", "профилактика", "The act of stopping something harmful from happening.", "Prevention is better than treatment."],
+      ["Preventive", "adjective", "profilaktik", "профилактический", "Intended to stop problems or illnesses before they occur.", "Preventive healthcare can improve quality of life."],
+      ["Vaccination", "noun", "emlash", "вакцинация", "The process of receiving a vaccine to help prevent disease.", "Vaccination protects communities."],
+      ["Immunity", "noun", "immunitet", "иммунитет", "The body's ability to resist particular diseases.", "Immunity helps protect the body."],
+      ["Immune system", "noun", "immun tizimi", "иммунная система", "The body's system for defending against illness.", "Sleep supports the immune system."],
+      ["Nutrition", "noun", "ovqatlanish", "питание", "The process of obtaining food needed for health and growth.", "Good nutrition supports development."],
+      ["Nutritional", "adjective", "oziqaviy", "питательный", "Related to the nutrients contained in food.", "The report examined nutritional value."],
+      ["Nutrient", "noun", "ozuqa moddasi", "питательное вещество", "A substance needed by the body to function and grow.", "Vegetables contain important nutrients."],
+      ["Balanced diet", "noun", "muvozanatli ovqatlanish", "сбалансированное питание", "Eating a variety of foods that provide necessary nutrients.", "A balanced diet supports general health."],
+      ["Physical activity", "noun", "jismoniy faollik", "физическая активность", "Movement that uses energy and involves the body.", "Regular physical activity benefits health."],
+      ["Sedentary", "adjective", "kamharakat", "малоподвижный", "Involving a lot of sitting and little physical activity.", "A sedentary lifestyle may affect health."],
+      ["Lifestyle", "noun", "turmush tarzi", "образ жизни", "The way a person lives and makes everyday choices.", "A healthy lifestyle includes sufficient rest."],
+      ["Well-being", "noun", "farovonlik", "благополучие", "The state of being healthy, comfortable and happy.", "Education can support students' well-being."],
+      ["Mental health", "noun", "ruhiy salomatlik", "психическое здоровье", "A person's emotional and psychological well-being.", "Mental health deserves attention."],
+      ["Physical health", "noun", "jismoniy salomatlik", "физическое здоровье", "The condition of a person's body.", "Physical health is influenced by daily habits."],
+      ["Stress", "noun", "stress", "стресс", "Mental or emotional pressure caused by difficult situations.", "Examinations can create stress."],
+      ["Stressful", "adjective", "stressli", "стрессовый", "Causing mental or emotional pressure.", "Moving to a new city can be stressful."],
+      ["Anxiety", "noun", "xavotir", "тревога", "A feeling of worry or nervousness.", "Uncertainty can increase anxiety."],
+      ["Wellness", "noun", "salomatlik va farovonlik", "здоровье и благополучие", "The general condition of being healthy.", "The school promotes student wellness."],
+      ["Fatigue", "noun", "charchoq", "усталость", "Extreme tiredness or lack of energy.", "Lack of sleep can cause fatigue."],
+      ["Exhaustion", "noun", "holdan toyish", "истощение", "A state of extreme physical or mental tiredness.", "Continuous work may lead to exhaustion."],
+      ["Recovery", "noun", "tiklanish", "восстановление", "The process of becoming healthy or strong again.", "Rest is important during recovery."],
+      ["Recover", "verb", "tiklanmoq", "восстанавливаться", "To return to a healthy or normal condition.", "Most patients recover with appropriate care."],
+      ["Therapy", "noun", "terapiya", "терапия", "Treatment intended to improve a person's health.", "The patient received physical therapy."],
+      ["Therapeutic", "adjective", "davolovchi", "терапевтический", "Helping to improve physical or mental health.", "Music can have therapeutic benefits."],
+      ["Medication", "noun", "dori", "лекарство", "A substance used to treat or prevent illness.", "The doctor explained the medication."],
+      ["Prescription", "noun", "retsept", "рецепт", "An official instruction from a medical professional for medicine.", "The pharmacy checked the prescription."],
+      ["Side effect", "noun", "nojo‘ya ta'sir", "побочный эффект", "An additional effect of a medicine or treatment.", "The doctor explained possible side effects."],
+      ["Dosage", "noun", "doza", "дозировка", "The amount of medicine that should be taken.", "Follow the dosage instructions provided."],
+      ["Clinical", "adjective", "klinik", "клинический", "Related to the observation and treatment of patients.", "The medicine underwent clinical testing."],
+      ["Clinical trial", "noun", "klinik sinov", "клиническое испытание", "A research study that tests medical treatments in people.", "The clinical trial involved several hospitals."],
+      ["Public health", "noun", "jamoat salomatligi", "общественное здоровье", "The protection and improvement of health across communities.", "Clean water is essential for public health."],
+      ["Life expectancy", "noun", "kutilayotgan umr davomiyligi", "ожидаемая продолжительность жизни", "The average number of years a person is expected to live.", "Life expectancy has increased in many countries."],
+      ["Mortality", "noun", "o‘lim darajasi", "смертность", "The occurrence or rate of death in a population.", "Researchers examined child mortality rates."],
+      ["Outbreak", "noun", "kasallik tarqalishi", "вспышка заболевания", "A sudden increase in cases of a disease.", "The outbreak required a public health response."],
+      ["Epidemic", "noun", "epidemiya", "эпидемия", "A disease spreading rapidly among people in a particular area.", "The epidemic affected several regions."],
+      ["Pandemic", "noun", "pandemiya", "пандемия", "A disease outbreak that spreads across many countries or continents.", "The pandemic affected global healthcare."]
+    ]
+  }
+];
+
+preAdvancedSetsPart6.forEach(set => {
+  window.VOCAB_SETS.push(
+    createVocabSet("Pre-Advanced", set.name, set.words)
+  );
+});
+
+console.log("EIZ Pre-Advanced vocabulary: 300 words loaded.");
