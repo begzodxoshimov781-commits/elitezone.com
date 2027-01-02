@@ -609,3 +609,68 @@ beginnerSetsPart9.forEach(set => {
 });
 
 console.log("EIZ Beginner vocabulary: 450 words loaded.");
+const beginnerSetsPart10 = [
+  {
+    name: "Places, Buildings and Nature",
+    words: [
+      ["Supermarket", "noun", "supermarket", "супермаркет", "A large shop selling food and household products.", "I buy food at the supermarket."],
+      ["Bakery", "noun", "nonvoyxona", "пекарня", "A place where bread and cakes are made or sold.", "There is a bakery near my school."],
+      ["Pharmacy", "noun", "dorixona", "аптека", "A shop where medicines are sold.", "She went to the pharmacy."],
+      ["Bank", "noun", "bank", "банк", "A place where people keep and manage money.", "My father went to the bank."],
+      ["Library", "noun", "kutubxona", "библиотека", "A place where people can read or borrow books.", "I study in the library."],
+      ["Museum", "noun", "muzey", "музей", "A building where historical or artistic objects are displayed.", "We visited a history museum."],
+      ["Cinema", "noun", "kinoteatr", "кинотеатр", "A place where films are shown.", "We watched a film at the cinema."],
+      ["Theatre", "noun", "teatr", "театр", "A place where plays are performed.", "The theatre is very beautiful."],
+      ["Stadium", "noun", "stadion", "стадион", "A large place where sports events happen.", "The football match is at the stadium."],
+      ["Playground", "noun", "bolalar maydonchasi", "детская площадка", "An outdoor area where children play.", "The children are in the playground."],
+      ["Office", "noun", "idora", "офис", "A place where people work at desks.", "My uncle works in an office."],
+      ["Factory", "noun", "zavod", "завод", "A building where products are made.", "The factory produces cars."],
+      ["Airport", "noun", "aeroport", "аэропорт", "A place where aircraft arrive and depart.", "We arrived at the airport early."],
+      ["Station", "noun", "bekat", "станция", "A place where trains or buses stop.", "The train station is nearby."],
+      ["Bridge", "noun", "ko‘prik", "мост", "A structure built over a river or road.", "We walked across the bridge."],
+      ["Square", "noun", "maydon", "площадь", "An open public area in a town or city.", "People meet in the main square."],
+      ["Village", "noun", "qishloq", "деревня", "A small community in the countryside.", "My grandparents live in a village."],
+      ["Capital", "noun", "poytaxt", "столица", "The main city of a country.", "Tashkent is the capital of Uzbekistan."],
+      ["Neighbourhood", "noun", "mahalla", "район", "An area where people live.", "Our neighbourhood is quiet."],
+      ["Address", "noun", "manzil", "адрес", "Information showing where someone lives or works.", "Please write your address."],
+      ["Entrance", "noun", "kirish joyi", "вход", "A place where people enter a building.", "The entrance is on the left."],
+      ["Exit", "noun", "chiqish joyi", "выход", "A place where people leave a building.", "Where is the nearest exit?"],
+      ["Corner", "noun", "burchak", "угол", "The place where two sides or streets meet.", "The shop is around the corner."],
+      ["Centre", "noun", "markaz", "центр", "The middle part of a place or area.", "The city centre is busy."],
+      ["Area", "noun", "hudud", "район", "A particular part of a place.", "This area is very peaceful."],
+      ["Building", "noun", "bino", "здание", "A structure with walls and a roof.", "That building is very tall."],
+      ["Apartment", "noun", "kvartira", "квартира", "A set of rooms where people live.", "They live in a small apartment."],
+      ["Floor", "noun", "qavat", "этаж", "A level of a building.", "Our classroom is on the second floor."],
+      ["Roof", "noun", "tom", "крыша", "The top covering of a building.", "The roof is covered with snow."],
+      ["Wall", "noun", "devor", "стена", "A vertical structure separating spaces.", "There is a picture on the wall."],
+      ["Garden", "noun", "bog‘", "сад", "An area where flowers, plants or vegetables grow.", "My mother has a beautiful garden."],
+      ["Field", "noun", "dala", "поле", "An open area of land, often used for farming.", "The children played in the field."],
+      ["Forest", "noun", "o‘rmon", "лес", "A large area covered with trees.", "Many animals live in the forest."],
+      ["River", "noun", "daryo", "река", "A natural flow of water.", "The river passes through the city."],
+      ["Lake", "noun", "ko‘l", "озеро", "A large area of water surrounded by land.", "We swam in the lake."],
+      ["Island", "noun", "orol", "остров", "An area of land surrounded by water.", "They visited a beautiful island."],
+      ["Desert", "noun", "cho‘l", "пустыня", "A very dry area with little rainfall.", "Camels can live in the desert."],
+      ["Mountain", "noun", "tog‘", "гора", "A very high natural area of land.", "We climbed the mountain."],
+      ["Hill", "noun", "tepalik", "холм", "A raised area of land smaller than a mountain.", "Their house is on a hill."],
+      ["Beach", "noun", "plyaj", "пляж", "An area of sand or small stones beside the sea.", "We spent the afternoon at the beach."],
+      ["Ocean", "noun", "okean", "океан", "A very large area of salt water.", "The ocean looks beautiful."],
+      ["Cave", "noun", "g‘or", "пещера", "A natural hole in the side of a hill or underground.", "The explorers entered the cave."],
+      ["Path", "noun", "so‘qmoq", "тропа", "A small way for walking.", "Follow this path through the garden."],
+      ["Ground", "noun", "yer", "земля", "The surface of the earth.", "The ground is wet."],
+      ["Stone", "noun", "tosh", "камень", "A small piece of rock.", "He picked up a stone."],
+      ["Wood", "noun", "yog‘och", "дерево", "The hard material that comes from trees.", "This table is made of wood."],
+      ["Plant", "noun", "o‘simlik", "растение", "A living thing that usually grows in soil.", "Water the plant every day."],
+      ["Leaf", "noun", "barg", "лист", "One of the flat green parts of a plant.", "A leaf fell from the tree."],
+      ["Insect", "noun", "hasharot", "насекомое", "A small animal with six legs.", "An insect landed on the flower."],
+      ["Wildlife", "noun", "yovvoyi tabiat", "дикая природа", "Animals and plants living naturally in an area.", "We should protect wildlife."]
+    ]
+  }
+];
+
+beginnerSetsPart10.forEach(set => {
+  window.VOCAB_SETS.push(
+    createVocabSet("Beginner", set.name, set.words)
+  );
+});
+
+console.log("EIZ Beginner vocabulary: 500 words loaded.");
