@@ -1,696 +1,978 @@
-
-
 <!DOCTYPE html>
 
 <html lang="en">
 
 <head>
 
-<meta charset="UTF-8">
+  <meta charset="UTF-8">
 
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<meta name="theme-color" content="#eaf5ec">
+  <meta name="theme-color" content="#174b32">
 
-<meta name="description" content="ELITE IELTS ZONE - Learn, practise and grow with premium IELTS learning resources.">
+  <meta name="description" content="ELITE IELTS ZONE — Your premium IELTS learning platform.">
 
-<title>ELITE IELTS ZONE 💎 | Learn Beyond Limits</title>
+  <title>ELITE IELTS ZONE | Premium IELTS Platform</title>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
 
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-<style>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 
-:root {
-
-  --green:#174b32;
-
-  --dark:#103923;
-
-  --emerald:#56a875;
-
-  --sage:#eaf5ec;
-
-  --pale:#f5faf5;
-
-  --white:#fff;
-
-  --text:#1b3024;
-
-  --muted:#708075;
-
-  --border:#e1ebe2;
-
-  --shadow:0 15px 45px rgba(23,75,50,.08);
-
-  --radius:22px;
-
-}
-
-*{box-sizing:border-box;margin:0;padding:0}
-
-html{scroll-behavior:smooth}
-
-body{font-family:'DM Sans',sans-serif;color:var(--text);background:white;line-height:1.65;overflow-x:hidden}
-
-a{text-decoration:none;color:inherit}
-
-button{font:inherit;cursor:pointer}
-
-.container{width:min(1160px,90%);margin:auto}
-
-section{scroll-margin-top:100px}
-
-.eyebrow{color:var(--emerald);text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:800}
-
-.section{padding:85px 0}
-
-.section-heading{font-family:Manrope,sans-serif;font-size:clamp(28px,4vw,42px);line-height:1.2;letter-spacing:-1.5px;color:var(--green);margin:12px 0}
-
-.section-description{max-width:600px;color:var(--muted)}
-
-.btn{display:inline-flex;justify-content:center;align-items:center;gap:9px;border-radius:12px;padding:13px 21px;font-weight:700;border:1px solid transparent;transition:.25s}
-
-.btn:hover{transform:translateY(-3px)}
-
-.btn-primary{background:var(--green);color:white;box-shadow:0 8px 20px rgba(23,75,50,.15)}
-
-.btn-primary:hover{background:var(--dark)}
-
-.btn-secondary{background:white;border-color:var(--border);color:var(--green)}
-
-.btn-secondary:hover{background:var(--sage)}
-
-.topbar{background:var(--green);color:white;text-align:center;padding:9px 15px;font-size:12px;letter-spacing:.4px}
-
-.topbar span{color:#bce7c9;font-weight:800}
-
-header{background:rgba(255,255,255,.95);position:sticky;top:0;z-index:100;border-bottom:1px solid var(--border);backdrop-filter:blur(15px)}
-
-.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:25px}
-
-.brand{display:flex;align-items:center;gap:10px}
-
-.brand-icon{width:43px;height:43px;border-radius:13px;display:grid;place-items:center;background:var(--sage);font-size:23px}
-
-.brand-name{font-family:Manrope,sans-serif;font-size:15px;font-weight:800;color:var(--green);line-height:1.2}
-
-.brand-sub{font-size:10px;letter-spacing:1.5px;color:var(--muted);font-weight:700}
-
-.nav-links{display:flex;align-items:center;gap:25px}
-
-.nav-links a{color:#56685c;font-size:13px;font-weight:700;transition:.2s}
-
-.nav-links a:hover{color:var(--emerald)}
-
-.menu-button{display:none;border:1px solid var(--border);background:var(--sage);color:var(--green);border-radius:10px;padding:9px 12px;font-size:20px}
-
-.hero{background:radial-gradient(circle at 85% 15%,rgba(86,168,117,.13),transparent 30%),linear-gradient(135deg,#f5faf5,#eaf5ec);padding:95px 0 85px;overflow:hidden}
-
-.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:60px}
-
-.hero h1{font-family:Manrope,sans-serif;color:var(--green);font-size:clamp(42px,6.2vw,72px);line-height:1.08;letter-spacing:-3.5px;margin:18px 0}
-
-.hero h1 span{color:var(--emerald)}
-
-.hero-copy{max-width:520px;color:#64776a;font-size:16px;margin-bottom:27px}
-
-.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
-
-.hero-note{display:flex;gap:10px;align-items:center;margin-top:30px;color:var(--muted);font-size:12px}
-
-.hero-note strong{color:var(--green)}
-
-.hero-visual{min-height:390px;border-radius:30px;background:var(--green);padding:25px;color:white;position:relative;box-shadow:0 25px 60px rgba(23,75,50,.2);overflow:hidden}
-
-.hero-visual:before{content:"";position:absolute;width:250px;height:250px;background:rgba(255,255,255,.07);border-radius:50%;top:-100px;right:-70px}
-
-.visual-label{font-size:11px;letter-spacing:2px;color:#c4e5ce;font-weight:800}
-
-.visual-title{font-family:Manrope,sans-serif;font-size:29px;line-height:1.25;margin:15px 0 25px}
-
-.visual-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.15);border-radius:16px;padding:16px;margin-top:12px}
-
-.visual-card strong{display:block;font-size:15px}
-
-.visual-card small{color:#c7dfce;font-size:12px}
-
-.visual-diamond{position:absolute;right:25px;bottom:12px;font-size:90px;opacity:.17}
-
-.section-top{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:35px}
-
-.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}
-
-.learning-card{border:1px solid var(--border);border-radius:var(--radius);padding:24px 19px;background:white;transition:.25s}
-
-.learning-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#b8d9c1}
-
-.card-icon{width:48px;height:48px;background:var(--sage);display:grid;place-items:center;border-radius:14px;font-size:23px;margin-bottom:20px}
-
-.learning-card h3{color:var(--green);font-family:Manrope,sans-serif;font-size:17px;margin-bottom:7px}
-
-.learning-card p{font-size:13px;color:var(--muted);min-height:62px}
-
-.card-link{display:inline-block;color:var(--emerald);font-size:13px;font-weight:800;margin-top:15px}
-
-.challenge-section{background:var(--pale)}
-
-.challenge-box{background:var(--green);border-radius:28px;padding:42px;color:white;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;overflow:hidden}
-
-.challenge-box h2{font-family:Manrope,sans-serif;font-size:clamp(28px,4vw,42px);line-height:1.2;margin:12px 0}
-
-.challenge-box p{color:#d1e5d7;max-width:500px}
-
-.challenge-box .btn{background:white;color:var(--green);margin-top:22px}
-
-.challenge-stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-
-.challenge-stat{padding:20px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.14);border-radius:16px}
-
-.challenge-stat strong{font-family:Manrope,sans-serif;font-size:25px;display:block}
-
-.challenge-stat small{color:#c5dfcd}
-
-.word-card{border:1px solid var(--border);background:linear-gradient(130deg,#f5faf5,#fff);border-radius:25px;padding:35px;max-width:760px;box-shadow:var(--shadow)}
-
-.word{font-family:Manrope,sans-serif;font-size:38px;color:var(--green);font-weight:800;margin:10px 0}
-
-.word-type{color:var(--emerald);font-size:13px;font-weight:800}
-
-.word-example{background:var(--sage);border-left:3px solid var(--emerald);padding:15px;border-radius:8px;color:#526b59;margin-top:18px}
-
-.article-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-
-.article-card{border:1px solid var(--border);border-radius:20px;overflow:hidden;background:white;transition:.25s}
-
-.article-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
-
-.article-image{height:165px;background:var(--sage);display:grid;place-items:center;font-size:55px}
-
-.article-body{padding:21px}
-
-.article-category{color:var(--emerald);font-size:11px;text-transform:uppercase;font-weight:800;letter-spacing:1px}
-
-.article-body h3{font-family:Manrope,sans-serif;color:var(--green);margin:9px 0;font-size:17px;line-height:1.4}
-
-.article-body p{color:var(--muted);font-size:13px}
-
-.community{background:var(--sage);text-align:center;padding:75px 20px}
-
-.community h2{font-family:Manrope,sans-serif;color:var(--green);font-size:clamp(29px,4vw,43px);margin:12px 0}
-
-.community p{color:var(--muted);max-width:580px;margin:0 auto 25px}
-
-.faq-list{max-width:760px;margin:auto}
-
-.faq-item{border-bottom:1px solid var(--border);padding:19px 0}
-
-.faq-question{border:0;background:transparent;width:100%;text-align:left;display:flex;justify-content:space-between;gap:15px;font-weight:700;color:var(--green);font-size:15px}
-
-.faq-answer{display:none;color:var(--muted);font-size:14px;padding-top:13px}
-
-.faq-item.open .faq-answer{display:block}
-
-.faq-item.open .faq-symbol{transform:rotate(45deg)}
-
-footer{background:#103923;color:white;padding:55px 0 22px}
-
-.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:35px}
-
-footer h3{font-family:Manrope,sans-serif;margin-bottom:15px}
-
-footer p,footer a{color:#c3d8c9;font-size:13px}
-
-footer a{display:block;margin:8px 0}
-
-footer a:hover{color:white}
-
-.footer-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:35px;padding-top:20px;color:#b7cbbb;font-size:12px;display:flex;justify-content:space-between;gap:10px}
-
-.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
-
-.reveal.visible{opacity:1;transform:translateY(0)}
-
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
-
-@media(max-width:900px){
-
-.nav-links{gap:13px}
-
-.nav-links a{font-size:11px}
-
-.grid-4{grid-template-columns:repeat(2,1fr)}
-
-.hero-grid{gap:30px}
-
-}
-
-@media(max-width:650px){
-
-.nav{min-height:68px}
-
-.menu-button{display:block}
-
-.nav-links{display:none;position:absolute;top:68px;left:0;width:100%;background:white;padding:20px 5%;border-bottom:1px solid var(--border);flex-direction:column;align-items:flex-start;gap:17px}
-
-.nav-links.show{display:flex}
-
-.nav-links a{font-size:14px}
-
-.hero{padding:65px 0}
-
-.hero-grid{grid-template-columns:1fr}
-
-.hero h1{letter-spacing:-2px}
-
-.hero-visual{min-height:330px}
-
-.section{padding:62px 0}
-
-.section-top{display:block}
-
-.grid-4{gap:11px}
-
-.learning-card{padding:17px 13px}
-
-.learning-card p{min-height:90px}
-
-.challenge-box{grid-template-columns:1fr;padding:27px}
-
-.challenge-stats{grid-template-columns:1fr 1fr}
-
-.challenge-stat{padding:13px}
-
-.article-grid{grid-template-columns:1fr}
-
-.article-image{height:130px}
-
-.word-card{padding:24px}
-
-.footer-grid{grid-template-columns:1fr;gap:25px}
-
-.footer-bottom{flex-direction:column}
-
-}
-
-</style>
+  <link rel="stylesheet" href="style.css">
 
 </head>
 
 <body>
 
-<div class="topbar">
+  <!-- MOBILE HEADER -->
 
-💎 WELCOME TO <span>ELITE IELTS ZONE</span> — LEARN BEYOND LIMITS
+  <header class="mobile-header">
 
-</div>
+    <button class="menu-button" id="mobileMenu" aria-label="Open navigation">
 
-<header>
+      ☰
 
-<div class="container nav">
+    </button>
 
-<a class="brand" href="#home">
+    <a href="#" class="brand">
 
-<div class="brand-icon">💎</div>
+      <span class="brand-icon">💎</span>
 
-<div>
+      <span>ELITE IELTS ZONE</span>
 
-<div class="brand-name">ELITE IELTS ZONE</div>
+    </a>
 
-<div class="brand-sub">LEARN • PRACTISE • GROW</div>
+  </header>
 
-</div>
+  <!-- MOBILE OVERLAY -->
 
-</a>
+  <div class="mobile-overlay" id="mobileOverlay"></div>
 
-<button class="menu-button" id="menuButton" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  <!-- MAIN LAYOUT -->
 
-<nav class="nav-links" id="navLinks">
+  <div class="app-layout">
 
-<a href="#home">Home</a>
+    <!-- MAIN CONTENT -->
 
-<a href="#learning">Learning</a>
+    <main class="main-content">
 
-<a href="#challenge">Challenges</a>
+      <!-- TOP BAR -->
 
-<a href="#vocabulary">Vocabulary</a>
+      <div class="topbar">
 
-<a href="#articles">Articles</a>
+        <div>
 
-<a href="#community">Community</a>
+          <p class="breadcrumb">ELITE IELTS ZONE / <span id="currentCrumb">HOME</span></p>
 
-</nav>
+          <h1 class="topbar-title">Your IELTS journey starts here.</h1>
 
-</div>
+        </div>
 
-</header>
+        <a href="https://t.me/Elite_ielts_zone" target="_blank" rel="noopener noreferrer" class="telegram-top">
 
-<main>
+          Join Telegram ↗
 
-<section class="hero" id="home">
+        </a>
 
-<div class="container hero-grid">
+      </div>
 
-<div class="reveal">
+      <!-- HOME PAGE -->
 
-<div class="eyebrow">YOUR IELTS JOURNEY STARTS HERE</div>
+      <section class="page active" id="homePage">
 
-<h1>Learn beyond<br>your <span>limits.</span></h1>
+        <div class="hero">
 
-<p class="hero-copy">Welcome to ELITE IELTS ZONE — a learning community dedicated to helping ambitious learners improve their English through practice, consistency and meaningful resources.</p>
+          <div class="hero-content">
 
-<div class="hero-actions">
+            <span class="eyebrow">YOUR FUTURE. YOUR ENGLISH. YOUR SUCCESS.</span>
 
-<a href="#learning" class="btn btn-primary">Explore learning →</a>
+            <h2>
 
-<a href="#challenge" class="btn btn-secondary">Discover challenges</a>
+              Go beyond<br>
 
-</div>
+              <span>your limits.</span>
 
-<div class="hero-note">💎 <span>Learn consistently. <strong>Progress confidently.</strong></span></div>
+            </h2>
 
-</div>
+            <p>
 
-<div class="hero-visual reveal">
+              Welcome to ELITE IELTS ZONE — a learning environment
 
-<div class="visual-label">ELITE LEARNING EXPERIENCE</div>
+              designed to help you improve your English, strengthen
 
-<div class="visual-title">Small steps.<br>Meaningful progress.</div>
+              your IELTS skills and achieve your goals.
 
-<div class="visual-card"><strong>📖 Reading Practice</strong><small>Explore ideas and develop comprehension.</small></div>
+            </p>
 
-<div class="visual-card"><strong>🎧 Listening Practice</strong><small>Train your ears and improve understanding.</small></div>
+            <div class="hero-actions">
 
-<div class="visual-card"><strong>✍️ Writing & Speaking</strong><small>Express your ideas with confidence.</small></div>
+              <button class="primary-button" data-go="practice">
 
-<div class="visual-diamond">💎</div>
+                Start learning →
 
-</div>
+              </button>
 
-</div>
+              <a href="https://t.me/Elite_ielts_zone" target="_blank" rel="noopener noreferrer" class="secondary-button">
 
-</section>
+                Join our community
 
-<section class="section" id="learning">
+              </a>
 
-<div class="container">
+            </div>
 
-<div class="section-top reveal">
+          </div>
 
-<div>
+          <div class="hero-visual">
 
-<div class="eyebrow">BUILD YOUR SKILLS</div>
+            <div class="hero-circle">
 
-<h2 class="section-heading">Your learning starts here.</h2>
+              <span class="diamond">💎</span>
 
-<p class="section-description">Develop every essential English skill with focused practice and useful learning resources.</p>
+              <span class="circle-text">ELITE<br>IELTS<br>ZONE</span>
 
-</div>
+            </div>
 
-</div>
+            <div class="floating-card">
 
-<div class="grid-4">
+              <span>YOUR DAILY PROGRESS</span>
 
-<a href="#articles" class="learning-card reveal"><div class="card-icon">📖</div><h3>Reading</h3><p>Explore articles, practise comprehension and expand your vocabulary.</p><span class="card-link">Explore reading →</span></a>
+              <strong>Keep going!</strong>
 
-<a href="#challenge" class="learning-card reveal"><div class="card-icon">🎧</div><h3>Listening</h3><p>Improve your listening comprehension through regular practice.</p><span class="card-link">Explore listening →</span></a>
+              <small>Every step counts.</small>
 
-<a href="#articles" class="learning-card reveal"><div class="card-icon">✍️</div><h3>Writing</h3><p>Develop structured writing and communicate your ideas clearly.</p><span class="card-link">Explore writing →</span></a>
+            </div>
 
-<a href="#community" class="learning-card reveal"><div class="card-icon">🎙️</div><h3>Speaking</h3><p>Build fluency and become more confident expressing your thoughts.</p><span class="card-link">Explore speaking →</span></a>
+          </div>
 
-</div>
+        </div>
 
-</div>
+        <!-- QUICK STATS -->
 
-</section>
+        <div class="stats-grid">
 
-<section class="section challenge-section" id="challenge">
+          <div class="stat-card">
 
-<div class="container">
+            <span class="stat-icon">📚</span>
 
-<div class="challenge-box reveal">
+            <div>
 
-<div>
+              <strong>10</strong>
 
-<div class="eyebrow" style="color:#bce7c9">CONSISTENCY IS KEY</div>
+              <p>Vocabulary sets</p>
 
-<h2>20 days of learning.<br>A stronger routine.</h2>
+            </div>
 
-<p>Challenge yourself to practise Reading and Listening regularly. Take one step every day and build a consistent learning habit.</p>
+          </div>
 
-<a href="#community" class="btn">Join the learning community →</a>
+          <div class="stat-card">
 
-</div>
+            <span class="stat-icon">🧠</span>
 
-<div class="challenge-stats">
+            <div>
 
-<div class="challenge-stat"><strong>20</strong><small>Days of practice</small></div>
+              <strong>70</strong>
 
-<div class="challenge-stat"><strong>02</strong><small>Core skills</small></div>
+              <p>Vocabulary words</p>
 
-<div class="challenge-stat"><strong>Daily</strong><small>Consistency</small></div>
+            </div>
 
-<div class="challenge-stat"><strong>Grow</strong><small>Keep improving</small></div>
+          </div>
 
-</div>
+          <div class="stat-card">
 
-</div>
+            <span class="stat-icon">🎯</span>
 
-</div>
+            <div>
 
-</section>
+              <strong>8</strong>
 
-<section class="section" id="vocabulary">
+              <p>Learning sections</p>
 
-<div class="container">
+            </div>
 
-<div class="eyebrow">EXPAND YOUR VOCABULARY</div>
+          </div>
 
-<h2 class="section-heading">Word of the day.</h2>
+          <div class="stat-card">
 
-<p class="section-description">Learn useful academic vocabulary and understand how to use it naturally.</p>
+            <span class="stat-icon">🚀</span>
 
-<div class="word-card reveal" style="margin-top:30px">
+            <div>
 
-<div class="eyebrow">TODAY'S WORD</div>
+              <strong>∞</strong>
 
-<div class="word">Meticulous</div>
+              <p>Room to improve</p>
 
-<div class="word-type">Adjective</div>
+            </div>
 
-<p><strong>Definition:</strong> Showing great attention to detail and being very careful about doing something correctly.</p>
+          </div>
 
-<div class="word-example"><strong>Example:</strong><br>"She was meticulous in her preparation for the IELTS examination."</div>
+        </div>
 
-</div>
+        <!-- LEARNING AREAS -->
 
-</div>
+        <div class="section-heading">
 
-</section>
+          <div>
 
-<section class="section challenge-section" id="articles">
+            <span class="eyebrow">EXPLORE THE PLATFORM</span>
 
-<div class="container">
+            <h2>Your learning space</h2>
 
-<div class="eyebrow">KNOWLEDGE IS POWER</div>
+          </div>
 
-<h2 class="section-heading">Explore our learning resources.</h2>
+          <button class="text-button" data-go="practice">View all →</button>
 
-<p class="section-description">Discover different topics, improve your English and challenge your understanding.</p>
+        </div>
 
-<div class="article-grid" style="margin-top:30px">
+        <div class="learning-grid">
 
-<article class="article-card reveal"><div class="article-image">🌍</div><div class="article-body"><div class="article-category">Reading</div><h3>Understanding the world around us</h3><p>Explore interesting ideas and develop your reading skills.</p></div></article>
+          <button class="learning-card" data-go="listening">
 
-<article class="article-card reveal"><div class="article-image">🧠</div><div class="article-body"><div class="article-category">Vocabulary</div><h3>Building a stronger vocabulary</h3><p>Discover how academic vocabulary improves communication.</p></div></article>
+            <span class="learning-icon">🎧</span>
 
-<article class="article-card reveal"><div class="article-image">🎓</div><div class="article-body"><div class="article-category">IELTS Preparation</div><h3>Preparing with purpose</h3><p>Learn the importance of practice and effective preparation.</p></div></article>
+            <h3>Listening</h3>
 
-</div>
+            <p>Improve your listening skills and accuracy.</p>
 
-</div>
+            <span class="card-arrow">Explore →</span>
 
-</section>
+          </button>
 
-<section class="community" id="community">
+          <button class="learning-card" data-go="reading">
 
-<div class="container reveal">
+            <span class="learning-icon">📖</span>
 
-<div class="eyebrow">BE PART OF SOMETHING GREATER</div>
+            <h3>Reading</h3>
 
-<h2>Learning is better together.</h2>
+            <p>Build comprehension and reading strategies.</p>
 
-<p>Join a community of learners who believe in consistency, self-development and continuous improvement.</p>
+            <span class="card-arrow">Explore →</span>
 
-<a href="https://t.me/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Join our Telegram community →</a>
+          </button>
 
-</div>
+          <button class="learning-card" data-go="writing">
 
-</section>
+            <span class="learning-icon">✍️</span>
 
-<section class="section">
+            <h3>Writing</h3>
 
-<div class="container">
+            <p>Develop your academic writing skills.</p>
 
-<div class="eyebrow" style="text-align:center">QUESTIONS?</div>
+            <span class="card-arrow">Explore →</span>
 
-<h2 class="section-heading" style="text-align:center">Frequently asked questions.</h2>
+          </button>
 
-<div class="faq-list" style="margin-top:25px">
+          <button class="learning-card" data-go="speaking">
 
-<div class="faq-item">
+            <span class="learning-icon">🎙️</span>
 
-<button class="faq-question" aria-expanded="false">What is ELITE IELTS ZONE?<span class="faq-symbol">＋</span></button>
+            <h3>Speaking</h3>
 
-<div class="faq-answer">ELITE IELTS ZONE is an educational platform focused on English learning, IELTS practice, vocabulary and learning challenges.</div>
+            <p>Practise expressing your ideas confidently.</p>
 
-</div>
+            <span class="card-arrow">Explore →</span>
 
-<div class="faq-item">
+          </button>
 
-<button class="faq-question" aria-expanded="false">What skills can I practise?<span class="faq-symbol">＋</span></button>
+          <button class="learning-card" data-go="vocabulary">
 
-<div class="faq-answer">You can explore Reading, Listening, Writing and Speaking resources, alongside vocabulary activities.</div>
+            <span class="learning-icon">🧩</span>
 
-</div>
+            <h3>Vocabulary</h3>
 
-<div class="faq-item">
+            <p>Learn useful words, meanings and examples.</p>
 
-<button class="faq-question" aria-expanded="false">How can I participate in challenges?<span class="faq-symbol">＋</span></button>
+            <span class="card-arrow">Explore →</span>
 
-<div class="faq-answer">Follow our community announcements to learn about current challenges and participation instructions.</div>
+          </button>
 
-</div>
+          <button class="learning-card" data-go="results">
 
-</div>
+            <span class="learning-icon">📊</span>
 
-</div>
+            <h3>My results</h3>
 
-</section>
+            <p>Review your practice quiz performance.</p>
 
-</main>
+            <span class="card-arrow">Explore →</span>
 
-<footer>
+          </button>
 
-<div class="container">
+        </div>
 
-<div class="footer-grid">
+        <!-- COMMUNITY BANNER -->
 
-<div>
+        <div class="community-banner">
 
-<h3>💎 ELITE IELTS ZONE</h3>
+          <div>
 
-<p>A learning community dedicated to English improvement, IELTS preparation and continuous personal development.</p>
+            <span class="eyebrow">LEARN TOGETHER</span>
 
-</div>
+            <h2>Be part of our community.</h2>
 
-<div>
+            <p>Get access to learning materials, challenges, updates and more.</p>
 
-<h3>Explore</h3>
+          </div>
 
-<a href="#home">Home</a>
+          <a href="https://t.me/Elite_ielts_zone" target="_blank" rel="noopener noreferrer" class="primary-button">
 
-<a href="#learning">Learning</a>
+            Join ELITE IELTS ZONE ↗
 
-<a href="#challenge">Challenges</a>
+          </a>
 
-<a href="#vocabulary">Vocabulary</a>
+        </div>
 
-</div>
+      </section>
 
-<div>
+      <!-- PRACTICE PAGE -->
 
-<h3>Discover</h3>
+      <section class="page" id="practicePage">
 
-<a href="#articles">Articles</a>
+        <div class="page-intro">
 
-<a href="#community">Community</a>
+          <span class="eyebrow">YOUR TRAINING CENTRE</span>
 
-<a href="#community">Contact</a>
+          <h2>Practice makes progress.</h2>
 
-</div>
+          <p>Choose a skill and start developing your English.</p>
 
-</div>
+        </div>
 
-<div class="footer-bottom">
+        <div class="practice-grid">
 
-<span>© <span id="year"></span> ELITE IELTS ZONE. All rights reserved.</span>
+          <button class="practice-card" data-go="listening">
 
-<span>Learn • Practise • Grow 💎</span>
+            <span class="practice-number">01</span>
 
-</div>
+            <span class="learning-icon">🎧</span>
 
-</div>
+            <h3>Listening practice</h3>
 
-</footer>
+            <p>Train your listening comprehension and attention to detail.</p>
 
-<script>
+            <span class="card-arrow">Start →</span>
 
-const menuButton = document.getElementById('menuButton');
+          </button>
 
-const navLinks = document.getElementById('navLinks');
+          <button class="practice-card" data-go="reading">
 
-menuButton.addEventListener('click', () => {
+            <span class="practice-number">02</span>
 
-  const isOpen = navLinks.classList.toggle('show');
+            <span class="learning-icon">📖</span>
 
-  menuButton.setAttribute('aria-expanded', String(isOpen));
+            <h3>Reading practice</h3>
 
-});
+            <p>Work on understanding texts and answering questions.</p>
 
-navLinks.querySelectorAll('a').forEach(link => {
+            <span class="card-arrow">Start →</span>
 
-  link.addEventListener('click', () => {
+          </button>
 
-    navLinks.classList.remove('show');
+          <button class="practice-card" data-go="writing">
 
-    menuButton.setAttribute('aria-expanded', 'false');
+            <span class="practice-number">03</span>
 
-  });
+            <span class="learning-icon">✍️</span>
 
-});
+            <h3>Writing practice</h3>
 
-document.querySelectorAll('.faq-question').forEach(button => {
+            <p>Explore IELTS writing tasks and develop your responses.</p>
 
-  button.addEventListener('click', () => {
+            <span class="card-arrow">Start →</span>
 
-    const item = button.closest('.faq-item');
+          </button>
 
-    const isOpen = item.classList.toggle('open');
+          <button class="practice-card" data-go="speaking">
 
-    button.setAttribute('aria-expanded', String(isOpen));
+            <span class="practice-number">04</span>
 
-  });
+            <span class="learning-icon">🎙️</span>
 
-});
+            <h3>Speaking practice</h3>
 
-document.getElementById('year').textContent = new Date().getFullYear();
+            <p>Practise answering questions and organising your ideas.</p>
 
-const observer = new IntersectionObserver(entries => {
+            <span class="card-arrow">Start →</span>
 
-  entries.forEach(entry => {
+          </button>
 
-    if (entry.isIntersecting) {
+          <button class="practice-card" data-go="vocabulary">
 
-      entry.target.classList.add('visible');
+            <span class="practice-number">05</span>
 
-      observer.unobserve(entry.target);
+            <span class="learning-icon">🧠</span>
 
-    }
+            <h3>Vocabulary academy</h3>
 
-  });
+            <p>Learn and test your knowledge of useful vocabulary.</p>
 
-}, {threshold:0.12});
+            <span class="card-arrow">Start →</span>
 
-document.querySelectorAll('.reveal').forEach(element => {
+          </button>
 
-  observer.observe(element);
+        </div>
 
-});
+      </section>
 
-</script>
+      <!-- VOCABULARY PAGE -->
+
+      <section class="page" id="vocabularyPage">
+
+        <div class="page-intro">
+
+          <span class="eyebrow">VOCABULARY ACADEMY</span>
+
+          <h2>Words open doors.</h2>
+
+          <p>Build a stronger vocabulary, one word at a time.</p>
+
+        </div>
+
+        <div class="vocab-overview">
+
+          <div>
+
+            <span>AVAILABLE SETS</span>
+
+            <strong id="setCount">10</strong>
+
+          </div>
+
+          <div>
+
+            <span>TOTAL WORDS</span>
+
+            <strong>70</strong>
+
+          </div>
+
+          <div>
+
+            <span>YOUR GOAL</span>
+
+            <strong>Learn daily</strong>
+
+          </div>
+
+        </div>
+
+        <div class="vocab-layout">
+
+          <div class="set-panel">
+
+            <div class="panel-heading">
+
+              <h3>Vocabulary sets</h3>
+
+              <span>10 sets</span>
+
+            </div>
+
+            <div id="setList" class="set-list"></div>
+
+          </div>
+
+          <div class="words-panel">
+
+            <div class="words-heading">
+
+              <div>
+
+                <span class="eyebrow" id="setEyebrow">SET 01</span>
+
+                <h3 id="setTitle">Academic foundations</h3>
+
+              </div>
+
+              <button id="startQuiz" class="primary-button">
+
+                Take a quiz →
+
+              </button>
+
+            </div>
+
+            <div class="search-box">
+
+              <span>⌕</span>
+
+              <input
+
+                type="search"
+
+                id="vocabSearch"
+
+                placeholder="Search vocabulary..."
+
+                aria-label="Search vocabulary"
+
+              >
+
+            </div>
+
+            <div id="wordList" class="word-list"></div>
+
+          </div>
+
+        </div>
+
+        <!-- QUIZ -->
+
+        <div class="quiz-panel hidden" id="quizPanel">
+
+          <div class="quiz-header">
+
+            <div>
+
+              <span class="eyebrow">VOCABULARY CHALLENGE</span>
+
+              <h3 id="quizTitle">Test your knowledge</h3>
+
+            </div>
+
+            <button id="closeQuiz" class="close-button" aria-label="Close quiz">
+
+              ✕
+
+            </button>
+
+          </div>
+
+          <div class="quiz-progress">
+
+            <div class="progress-track">
+
+              <div class="progress-fill" id="quizProgressBar"></div>
+
+            </div>
+
+            <div class="quiz-meta">
+
+              <span id="quizQuestionNo">Question 1 of 7</span>
+
+              <span id="quizScore">Score: 0</span>
+
+            </div>
+
+          </div>
+
+          <h3 class="quiz-question" id="quizQuestion"></h3>
+
+          <div id="quizOptions" class="quiz-options"></div>
+
+          <div id="quizFeedback" class="quiz-feedback"></div>
+
+          <button id="nextQuestion" class="primary-button hidden">
+
+            Next question →
+
+          </button>
+
+        </div>
+
+      </section>
+
+      <!-- LISTENING PAGE -->
+
+      <section class="page" id="listeningPage">
+
+        <div class="page-intro">
+
+          <span class="eyebrow">IELTS LISTENING</span>
+
+          <h2>Listen. Understand. Improve.</h2>
+
+          <p>Develop your listening skills through regular practice.</p>
+
+        </div>
+
+        <div class="feature-card">
+
+          <span class="feature-icon">🎧</span>
+
+          <h3>Listening practice centre</h3>
+
+          <p>
+
+            This section is prepared for IELTS listening materials,
+
+            audio exercises, questions and answer checking.
+
+          </p>
+
+          <div class="notice">
+
+            New listening exercises will be added here.
+
+          </div>
+
+          <a href="https://t.me/Elite_ielts_zone" target="_blank" rel="noopener noreferrer" class="primary-button">
+
+            Find materials on Telegram ↗
+
+          </a>
+
+        </div>
+
+      </section>
+
+      <!-- READING PAGE -->
+
+      <section class="page" id="readingPage">
+
+        <div class="page-intro">
+
+          <span class="eyebrow">IELTS READING</span>
+
+          <h2>Read with purpose.</h2>
+
+          <p>Strengthen your comprehension, speed and accuracy.</p>
+
+        </div>
+
+        <div class="feature-card">
+
+          <span class="feature-icon">📖</span>
+
+          <h3>Reading practice centre</h3>
+
+          <p>
+
+            This section is prepared for IELTS reading passages,
+
+            question types, timed practice and answer checking.
+
+          </p>
+
+          <div class="notice">
+
+            New reading exercises will be added here.
+
+          </div>
+
+          <a href="https://t.me/Elite_ielts_zone" target="_blank" rel="noopener noreferrer" class="primary-button">
+
+            Find materials on Telegram ↗
+
+          </a>
+
+        </div>
+
+      </section>
+
+      <!-- WRITING PAGE -->
+
+      <section class="page" id="writingPage">
+
+        <div class="page-intro">
+
+          <span class="eyebrow">IELTS WRITING</span>
+
+          <h2>Turn ideas into words.</h2>
+
+          <p>Learn to organise your thoughts and communicate clearly.</p>
+
+        </div>
+
+        <div class="feature-card">
+
+          <span class="feature-icon">✍️</span>
+
+          <h3>Writing practice centre</h3>
+
+          <p>
+
+            This section is prepared for Task 1, Task 2,
+
+            writing prompts and response practice.
+
+          </p>
+
+          <div class="notice">
+
+            Writing exercises and feedback tools will be added here.
+
+          </div>
+
+          <a href="https://t.me/Elite_ielts_zone" target="_blank" rel="noopener noreferrer" class="primary-button">
+
+            Explore learning materials ↗
+
+          </a>
+
+        </div>
+
+      </section>
+
+      <!-- SPEAKING PAGE -->
+
+      <section class="page" id="speakingPage">
+
+        <div class="page-intro">
+
+          <span class="eyebrow">IELTS SPEAKING</span>
+
+          <h2>Speak with confidence.</h2>
+
+          <p>Practise expressing your thoughts in natural English.</p>
+
+        </div>
+
+        <div class="feature-card">
+
+          <span class="feature-icon">🎙️</span>
+
+          <h3>Speaking practice centre</h3>
+
+          <p>
+
+            This section is prepared for Part 1, Part 2 and Part 3
+
+            speaking questions and practice prompts.
+
+          </p>
+
+          <div class="notice">
+
+            Speaking topics and exercises will be added here.
+
+          </div>
+
+          <a href="https://t.me/Elite_ielts_zone" target="_blank" rel="noopener noreferrer" class="primary-button">
+
+            Explore speaking materials ↗
+
+          </a>
+
+        </div>
+
+      </section>
+
+      <!-- RESULTS PAGE -->
+
+      <section class="page" id="resultsPage">
+
+        <div class="page-intro">
+
+          <span class="eyebrow">YOUR PERFORMANCE</span>
+
+          <h2>Progress you can see.</h2>
+
+          <p>Review your completed vocabulary quizzes.</p>
+
+        </div>
+
+        <div class="results-stats">
+
+          <div class="result-stat">
+
+            <span>COMPLETED QUIZZES</span>
+
+            <strong id="totalQuizzes">0</strong>
+
+          </div>
+
+          <div class="result-stat">
+
+            <span>AVERAGE SCORE</span>
+
+            <strong id="averageScore">0%</strong>
+
+          </div>
+
+          <div class="result-stat">
+
+            <span>BEST SCORE</span>
+
+            <strong id="bestScore">0%</strong>
+
+          </div>
+
+        </div>
+
+        <div class="history-card">
+
+          <div class="panel-heading">
+
+            <h3>Quiz history</h3>
+
+            <span>Your activity</span>
+
+          </div>
+
+          <div id="resultRows" class="result-rows">
+
+            <div class="empty-state">
+
+              <span>📊</span>
+
+              <h3>No results yet</h3>
+
+              <p>Complete a vocabulary quiz to see your results here.</p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- FOOTER -->
+
+      <footer class="footer">
+
+        <div class="footer-brand">💎 ELITE IELTS ZONE</div>
+
+        <p>Learn consistently. Improve confidently. Achieve your goals.</p>
+
+        <a href="https://t.me/Elite_ielts_zone" target="_blank" rel="noopener noreferrer">
+
+          Join our Telegram community ↗
+
+        </a>
+
+        <small>© 2027 ELITE IELTS ZONE. All rights reserved.</small>
+
+      </footer>
+
+    </main>
+
+    <!-- RIGHT SIDEBAR -->
+
+    <aside class="sidebar" id="sidebar">
+
+      <div class="sidebar-brand">
+
+        <div class="brand-mark">💎</div>
+
+        <div>
+
+          <strong>ELITE IELTS</strong>
+
+          <span>ZONE</span>
+
+        </div>
+
+      </div>
+
+      <div class="sidebar-label">MENU</div>
+
+      <nav class="navigation">
+
+        <button class="nav-item active" data-go="home">
+
+          <span class="nav-icon">⌂</span>
+
+          <span>Home</span>
+
+        </button>
+
+        <button class="nav-item" data-go="practice">
+
+          <span class="nav-icon">▦</span>
+
+          <span>Practice</span>
+
+        </button>
+
+        <button class="nav-item" data-go="results">
+
+          <span class="nav-icon">▥</span>
+
+          <span>Results</span>
+
+        </button>
+
+        <div class="sidebar-label skill-label">IELTS SKILLS</div>
+
+        <button class="nav-item" data-go="vocabulary">
+
+          <span class="nav-icon">✧</span>
+
+          <span>Vocabulary</span>
+
+        </button>
+
+        <button class="nav-item" data-go="listening">
+
+          <span class="nav-icon">♫</span>
+
+          <span>Listening</span>
+
+        </button>
+
+        <button class="nav-item" data-go="reading">
+
+          <span class="nav-icon">▤</span>
+
+          <span>Reading</span>
+
+        </button>
+
+        <button class="nav-item" data-go="writing">
+
+          <span class="nav-icon">✎</span>
+
+          <span>Writing</span>
+
+        </button>
+
+        <button class="nav-item" data-go="speaking">
+
+          <span class="nav-icon">◉</span>
+
+          <span>Speaking</span>
+
+        </button>
+
+      </nav>
+
+      <div class="sidebar-bottom">
+
+        <div class="telegram-card">
+
+          <span class="telegram-icon">✈</span>
+
+          <h3>Join our community</h3>
+
+          <p>Stay connected and receive new materials.</p>
+
+          <a href="https://t.me/Elite_ielts_zone" target="_blank" rel="noopener noreferrer">
+
+            Join Telegram ↗
+
+          </a>
+
+        </div>
+
+        <div class="sidebar-footer">
+
+          <span>💎</span>
+
+          <div>
+
+            <strong>ELITE IELTS ZONE</strong>
+
+            <small>Keep moving forward.</small>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </aside>
+
+  </div>
+
+  <!-- JAVASCRIPT FILES -->
+
+  <script src="vocabulary.js"></script>
+
+  <script src="app.js"></script>
 
 </body>
 
