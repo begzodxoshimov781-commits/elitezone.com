@@ -411,3 +411,69 @@ beginnerSetsPart6.forEach(set => {
 });
 
 console.log("EIZ Beginner vocabulary: 300 words loaded.");
+
+const beginnerSetsPart7 = [
+  {
+    name: "Common Actions",
+    words: [
+      ["Go","verb","bormoq","идти","To move from one place to another.","I go to school every morning."],
+      ["Come","verb","kelmoq","приходить","To move towards someone or a place.","Please come here."],
+      ["Walk","verb","piyoda yurmoq","ходить пешком","To move on foot.","I walk to school."],
+      ["Run","verb","yugurmoq","бегать","To move quickly on foot.","The children run in the park."],
+      ["Sit","verb","o‘tirmoq","сидеть","To rest on a chair or another surface.","Please sit here."],
+      ["Stand","verb","turmoq","стоять","To be upright on your feet.","We stand in a line."],
+      ["Open","verb","ochmoq","открывать","To move something so that it is no longer closed.","Open your book."],
+      ["Close","verb","yopmoq","закрывать","To shut something.","Please close the window."],
+      ["Start","verb","boshlamoq","начинать","To begin doing something.","Let's start the lesson."],
+      ["Finish","verb","tugatmoq","заканчивать","To complete something.","I finish school at three."],
+      ["Stop","verb","to‘xtamoq","останавливать(ся)","To end an action or movement.","The bus stopped near the station."],
+      ["Wait","verb","kutmoq","ждать","To stay until something happens.","Please wait for me."],
+      ["Look","verb","qaramoq","смотреть","To direct your eyes towards something.","Look at the board."],
+      ["See","verb","ko‘rmoq","видеть","To notice something with your eyes.","I can see the mountains."],
+      ["Watch","verb","tomosha qilmoq","смотреть","To look at something for a period of time.","We watch a film together."],
+      ["Listen","verb","tinglamoq","слушать","To pay attention to sounds.","Listen to the teacher."],
+      ["Hear","verb","eshitmoq","слышать","To notice a sound.","I can hear music."],
+      ["Speak","verb","gapirmoq","говорить","To say words using your voice.","Can you speak English?"],
+      ["Talk","verb","suhbatlashmoq","разговаривать","To communicate by speaking.","We talk after class."],
+      ["Say","verb","aytmoq","говорить","To express something in words.","Please say your name."],
+      ["Tell","verb","aytib bermoq","рассказывать","To give information to someone.","Tell me about your day."],
+      ["Ask","verb","so‘ramoq","спрашивать","To request information.","May I ask a question?"],
+      ["Reply","verb","javob qaytarmoq","отвечать","To answer someone.","Please reply to my message."],
+      ["Read","verb","o‘qimoq","читать","To look at and understand written words.","I read books every day."],
+      ["Write","verb","yozmoq","писать","To form words using letters.","Write your answer here."],
+      ["Draw","verb","rasm chizmoq","рисовать","To make a picture using lines.","She likes to draw flowers."],
+      ["Make","verb","yasamoq, qilmoq","делать","To create or produce something.","Let's make a plan."],
+      ["Do","verb","qilmoq","делать","To perform an action or task.","I do my homework."],
+      ["Give","verb","bermoq","давать","To provide something to someone.","Give me the book, please."],
+      ["Take","verb","olmoq","брать","To get or carry something.","Take your bag with you."],
+      ["Bring","verb","olib kelmoq","приносить","To carry something to a place.","Bring your notebook tomorrow."],
+      ["Buy","verb","sotib olmoq","покупать","To get something by paying money.","I want to buy a new book."],
+      ["Sell","verb","sotmoq","продавать","To give something in exchange for money.","They sell fresh fruit."],
+      ["Pay","verb","to‘lamoq","платить","To give money for something.","I need to pay for the ticket."],
+      ["Use","verb","foydalanmoq","использовать","To do something with a tool or object.","I use my phone for studying."],
+      ["Find","verb","topmoq","находить","To discover something that you were looking for.","I cannot find my keys."],
+      ["Lose","verb","yo‘qotmoq","терять","To be unable to find something.","Don't lose your ticket."],
+      ["Keep","verb","saqlamoq","хранить","To continue having or holding something.","Keep your room clean."],
+      ["Put","verb","qo‘ymoq","класть","To place something somewhere.","Put the book on the table."],
+      ["Carry","verb","ko‘tarib yurmoq","нести","To hold and move something.","He carries a heavy bag."],
+      ["Send","verb","yubormoq","отправлять","To make something go to another person or place.","Send me a message."],
+      ["Receive","verb","qabul qilmoq","получать","To get something from someone.","I received your email."],
+      ["Help","verb","yordam bermoq","помогать","To make something easier for someone.","Can you help me?"],
+      ["Work","verb","ishlamoq","работать","To do a job or activity.","My parents work hard."],
+      ["Play","verb","o‘ynamoq","играть","To take part in a game or activity.","We play volleyball after school."],
+      ["Meet","verb","uchrashmoq","встречаться","To come together with someone.","I will meet my friend tomorrow."],
+      ["Call","verb","qo‘ng‘iroq qilmoq","звонить","To contact someone by telephone.","I will call you later."],
+      ["Choose","verb","tanlamoq","выбирать","To decide which thing you want.","Choose your favourite book."],
+      ["Change","verb","o‘zgartirmoq","менять","To make something different.","I want to change my routine."],
+      ["Try","verb","urinib ko‘rmoq","пытаться","To make an effort to do something.","Always try your best."]
+    ]
+  }
+];
+
+beginnerSetsPart7.forEach(set => {
+  window.VOCAB_SETS.push(
+    createVocabSet("Beginner", set.name, set.words)
+  );
+});
+
+console.log("EIZ Beginner vocabulary: 350 words loaded.");
