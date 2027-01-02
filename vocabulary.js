@@ -1777,3 +1777,68 @@ advancedSetsPart8.forEach(set => {
 });
 
 console.log("EIZ Advanced vocabulary: 400 words loaded.");
+const advancedSetsPart9 = [
+  {
+    name: "Psychology, Cognition and Human Relationships",
+    words: [
+      ["cognition", "noun", "bilish jarayoni", "познание", "The mental processes involved in acquiring and understanding knowledge.", "Sleep plays an important role in cognition."],
+      ["perception", "noun", "idrok", "восприятие", "The way someone understands or interprets information.", "Personal experience can influence perception."],
+      ["consciousness", "noun", "ong", "сознание", "The state of being aware of oneself and one's surroundings.", "The study examines human consciousness."],
+      ["subconscious", "noun/adjective", "ongsiz ong; ong osti", "подсознание; подсознательный", "The part of the mind that influences thoughts without full awareness.", "Subconscious beliefs can influence behaviour."],
+      ["introspection", "noun", "o'zini tahlil qilish", "самоанализ", "The examination of one's own thoughts and feelings.", "Introspection helped her understand her motivations."],
+      ["self-awareness", "noun", "o'zini anglash", "самосознание", "The ability to recognise one's own emotions and behaviour.", "Self-awareness can improve decision-making."],
+      ["empathy", "noun", "hamdardlik; boshqani tushunish", "эмпатия", "The ability to understand another person's feelings.", "Empathy is essential in effective communication."],
+      ["compassion", "noun", "rahmdillik", "сострадание", "Concern for the suffering of others and a desire to help.", "Compassion can strengthen social relationships."],
+      ["altruism", "noun", "fidoyilik; beg'araz yordam", "альтруизм", "Concern for the well-being of others without expecting personal gain.", "Volunteering is often motivated by altruism."],
+      ["resilience", "noun", "ruhiy bardoshlilik", "психологическая устойчивость", "The ability to recover and adapt after difficulties.", "Resilience helps people manage challenging situations."],
+      ["cognitive", "adjective", "bilishga oid", "когнитивный", "Relating to thinking, learning and understanding.", "The research explores cognitive development."],
+      ["cognitive bias", "noun", "fikrlashdagi og'ish", "когнитивное искажение", "A systematic pattern of thinking that can lead to inaccurate judgement.", "Cognitive bias may affect how evidence is evaluated."],
+      ["heuristic", "noun/adjective", "soddalashtirilgan fikrlash usuli", "эвристика", "A practical mental shortcut used to make decisions.", "People often rely on heuristics when time is limited."],
+      ["rationality", "noun", "oqilonalik", "рациональность", "The quality of making decisions based on reason and evidence.", "The experiment examined economic rationality."],
+      ["irrational", "adjective", "mantiqsiz", "иррациональный", "Not based on reason or logical thinking.", "Fear can sometimes produce irrational decisions."],
+      ["motivation", "noun", "rag'bat; motivatsiya", "мотивация", "The internal or external reason for taking action.", "Intrinsic motivation can support long-term learning."],
+      ["intrinsic", "adjective", "ichki; o'zidan kelib chiqadigan", "внутренний", "Existing within a person or thing rather than coming from outside.", "Curiosity is an intrinsic source of motivation."],
+      ["extrinsic", "adjective", "tashqi omilga bog'liq", "внешний", "Coming from an external source rather than within.", "Extrinsic rewards may influence behaviour."],
+      ["reinforcement", "noun", "mustahkamlash; rag'batlantirish", "подкрепление", "Something that strengthens or encourages a behaviour.", "Positive reinforcement can encourage participation."],
+      ["conditioning", "noun", "shartli o'rganish", "обусловливание", "Learning through associations or repeated experiences.", "Classical conditioning is studied in psychology."],
+      ["attachment", "noun", "hissiy bog'lanish", "привязанность", "An emotional bond between people.", "Early attachment can influence later relationships."],
+      ["interpersonal", "adjective", "shaxslararo", "межличностный", "Relating to interactions between people.", "Interpersonal skills are valuable in the workplace."],
+      ["intrapersonal", "adjective", "shaxsning ichki dunyosiga oid", "внутриличностный", "Relating to a person's internal thoughts and feelings.", "Intrapersonal awareness supports personal development."],
+      ["assertiveness", "noun", "o'z fikrini ishonch bilan bildirish", "уверенность в отстаивании своих прав", "The ability to express opinions confidently and respectfully.", "Assertiveness can improve workplace communication."],
+      ["vulnerability", "noun", "zaiflik; ochiqlik", "уязвимость", "The state of being emotionally or physically exposed to possible harm.", "Acknowledging vulnerability can strengthen trust."],
+      ["ambivalence", "noun", "ikki xil qarash; ikkilanish", "двойственность; противоречивость", "The experience of having conflicting feelings about something.", "She felt ambivalence about the opportunity."],
+      ["resentment", "noun", "xafagarchilik; alam", "обида; негодование", "A feeling of bitterness caused by unfair treatment.", "Unresolved resentment can damage relationships."],
+      ["hostility", "noun", "dushmanlik", "враждебность", "Unfriendly or antagonistic behaviour.", "The disagreement gradually developed into hostility."],
+      ["affinity", "noun", "yaqinlik; moyillik", "сходство; близость", "A natural liking or connection with someone or something.", "He has a strong affinity for literature."],
+      ["alienation", "noun", "begonalashuv", "отчуждение", "The feeling of being isolated or disconnected from others.", "Social exclusion can contribute to alienation."],
+      ["conformity", "noun", "moslashish; bir xil yo'l tutish", "конформизм", "Behaviour that follows the standards or expectations of a group.", "Social conformity can influence individual choices."],
+      ["nonconformity", "noun", "qoidalarga ko'r-ko'rona bo'ysunmaslik", "нонконформизм", "The refusal to follow established customs or expectations.", "Nonconformity sometimes encourages creative thinking."],
+      ["stereotype", "noun", "qolipdagi tasavvur", "стереотип", "An oversimplified belief about a particular group.", "Stereotypes can lead to unfair assumptions."],
+      ["prejudice", "noun", "oldindan shakllangan salbiy fikr", "предубеждение", "An unfair opinion formed without sufficient knowledge or experience.", "Education can help challenge prejudice."],
+      ["self-esteem", "noun", "o'ziga bo'lgan hurmat", "самооценка", "A person's overall sense of personal worth.", "Constructive feedback can support healthy self-esteem."],
+      ["identity", "noun", "o'zlik; shaxsiy identifikatsiya", "идентичность", "The characteristics and beliefs that define a person or group.", "Cultural identity can shape personal experiences."],
+      ["intimacy", "noun", "yaqinlik; ishonchli munosabat", "близость; доверительность", "A close personal connection involving trust and understanding.", "Honest communication can build emotional intimacy."],
+      ["reciprocity", "noun", "o'zaro munosabat; o'zaro javob", "взаимность", "The practice of exchanging benefits or responding in a similar way.", "Trust often develops through reciprocity."],
+      ["manipulation", "noun", "boshqalarni o'z manfaatiga boshqarish", "манипуляция", "The act of influencing someone unfairly for personal advantage.", "The study explored emotional manipulation."],
+      ["persuasion", "noun", "ishontirish", "убеждение", "The process of influencing someone's beliefs or actions.", "Effective persuasion requires credible evidence."],
+      ["deception", "noun", "aldash; yolg'on", "обман", "The act of making someone believe something untrue.", "The research examined the psychology of deception."],
+      ["cognitive dissonance", "noun", "fikrlar o'rtasidagi ichki ziddiyat", "когнитивный диссонанс", "Mental discomfort caused by conflicting beliefs or actions.", "Cognitive dissonance can lead people to reconsider their beliefs."],
+      ["metacognition", "noun", "o'z fikrlash jarayonini anglash", "метапознание", "Awareness and understanding of one's own thinking processes.", "Metacognition can improve independent learning."],
+      ["neuroplasticity", "noun", "miyaning moslashuvchanligi", "нейропластичность", "The brain's ability to change and adapt through experience.", "Neuroplasticity allows the brain to develop new connections."],
+      ["mindfulness", "noun", "ongli ravishda hozirgi lahzaga e'tibor", "осознанность", "The practice of paying attention to the present moment.", "Mindfulness encourages awareness of everyday experiences."],
+      ["rumination", "noun", "bir fikrni qayta-qayta o'ylash", "навязчивое обдумывание", "Repeatedly thinking about the same issue or experience.", "Rumination can make problem-solving more difficult."],
+      ["catharsis", "noun", "hissiy yengillik", "катарсис", "The release of strong or difficult emotions.", "Writing can provide a sense of catharsis."],
+      ["predisposition", "noun", "oldindan moyillik", "предрасположенность", "A tendency to behave or respond in a particular way.", "Genetics may contribute to a predisposition toward certain conditions."],
+      ["temperament", "noun", "mijoz; tabiiy fe'l-atvor", "темперамент", "A person's natural pattern of emotional responses.", "Temperament can influence how people respond to change."],
+      ["disposition", "noun", "tabiiy fe'l-atvor; moyillik", "склад характера; склонность", "A person's usual attitude or tendency to behave in a certain way.", "She has a calm and cooperative disposition."]
+    ]
+  }
+];
+
+advancedSetsPart9.forEach(set => {
+  window.VOCAB_SETS.push(
+    createVocabSet("Advanced", set.name, set.words)
+  );
+});
+
+console.log("EIZ Advanced vocabulary: 450 words loaded.");
