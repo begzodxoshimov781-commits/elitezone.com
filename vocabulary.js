@@ -1647,3 +1647,68 @@ advancedSetsPart6.forEach(set => {
 });
 
 console.log("EIZ Advanced vocabulary: 300 words loaded.");
+const advancedSetsPart7 = [
+  {
+    name: "Environment, Sustainability and Global Challenges",
+    words: [
+      ["biodiversity", "noun", "biologik xilma-xillik", "биоразнообразие", "The variety of living organisms in an environment.", "Protecting biodiversity is essential for ecological stability."],
+      ["conservation", "noun", "tabiatni muhofaza qilish", "охрана природы", "The protection of natural resources and wildlife.", "Wildlife conservation requires international cooperation."],
+      ["degradation", "noun", "yomonlashuv; yemirilish", "деградация", "The gradual decline in quality or condition.", "Soil degradation threatens agricultural productivity."],
+      ["deforestation", "noun", "o'rmonlarning kesilishi", "вырубка лесов", "The large-scale removal of forests.", "Deforestation contributes to habitat destruction."],
+      ["desertification", "noun", "cho'llanish", "опустынивание", "The process by which fertile land becomes desert.", "Desertification affects communities in dry regions."],
+      ["ecosystem", "noun", "ekotizim", "экосистема", "A community of organisms interacting with their environment.", "Every species plays a role in its ecosystem."],
+      ["emissions", "noun", "chiqindilar; gaz ajralishi", "выбросы", "Gases or substances released into the atmosphere.", "Industrial emissions must be carefully monitored."],
+      ["endangered", "adjective", "yo'qolib ketish xavfi ostidagi", "находящийся под угрозой исчезновения", "At risk of becoming extinct.", "Several endangered species inhabit the region."],
+      ["extinction", "noun", "yo'q bo'lib ketish", "вымирание", "The complete disappearance of a species.", "Habitat loss increases the risk of extinction."],
+      ["habitat", "noun", "yashash muhiti", "среда обитания", "The natural environment where an organism lives.", "Urban development can destroy natural habitats."],
+      ["mitigation", "noun", "salbiy ta'sirni kamaytirish", "смягчение", "The reduction of the severity or impact of something.", "Climate mitigation requires long-term planning."],
+      ["adaptation", "noun", "moslashuv", "адаптация", "The process of adjusting to new conditions.", "Climate adaptation protects vulnerable communities."],
+      ["resilience", "noun", "bardoshlilik; chidamlilik", "устойчивость", "The ability to recover from difficulties or environmental changes.", "Community resilience is crucial during natural disasters."],
+      ["sustainability", "noun", "barqarorlik", "устойчивость", "The ability to maintain resources and systems over time.", "Sustainability should guide economic development."],
+      ["renewable", "adjective", "qayta tiklanuvchi", "возобновляемый", "Able to be naturally replaced or replenished.", "Renewable energy can reduce dependence on fossil fuels."],
+      ["depletion", "noun", "kamayib ketish; tugab borish", "истощение", "The reduction of a resource through use or consumption.", "Groundwater depletion is a serious concern."],
+      ["contamination", "noun", "ifloslanish", "загрязнение", "The presence of harmful substances in something.", "Water contamination poses risks to public health."],
+      ["pollutant", "noun", "ifloslantiruvchi modda", "загрязнитель", "A substance that makes air, water or land harmful.", "Plastic is a persistent environmental pollutant."],
+      ["overexploitation", "noun", "haddan tashqari foydalanish", "чрезмерная эксплуатация", "The excessive use of natural resources.", "Overexploitation threatens marine populations."],
+      ["barren", "adjective", "hosilsiz; unumsiz", "бесплодный", "Unable to support much plant growth or production.", "The barren landscape showed signs of erosion."],
+      ["ecological", "adjective", "ekologik", "экологический", "Relating to the relationships between organisms and their environment.", "The project assesses ecological consequences."],
+      ["indigenous", "adjective", "tub joy aholisi yoki turlariga oid", "коренной", "Originating naturally in a particular region.", "Indigenous communities possess valuable environmental knowledge."],
+      ["invasive", "adjective", "mahalliy bo'lmagan va zararli tarqaluvchi", "инвазивный", "Spreading into an area and potentially harming native species.", "Invasive plants can disrupt local ecosystems."],
+      ["decarbonisation", "noun", "uglerod chiqindilarini kamaytirish", "декарбонизация", "The process of reducing carbon emissions.", "Decarbonisation is a major policy objective."],
+      ["carbon-neutral", "adjective", "uglerod neytral", "углеродно-нейтральный", "Having no net carbon dioxide emissions.", "The organisation aims to become carbon-neutral."],
+      ["biodegradable", "adjective", "biologik parchalanadigan", "биоразлагаемый", "Capable of breaking down naturally through biological processes.", "Biodegradable packaging may reduce persistent waste."],
+      ["circular", "adjective", "aylanma; qayta foydalanishga asoslangan", "циклический", "Designed to reuse materials and minimise waste.", "A circular economy prioritises repair and recycling."],
+      ["scarcity", "noun", "tanqislik", "нехватка; дефицит", "A situation in which something is insufficient or difficult to obtain.", "Water scarcity affects millions of people."],
+      ["stewardship", "noun", "mas'uliyatli boshqaruv", "ответственное управление", "Responsible management and protection of resources.", "Environmental stewardship requires shared responsibility."],
+      ["anthropogenic", "adjective", "inson faoliyati sababli yuzaga kelgan", "антропогенный", "Caused by human activity.", "Anthropogenic emissions contribute to climate change."],
+      ["precipitation", "noun", "yog'ingarchilik", "осадки", "Rain, snow or other forms of water falling from the atmosphere.", "Annual precipitation has become less predictable."],
+      ["arid", "adjective", "qurg'oqchil", "засушливый", "Having very little rainfall.", "Arid regions face particular agricultural challenges."],
+      ["aquifer", "noun", "suvli yer osti qatlami", "водоносный горизонт", "An underground layer of rock that stores water.", "The town depends on a deep aquifer."],
+      ["watershed", "noun", "suv yig'iladigan hudud", "водосборный бассейн", "An area of land where water drains into a common river or lake.", "Pollution can affect an entire watershed."],
+      ["salinisation", "noun", "sho'rlanish", "засоление", "The accumulation of salts in soil or water.", "Poor irrigation practices can cause soil salinisation."],
+      ["eutrophication", "noun", "suvning oziqa moddalari bilan ortiqcha boyishi", "эвтрофикация", "Excessive nutrients in water that can cause harmful plant growth.", "Agricultural runoff can accelerate eutrophication."],
+      ["erosion", "noun", "eroziya; yemirilish", "эрозия", "The gradual wearing away of soil or rock.", "Vegetation helps prevent soil erosion."],
+      ["permafrost", "noun", "doimiy muzlagan yer", "вечная мерзлота", "Ground that remains frozen for at least two consecutive years.", "Thawing permafrost can release greenhouse gases."],
+      ["tipping point", "noun", "keskin burilish nuqtasi", "критическая точка", "A threshold beyond which major changes may become difficult to reverse.", "Scientists warn about potential climate tipping points."],
+      ["externality", "noun", "tashqi iqtisodiy ta'sir", "внешний эффект", "A cost or benefit affecting people outside a transaction.", "Air pollution is a negative environmental externality."],
+      ["intergenerational", "adjective", "avlodlararo", "межпоколенческий", "Involving or affecting different generations.", "Environmental policy should consider intergenerational fairness."],
+      ["precautionary", "adjective", "ehtiyotkorlikka asoslangan", "предосторожный", "Intended to prevent harm when risks are uncertain.", "The government adopted a precautionary approach."],
+      ["remediation", "noun", "zararli ta'sirni bartaraf etish", "восстановление; устранение загрязнения", "The process of correcting or removing environmental damage.", "The site requires extensive environmental remediation."],
+      ["reforestation", "noun", "qayta o'rmonlashtirish", "восстановление лесов", "The process of planting trees in areas where forests were removed.", "Reforestation can restore damaged landscapes."],
+      ["afforestation", "noun", "yangi o'rmon barpo etish", "лесоразведение", "The establishment of forests in areas that were not recently forested.", "Afforestation may improve local biodiversity."],
+      ["transboundary", "adjective", "chegaralararo", "трансграничный", "Extending across or involving national borders.", "Transboundary pollution requires joint action."],
+      ["vulnerability", "noun", "zaiflik; himoyasizlik", "уязвимость", "The condition of being exposed to possible harm.", "Poor communities often face greater climate vulnerability."],
+      ["decarbonise", "verb", "uglerod chiqindilarini kamaytirmoq", "декарбонизировать", "To reduce the amount of carbon released by an activity or system.", "Industries must decarbonise their operations."],
+      ["overconsumption", "noun", "ortiqcha iste'mol", "чрезмерное потребление", "The use of more resources than is necessary or sustainable.", "Overconsumption places pressure on natural systems."],
+      ["interdependence", "noun", "o'zaro bog'liqlik", "взаимозависимость", "A situation in which different things depend on each other.", "Global environmental challenges demonstrate our interdependence."]
+    ]
+  }
+];
+
+advancedSetsPart7.forEach(set => {
+  window.VOCAB_SETS.push(
+    createVocabSet("Advanced", set.name, set.words)
+  );
+});
+
+console.log("EIZ Advanced vocabulary: 350 words loaded.");
