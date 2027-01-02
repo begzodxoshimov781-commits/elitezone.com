@@ -1712,3 +1712,68 @@ advancedSetsPart7.forEach(set => {
 });
 
 console.log("EIZ Advanced vocabulary: 350 words loaded.");
+const advancedSetsPart8 = [
+  {
+    name: "Economics, Finance and Development",
+    words: [
+      ["macroeconomics", "noun", "makroiqtisodiyot", "макроэкономика", "The study of an economy as a whole.", "Macroeconomics examines inflation and national growth."],
+      ["microeconomics", "noun", "mikroiqtisodiyot", "микроэкономика", "The study of individual consumers, firms and markets.", "Microeconomics explores how businesses set prices."],
+      ["fiscal", "adjective", "moliyaviy; fiskal", "финансовый; фискальный", "Relating to government revenue, spending and taxation.", "Fiscal policy can influence economic activity."],
+      ["monetary", "adjective", "pul-kreditga oid", "денежно-кредитный", "Relating to money supply and interest rates.", "Monetary policy is managed by the central bank."],
+      ["inflationary", "adjective", "inflyatsion", "инфляционный", "Likely to cause or contribute to rising prices.", "Excessive demand can create inflationary pressure."],
+      ["deflation", "noun", "deflyatsiya", "дефляция", "A sustained decrease in the general price level.", "Deflation can discourage consumer spending."],
+      ["recession", "noun", "iqtisodiy tanazzul", "рецессия", "A significant decline in economic activity.", "The country entered a prolonged recession."],
+      ["stagnation", "noun", "turg'unlik", "стагнация", "A period of little or no economic growth.", "Wage stagnation has affected household incomes."],
+      ["volatility", "noun", "o'zgaruvchanlik", "волатильность", "The tendency of prices or values to change rapidly.", "Currency volatility creates uncertainty for businesses."],
+      ["liquidity", "noun", "likvidlik", "ликвидность", "The ease with which an asset can be converted into cash.", "The company experienced a temporary liquidity problem."],
+      ["solvency", "noun", "to'lovga qobiliyatlilik", "платёжеспособность", "The ability to meet long-term financial obligations.", "Auditors examined the firm's long-term solvency."],
+      ["insolvency", "noun", "to'lovga qobiliyatsizlik", "неплатёжеспособность", "The inability to pay debts when they become due.", "The business faced insolvency after years of losses."],
+      ["collateral", "noun", "garov", "залог", "An asset pledged as security for a loan.", "The bank requested property as collateral."],
+      ["leverage", "noun/verb", "moliyaviy yelkama; imkoniyatdan foydalanmoq", "финансовый рычаг; использовать", "The use of borrowed money or resources to increase potential returns.", "The firm used leverage to finance its expansion."],
+      ["diversification", "noun", "diversifikatsiya", "диверсификация", "The process of spreading activities or investments across different areas.", "Diversification can reduce dependence on one market."],
+      ["depreciation", "noun", "qiymatning pasayishi", "амортизация; обесценивание", "A reduction in the value of an asset or currency.", "Currency depreciation increased import costs."],
+      ["appreciation", "noun", "qiymatning oshishi", "удорожание; повышение стоимости", "An increase in the value of an asset or currency.", "The currency experienced gradual appreciation."],
+      ["disparity", "noun", "tafovut; nomutanosiblik", "неравенство; различие", "A significant difference between two or more things.", "Income disparity remains a major policy concern."],
+      ["redistribution", "noun", "qayta taqsimlash", "перераспределение", "The transfer of resources or wealth between groups.", "Taxation can support the redistribution of income."],
+      ["austerity", "noun", "tejamkorlik siyosati", "политика жёсткой экономии", "Policies that reduce government spending to control public debt.", "Austerity measures affected public services."],
+      ["subsidy", "noun", "subsidiya", "субсидия", "Financial support provided by a government or organisation.", "The government introduced an agricultural subsidy."],
+      ["tariff", "noun", "boj tarifi", "тариф; пошлина", "A tax imposed on imported or exported goods.", "Higher tariffs increased the cost of imported products."],
+      ["quota", "noun", "kvota; belgilangan miqdor", "квота", "An official limit on the quantity of something.", "The agreement established an import quota."],
+      ["liberalisation", "noun", "erkinlashtirish", "либерализация", "The removal of restrictions from an economic system.", "Market liberalisation attracted foreign investment."],
+      ["privatisation", "noun", "xususiylashtirish", "приватизация", "The transfer of state-owned assets to private ownership.", "Privatisation transformed the telecommunications sector."],
+      ["nationalisation", "noun", "davlat tasarrufiga o'tkazish", "национализация", "The transfer of private assets into government ownership.", "Nationalisation changed the structure of the industry."],
+      ["deregulation", "noun", "davlat nazoratini kamaytirish", "дерегулирование", "The reduction or removal of government rules in an industry.", "Deregulation encouraged competition in the sector."],
+      ["monopoly", "noun", "monopoliya", "монополия", "A market situation dominated by a single supplier.", "The regulator investigated the company's monopoly."],
+      ["oligopoly", "noun", "oligopoliya", "олигополия", "A market controlled by a small number of large firms.", "The airline industry can resemble an oligopoly."],
+      ["cartel", "noun", "kartel", "картель", "A group of businesses that coordinate to control a market.", "Competition authorities investigated the alleged cartel."],
+      ["externality", "noun", "tashqi ta'sir", "внешний эффект", "A cost or benefit affecting people outside a transaction.", "Pollution is a negative economic externality."],
+      ["productivity", "noun", "mehnat unumdorligi", "производительность", "The amount of output produced relative to resources used.", "Investment in education can improve productivity."],
+      ["entrepreneurship", "noun", "tadbirkorlik", "предпринимательство", "The activity of creating and developing businesses.", "Entrepreneurship can generate employment opportunities."],
+      ["capitalisation", "noun", "kapitallashtirish", "капитализация", "The total value of a company's shares or the process of providing capital.", "The firm's market capitalisation increased."],
+      ["expenditure", "noun", "xarajat; sarf", "расходы", "Money spent by an individual, organisation or government.", "Public expenditure on education increased."],
+      ["revenue", "noun", "daromad; tushum", "доход; выручка", "Income generated by business activities or government sources.", "Tourism is a major source of revenue."],
+      ["deficit", "noun", "taqchillik", "дефицит", "The amount by which spending exceeds income.", "The government announced measures to reduce the deficit."],
+      ["surplus", "noun", "ortiqcha mablag'; profitsit", "профицит; излишек", "An amount remaining after expenses or requirements are met.", "The country recorded a trade surplus."],
+      ["debt-to-GDP", "noun", "qarzning YaIMga nisbati", "отношение долга к ВВП", "A measure comparing a country's debt with its economic output.", "Analysts monitor the debt-to-GDP ratio."],
+      ["benchmark", "noun", "mezon; taqqoslash ko'rsatkichi", "ориентир; эталон", "A standard used to evaluate performance.", "The index serves as a benchmark for investors."],
+      ["underwriting", "noun", "moliyaviy tavakkalni baholash", "андеррайтинг", "The process of assessing and accepting financial risk.", "The bank completed the underwriting process."],
+      ["amortisation", "noun", "qarzni bosqichma-bosqich to'lash", "амортизация; погашение", "The gradual repayment of a loan or allocation of an asset's cost.", "The loan has a fixed amortisation schedule."],
+      ["capital flight", "noun", "kapitalning mamlakatdan chiqib ketishi", "бегство капитала", "The movement of money out of a country due to economic or political concerns.", "Political instability can accelerate capital flight."],
+      ["purchasing power", "noun", "xarid qobiliyati", "покупательная способность", "The amount of goods and services money can buy.", "Inflation reduces household purchasing power."],
+      ["human capital", "noun", "inson kapitali", "человеческий капитал", "The knowledge, skills and abilities possessed by people.", "Education is an investment in human capital."],
+      ["economies of scale", "noun", "ishlab chiqarish ko'lamidan tejamkorlik", "экономия от масштаба", "Cost advantages gained through producing on a larger scale.", "The manufacturer benefits from economies of scale."],
+      ["comparative advantage", "noun", "nisbiy ustunlik", "сравнительное преимущество", "The ability to produce something at a lower opportunity cost than another producer.", "Trade can benefit countries with comparative advantages."],
+      ["structural adjustment", "noun", "tarkibiy iqtisodiy islohot", "структурная перестройка", "Major economic changes intended to improve an economy's performance.", "The country introduced a structural adjustment programme."],
+      ["inclusive growth", "noun", "inklyuziv iqtisodiy o'sish", "инклюзивный рост", "Economic growth whose benefits are shared across society.", "Inclusive growth can reduce social inequality."],
+      ["socioeconomic", "adjective", "ijtimoiy-iqtisodiy", "социально-экономический", "Relating to social conditions and economic factors.", "The study examined socioeconomic inequalities."]
+    ]
+  }
+];
+
+advancedSetsPart8.forEach(set => {
+  window.VOCAB_SETS.push(
+    createVocabSet("Advanced", set.name, set.words)
+  );
+});
+
+console.log("EIZ Advanced vocabulary: 400 words loaded.");
