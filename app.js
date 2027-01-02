@@ -1148,3 +1148,102 @@
   });
 
 })();
+/* ==========================================
+   VOCABULARY LEVEL SELECTOR
+========================================== */
+
+(() => {
+  const allSets = Array.isArray(window.VOCAB_SETS)
+    ? window.VOCAB_SETS
+    : [];
+
+  const levelCards = document.querySelectorAll("[data-vocab-level]");
+  const setList = document.getElementById("setList");
+
+  if (!levelCards.length || !setList || !allSets.length) {
+    console.warn("Vocabulary level selector could not initialize.");
+    return;
+  }
+
+  // Give every vocabulary set its correct title.
+  allSets.forEach(set => {
+    if (!set.title) {
+      set.title = set.name || "Vocabulary Set";
+    }
+  });
+
+  // Update the vocabulary set buttons.
+  function updateSetNames() {
+    const buttons = setList.querySelectorAll(".set-button");
+
+    buttons.forEach((button, index) => {
+      const set = allSets[index];
+
+      if (set) {
+        button.textContent = set.name || set.title;
+      }
+    });
+  }
+
+  // Display only the sets belonging to the selected level.
+  function selectVocabularyLevel(level) {
+    const buttons = setList.querySelectorAll(".set-button");
+
+    let firstMatchingButton = null;
+
+    buttons.forEach((button, index) => {
+      const set = allSets[index];
+      const matches = set && set.level === level;
+
+      button.style.display = matches ? "" : "none";
+
+      if (matches && !firstMatchingButton) {
+        firstMatchingButton = button;
+      }
+    });
+
+    // Highlight the selected level card.
+    levelCards.forEach(card => {
+      const isActive = card.dataset.vocabLevel === level;
+
+      card.classList.toggle("active", isActive);
+      card.setAttribute("aria-pressed", String(isActive));
+    });
+
+    // Open the first set in the selected level.
+    if (firstMatchingButton) {
+      firstMatchingButton.click();
+    } else {
+      console.warn("No vocabulary sets found for:", level);
+    }
+
+    // Close any quiz when changing levels.
+    const quizPanel = document.getElementById("quizPanel");
+
+    if (quizPanel) {
+      quizPanel.style.display = "none";
+    }
+
+    // Clear the search field.
+    const search = document.getElementById("vocabSearch");
+
+    if (search) {
+      search.value = "";
+      search.dispatchEvent(new Event("input", { bubbles: true }));
+    }
+  }
+
+  // Connect each card to its level.
+  levelCards.forEach(card => {
+    card.addEventListener("click", () => {
+      selectVocabularyLevel(card.dataset.vocabLevel);
+    });
+  });
+
+  updateSetNames();
+
+  // Beginner is the default level.
+  selectVocabularyLevel("Beginner");
+
+  console.log("EIZ vocabulary levels successfully connected.");
+})();
