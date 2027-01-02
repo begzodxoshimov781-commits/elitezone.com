@@ -147,3 +147,69 @@ beginnerSetsPart2.forEach(set => {
 });
 
 console.log("EIZ Beginner vocabulary: 100 words loaded.");
+
+const beginnerSetsPart3 = [
+  {
+    name: "Food and Health",
+    words: [
+      ["Food","noun","ovqat","еда","Things people eat.","Healthy food is important."],
+      ["Meal","noun","taom","приём пищи","Food eaten at a particular time.","We share a meal every evening."],
+      ["Bread","noun","non","хлеб","Food made from flour and baked.","I bought fresh bread."],
+      ["Rice","noun","guruch","рис","Small grains used as food.","We eat rice for lunch."],
+      ["Meat","noun","go‘sht","мясо","Animal flesh eaten as food.","This shop sells fresh meat."],
+      ["Chicken","noun","tovuq go‘shti","курица","A common type of poultry and its meat.","We had chicken for dinner."],
+      ["Fish","noun","baliq","рыба","An animal that lives in water and is eaten as food.","Fish is popular in our town."],
+      ["Egg","noun","tuxum","яйцо","An oval object produced by a bird.","I eat an egg for breakfast."],
+      ["Milk","noun","sut","молоко","A white drink produced by mammals.","She drinks milk every morning."],
+      ["Cheese","noun","pishloq","сыр","A food made from milk.","I like cheese sandwiches."],
+      ["Butter","noun","sariyog‘","масло","A soft yellow food made from cream.","Put some butter on the bread."],
+      ["Fruit","noun","meva","фрукты","The sweet part of a plant that contains seeds.","Fruit is a good snack."],
+      ["Apple","noun","olma","яблоко","A round fruit that can be red or green.","He ate an apple."],
+      ["Banana","noun","banan","банан","A long curved yellow fruit.","I bought two bananas."],
+      ["Orange","noun","apelsin","апельсин","A round citrus fruit.","This orange is sweet."],
+      ["Vegetable","noun","sabzavot","овощ","A plant or part of a plant eaten as food.","We should eat vegetables."],
+      ["Potato","noun","kartoshka","картофель","A round vegetable that grows underground.","Potatoes are used in many dishes."],
+      ["Tomato","noun","pomidor","помидор","A soft red fruit used as a vegetable.","Add a tomato to the salad."],
+      ["Carrot","noun","sabzi","морковь","A long orange vegetable.","Rabbits are often shown eating carrots."],
+      ["Onion","noun","piyoz","лук","A vegetable with a strong smell and taste.","Chop the onion carefully."],
+      ["Soup","noun","sho‘rva","суп","A liquid food, usually served warm.","My grandmother makes delicious soup."],
+      ["Salad","noun","salat","салат","A dish made from vegetables or other ingredients.","We ordered a fresh salad."],
+      ["Sugar","noun","shakar","сахар","A sweet substance used in food.","I don't add much sugar to tea."],
+      ["Salt","noun","tuz","соль","A white substance used to add flavour.","Add a little salt."],
+      ["Pepper","noun","murch","перец","A spice used to add flavour.","This soup needs some pepper."],
+      ["Water","noun","suv","вода","A clear liquid essential for life.","Drink enough water every day."],
+      ["Juice","noun","sharbat","сок","A drink made from fruit or vegetables.","She ordered orange juice."],
+      ["Tea","noun","choy","чай","A drink made by adding hot water to leaves.","Uzbek people often drink tea."],
+      ["Coffee","noun","qahva","кофе","A drink made from roasted coffee beans.","My father drinks coffee in the morning."],
+      ["Breakfast","noun","nonushta","завтрак","The first meal of the day.","Breakfast is ready."],
+      ["Restaurant","noun","restoran","ресторан","A place where people buy and eat meals.","We visited a new restaurant."],
+      ["Menu","noun","menyu","меню","A list of food and drinks available.","Can I see the menu, please?"],
+      ["Waiter","noun","ofitsiant","официант","A person who serves customers in a restaurant.","The waiter brought our food."],
+      ["Hungry","adjective","och","голодный","Needing or wanting food.","I am hungry after school."],
+      ["Thirsty","adjective","chanqagan","испытывающий жажду","Needing or wanting a drink.","She is thirsty after running."],
+      ["Delicious","adjective","mazali","вкусный","Having a very pleasant taste.","The food was delicious."],
+      ["Sweet","adjective","shirin","сладкий","Having a taste like sugar.","This cake is very sweet."],
+      ["Sour","adjective","nordon","кислый","Having an acidic taste.","The lemon tastes sour."],
+      ["Fresh","adjective","yangi, barra","свежий","Recently made, picked, or prepared.","We bought fresh vegetables."],
+      ["Healthy","adjective","sog‘lom","здоровый","Good for your health.","A healthy lifestyle is important."],
+      ["Health","noun","sog‘liq","здоровье","The condition of your body and mind.","Exercise can improve your health."],
+      ["Hospital","noun","shifoxona","больница","A place where sick people receive medical care.","The hospital is near our house."],
+      ["Medicine","noun","dori","лекарство","A substance used to treat illness.","The doctor prescribed medicine."],
+      ["Ill","adjective","kasal","больной","Not feeling healthy.","He stayed home because he was ill."],
+      ["Sick","adjective","kasal","больной","Unwell or affected by illness.","She feels sick today."],
+      ["Pain","noun","og‘riq","боль","An unpleasant physical feeling.","He has pain in his leg."],
+      ["Headache","noun","bosh og‘rig‘i","головная боль","Pain in the head.","I have a headache."],
+      ["Exercise","noun/verb","mashq; mashq qilmoq","упражнение; заниматься","Physical activity that keeps the body active.","Regular exercise is beneficial."],
+      ["Rest","noun/verb","dam; dam olmoq","отдых; отдыхать","A period of relaxation or sleep.","You need some rest."],
+      ["Appointment","noun","qabul vaqti","приём, встреча","An arranged meeting at a particular time.","I have a doctor's appointment."]
+    ]
+  }
+];
+
+beginnerSetsPart3.forEach(set => {
+  window.VOCAB_SETS.push(
+    createVocabSet("Beginner", set.name, set.words)
+  );
+});
+
+console.log("EIZ Beginner vocabulary: 150 words loaded.");
