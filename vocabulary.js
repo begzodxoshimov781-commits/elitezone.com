@@ -1842,3 +1842,67 @@ advancedSetsPart9.forEach(set => {
 });
 
 console.log("EIZ Advanced vocabulary: 450 words loaded.");
+const advancedSetsPart10 = [
+  {
+    name: "Advanced Academic Expressions and Nuanced Vocabulary",
+    words: [
+      ["ubiquitous", "adjective", "hamma joyda mavjud", "повсеместный", "Present or found everywhere.", "Digital technology has become ubiquitous."],
+      ["pervasive", "adjective", "keng tarqalgan; chuqur singib ketgan", "всеобъемлющий; широко распространённый", "Spreading throughout every part of something.", "The influence of social media is pervasive."],
+      ["inherent", "adjective", "ajralmas; tabiatan mavjud", "присущий; неотъемлемый", "Existing as a natural or essential part of something.", "Every investment involves inherent risks."],
+      ["intricate", "adjective", "murakkab; nozik tuzilgan", "сложный; замысловатый", "Very complicated or detailed.", "The researchers examined an intricate relationship."],
+      ["meticulous", "adjective", "o'ta sinchkov", "тщательный; скрупулёзный", "Extremely careful and attentive to detail.", "The report required meticulous analysis."],
+      ["ambiguous", "adjective", "noaniq; ikki ma'noli", "неоднозначный", "Having more than one possible meaning.", "The instructions were deliberately ambiguous."],
+      ["unequivocal", "adjective", "aniq; shubhasiz", "недвусмысленный", "Leaving no doubt or uncertainty.", "The evidence provided unequivocal support."],
+      ["ostensibly", "adverb", "tashqi ko'rinishidan; go'yoki", "якобы; предположительно", "Apparently or seemingly, although the reality may differ.", "The policy was ostensibly designed to improve efficiency."],
+      ["inadvertently", "adverb", "beixtiyor; bilmasdan", "непреднамеренно", "Without intending to do something.", "The researcher inadvertently omitted an important detail."],
+      ["notwithstanding", "preposition/adverb", "shunga qaramay", "несмотря на", "Despite something or in spite of it.", "Notwithstanding the challenges, the project succeeded."],
+      ["albeit", "conjunction", "garchi; bo'lsa-da", "хотя; пусть и", "Although or even though.", "The proposal was accepted, albeit with several changes."],
+      ["henceforth", "adverb", "bundan buyon", "впредь", "From this point forward.", "The revised guidelines will apply henceforth."],
+      ["thereby", "adverb", "shu orqali; natijada", "тем самым", "As a result of that action or situation.", "The reform reduced costs, thereby improving efficiency."],
+      ["whereby", "adverb", "shu orqali; unga ko'ra", "посредством чего", "By which or through which.", "They introduced a system whereby students could submit work online."],
+      ["conversely", "adverb", "aksincha", "напротив", "Introducing a statement that is the opposite of another.", "Some regions experienced growth; conversely, others faced decline."],
+      ["ostensible", "adjective", "ko'rinib turgan; tashqi", "мнимый; кажущийся", "Appearing to be true, but not necessarily being so.", "The ostensible purpose of the meeting was consultation."],
+      ["plausible", "adjective", "ishonarli; ehtimolga yaqin", "правдоподобный", "Seeming reasonable or likely to be true.", "The researchers proposed a plausible explanation."],
+      ["tenable", "adjective", "asoslab himoya qilish mumkin bo'lgan", "обоснованный; защищаемый", "Able to be maintained or defended with reason.", "The argument is no longer tenable."],
+      ["untenable", "adjective", "himoya qilib bo'lmaydigan", "несостоятельный", "Impossible to justify or maintain reasonably.", "The original assumption became untenable."],
+      ["contentious", "adjective", "bahsli; tortishuvli", "спорный", "Causing disagreement or argument.", "The issue remains highly contentious."],
+      ["salient", "adjective", "eng muhim; ko'zga tashlanadigan", "наиболее важный; заметный", "The most noticeable or important feature.", "The report identifies three salient factors."],
+      ["pertinent", "adjective", "aloqador; tegishli", "относящийся к делу", "Directly relevant to the matter being discussed.", "Please include only pertinent information."],
+      ["tangible", "adjective", "aniq; sezilarli; moddiy", "осязаемый; ощутимый", "Clear, real or capable of being measured or touched.", "The programme produced tangible benefits."],
+      ["intangible", "adjective", "moddiy bo'lmagan; ko'zga ko'rinmas", "неосязаемый", "Existing without a physical form.", "Trust is an intangible but valuable asset."],
+      ["discrepancy", "noun", "nomuvofiqlik; tafovut", "расхождение; несоответствие", "A difference between two things that should match.", "The auditor discovered a discrepancy in the records."],
+      ["inconsistency", "noun", "nomuvofiqlik; izchillik yo'qligi", "непоследовательность", "A lack of agreement or logical consistency.", "The study revealed an inconsistency in the findings."],
+      ["corroborate", "verb", "dalillar bilan tasdiqlamoq", "подтверждать", "To support a statement with additional evidence.", "Independent data corroborated the conclusion."],
+      ["substantiate", "verb", "asoslab isbotlamoq", "подтверждать; обосновывать", "To provide evidence that supports a claim.", "The author failed to substantiate the allegation."],
+      ["refute", "verb", "rad etmoq; inkor qilmoq", "опровергать", "To prove that an argument or claim is incorrect.", "The findings refute the earlier assumption."],
+      ["reconcile", "verb", "muvofiqlashtirmoq; yarashtirmoq", "согласовывать; примирять", "To make two ideas or situations compatible.", "The researcher attempted to reconcile conflicting results."],
+      ["elucidate", "verb", "aniqlashtirmoq; tushuntirmoq", "разъяснять", "To make something easier to understand.", "The professor elucidated the underlying theory."],
+      ["delineate", "verb", "aniq chegaralab ko'rsatmoq", "очерчивать; описывать", "To describe or define something precisely.", "The report delineates the responsibilities of each department."],
+      ["extrapolate", "verb", "mavjud ma'lumotdan xulosa chiqarmoq", "экстраполировать", "To estimate unknown information using existing data.", "Analysts extrapolated future trends from historical figures."],
+      ["synthesize", "verb", "birlashtirib umumiy xulosa chiqarmoq", "синтезировать", "To combine different ideas or information into a whole.", "The essay synthesizes findings from several studies."],
+      ["scrutinise", "verb", "sinchiklab tekshirmoq", "тщательно изучать", "To examine something very carefully.", "The committee scrutinised the proposed changes."],
+      ["disseminate", "verb", "keng tarqatmoq", "распространять", "To distribute information widely.", "Universities disseminate research through academic publications."],
+      ["circumvent", "verb", "aylanib o'tmoq; chetlab o'tmoq", "обходить", "To find a way around a rule or obstacle.", "The company attempted to circumvent the regulations."],
+      ["preclude", "verb", "imkon bermaslik; oldini olmoq", "исключать; предотвращать", "To prevent something from happening or being possible.", "The lack of evidence does not preclude further investigation."],
+      ["exacerbate", "verb", "yanada yomonlashtirmoq", "усугублять", "To make a problem or situation worse.", "Poor planning may exacerbate existing difficulties."],
+      ["ameliorate", "verb", "yaxshilamoq; yengillashtirmoq", "улучшать; смягчать", "To make a difficult situation better.", "The new policy aims to ameliorate social inequalities."],
+      ["mitigate", "verb", "salbiy ta'sirni kamaytirmoq", "смягчать; уменьшать", "To make something less harmful or severe.", "Early intervention can mitigate potential risks."],
+      ["underscore", "verb", "ta'kidlamoq; alohida ko'rsatmoq", "подчёркивать", "To emphasise the importance of something.", "The results underscore the need for reform."],
+      ["exemplify", "verb", "namuna bo'lmoq; misol bilan ko'rsatmoq", "служить примером", "To be a clear example of something.", "The case exemplifies the challenges of globalisation."],
+      ["constrain", "verb", "cheklamoq", "ограничивать", "To restrict or limit someone's actions or possibilities.", "Limited resources constrain further development."],
+      ["facilitate", "verb", "osonlashtirmoq; yordam bermoq", "способствовать; облегчать", "To make an action or process easier.", "Technology can facilitate international collaboration."],
+      ["incentivise", "verb", "rag'batlantirmoq", "стимулировать", "To encourage an action by offering a reward or benefit.", "The scheme aims to incentivise innovation."],
+      ["juxtapose", "verb", "yonma-yon qo'yib taqqoslamoq", "сопоставлять", "To place two things together to highlight their differences.", "The author juxtaposes wealth and poverty."],
+      ["differentiate", "verb", "farqlamoq", "различать", "To recognise or show the difference between things.", "The analysis differentiates correlation from causation."],
+      ["substantive", "adjective", "muhim; mazmunli", "существенный; содержательный", "Important, meaningful or relating to the main substance of something.", "The negotiations resulted in substantive progress."]
+    ]
+  }
+];
+
+advancedSetsPart10.forEach(set => {
+  window.VOCAB_SETS.push(
+    createVocabSet("Advanced", set.name, set.words)
+  );
+});
+
+console.log("EIZ Advanced vocabulary: 500 words loaded.");
