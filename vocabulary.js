@@ -1192,3 +1192,68 @@ preAdvancedSetsPart9.forEach(set => {
 });
 
 console.log("EIZ Pre-Advanced vocabulary: 450 words loaded.");
+const preAdvancedSetsPart10 = [
+  {
+    name: "Academic Verbs and Descriptive Language",
+    words: [
+      ["Analyse", "verb", "Tahlil qilmoq", "Анализировать", "To examine something carefully.", "Researchers analyse data before reaching conclusions."],
+      ["Assess", "verb", "Baholamoq", "Оценивать", "To judge the quality or importance of something.", "The report assesses the impact of technology."],
+      ["Evaluate", "verb", "Baholamoq; tahliliy xulosa qilmoq", "Оценивать", "To determine the value or effectiveness of something.", "The study evaluates different teaching methods."],
+      ["Examine", "verb", "Tekshirmoq; ko‘rib chiqmoq", "Изучать; исследовать", "To inspect or study something closely.", "The article examines social inequality."],
+      ["Investigate", "verb", "Tergov qilmoq; tadqiq qilmoq", "Исследовать", "To study a subject to discover facts.", "Scientists investigate the causes of pollution."],
+      ["Demonstrate", "verb", "Ko‘rsatib bermoq; isbotlamoq", "Демонстрировать", "To show clearly that something exists or is true.", "The results demonstrate the importance of education."],
+      ["Illustrate", "verb", "Misol bilan tushuntirmoq", "Иллюстрировать", "To explain something using examples or pictures.", "The graph illustrates changes in population."],
+      ["Indicate", "verb", "Ko‘rsatmoq; bildirmoq", "Указывать", "To show that something is likely or true.", "The findings indicate a positive trend."],
+      ["Establish", "verb", "Aniqlamoq; tashkil etmoq", "Устанавливать", "To prove something or create something firmly.", "The research establishes a connection between the variables."],
+      ["Identify", "verb", "Aniqlamoq; tanib olmoq", "Выявлять; определять", "To recognise or discover something.", "The study identifies several major problems."],
+      ["Determine", "verb", "Belgilamoq; aniqlamoq", "Определять", "To discover something or make a decision.", "Several factors determine academic performance."],
+      ["Suggest", "verb", "Taklif qilmoq; ko‘rsatmoq", "Предполагать; предлагать", "To present an idea or possibility.", "The evidence suggests that the policy was effective."],
+      ["Imply", "verb", "Bilvosita anglatmoq", "Подразумевать", "To communicate an idea without stating it directly.", "The statement implies that further action is necessary."],
+      ["Emphasise", "verb", "Ta'kidlamoq", "Подчёркивать", "To give special importance to something.", "The author emphasises the value of cooperation."],
+      ["Highlight", "verb", "Ajratib ko‘rsatmoq", "Выделять; подчёркивать", "To draw attention to something important.", "The report highlights regional differences."],
+      ["Clarify", "verb", "Aniqlashtirmoq; tushuntirmoq", "Разъяснять", "To make an idea easier to understand.", "The teacher clarified the main argument."],
+      ["Interpret", "verb", "Talqin qilmoq", "Интерпретировать", "To explain the meaning of information.", "Different readers may interpret the results differently."],
+      ["Illustrative", "adjective", "Misol tariqasidagi", "Иллюстративный", "Helping to explain or demonstrate something.", "The author provided illustrative examples."],
+      ["Relevant", "adjective", "Aloqador; tegishli", "Актуальный; относящийся к делу", "Closely connected with the subject being discussed.", "Students should include relevant evidence."],
+      ["Irrelevant", "adjective", "Aloqasiz; tegishli bo‘lmagan", "Не относящийся к делу", "Not connected with the subject.", "Irrelevant information weakens an argument."],
+      ["Significant", "adjective", "Muhim; sezilarli", "Значительный", "Important or large enough to be noticed.", "There was a significant increase in employment."],
+      ["Significance", "noun", "Ahamiyat; muhimlik", "Значимость", "The importance or meaning of something.", "The study explains the significance of the findings."],
+      ["Considerable", "adjective", "Sezilarli; anchagina", "Значительный", "Large in amount or degree.", "The project requires considerable investment."],
+      ["Substantial", "adjective", "Salmoqli; katta", "Существенный", "Large in amount, value or importance.", "The policy produced substantial improvements."],
+      ["Marginal", "adjective", "Juda kichik; ozgina", "Незначительный; предельный", "Very small or limited in importance.", "The new system resulted in marginal improvements."],
+      ["Gradual", "adjective", "Asta-sekin", "Постепенный", "Happening slowly over time.", "The country experienced gradual economic growth."],
+      ["Gradually", "adverb", "Asta-sekinlik bilan", "Постепенно", "In a slow and continuous way.", "Public attitudes gradually changed."],
+      ["Rapid", "adjective", "Tez; jadal", "Быстрый", "Happening very quickly.", "Rapid technological development has changed communication."],
+      ["Rapidly", "adverb", "Tez sur'atda", "Быстро", "At a fast speed.", "The population is growing rapidly."],
+      ["Steady", "adjective", "Barqaror; bir maromdagi", "Стабильный; устойчивый", "Regular and continuous without major changes.", "The company recorded steady progress."],
+      ["Steadily", "adverb", "Barqaror ravishda", "Стабильно", "In a regular and continuous manner.", "Living standards have improved steadily."],
+      ["Fluctuate", "verb", "O‘zgarib turmoq", "Колебаться", "To rise and fall irregularly.", "Food prices often fluctuate."],
+      ["Fluctuation", "noun", "O‘zgarish; tebranish", "Колебание", "An irregular rise and fall.", "The graph shows fluctuations in demand."],
+      ["Consistent", "adjective", "Izchil; barqaror", "Последовательный; стабильный", "Remaining the same or following a clear pattern.", "The results were consistent with earlier research."],
+      ["Consistency", "noun", "Izchillik; barqarorlik", "Последовательность; стабильность", "The quality of remaining consistent.", "Consistency is important in academic writing."],
+      ["Predominant", "adjective", "Ustun; asosiy", "Преобладающий", "More common or important than others.", "Agriculture remains a predominant economic activity."],
+      ["Predominantly", "adverb", "Asosan; ko‘proq", "Преимущественно", "Mainly or mostly.", "The region is predominantly agricultural."],
+      ["Widespread", "adjective", "Keng tarqalgan", "Широко распространённый", "Existing or happening across a large area.", "Internet access is now widespread."],
+      ["Prevalent", "adjective", "Keng tarqalgan; ko‘p uchraydigan", "Распространённый", "Common or frequently found.", "This problem is prevalent in large cities."],
+      ["Prevalence", "noun", "Tarqalish darajasi", "Распространённость", "The fact or degree of being common.", "The study measured the prevalence of the disease."],
+      ["Approximately", "adverb", "Taxminan", "Приблизительно", "Almost but not exactly.", "Approximately half of the participants agreed."],
+      ["Proportion", "noun", "Ulush; nisbat", "Доля; пропорция", "A part of a whole expressed in relation to the whole.", "A large proportion of students use digital resources."],
+      ["Percentage", "noun", "Foiz", "Процент", "A proportion expressed as a number out of one hundred.", "The percentage of online shoppers increased."],
+      ["Majority", "noun", "Ko‘pchilik", "Большинство", "More than half of a group.", "The majority of respondents supported the proposal."],
+      ["Minority", "noun", "Ozchilik", "Меньшинство", "A smaller part of a group.", "A minority of participants disagreed."],
+      ["Whereas", "conjunction", "Holbuki; aksincha", "Тогда как", "Used to contrast two different facts.", "Urban populations increased, whereas rural populations declined."],
+      ["Nevertheless", "adverb", "Shunga qaramay", "Тем не менее", "Despite what has just been mentioned.", "The task was difficult; nevertheless, she completed it."],
+      ["Furthermore", "adverb", "Bundan tashqari", "Кроме того", "In addition to what has already been stated.", "Furthermore, the policy could reduce costs."],
+      ["Consequently", "adverb", "Natijada; oqibatda", "Следовательно", "As a result of something.", "Demand increased; consequently, prices rose."],
+      ["Ultimately", "adverb", "Oxir-oqibat", "В конечном итоге", "Finally or after considering everything.", "Ultimately, education benefits society."]
+    ]
+  }
+];
+
+preAdvancedSetsPart10.forEach(set => {
+  window.VOCAB_SETS.push(
+    createVocabSet("Pre-Advanced", set.name, set.words)
+  );
+});
+
+console.log("EIZ Pre-Advanced vocabulary: 500 words loaded.");
