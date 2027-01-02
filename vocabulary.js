@@ -213,3 +213,69 @@ beginnerSetsPart3.forEach(set => {
 });
 
 console.log("EIZ Beginner vocabulary: 150 words loaded.");
+
+const beginnerSetsPart4 = [
+  {
+    name: "Education and School",
+    words: [
+      ["School","noun","maktab","школа","A place where children learn.","My school is near my home."],
+      ["University","noun","universitet","университет","An institution where people study for degrees.","She wants to attend university."],
+      ["College","noun","kollej","колледж","An educational institution for further study.","He studies at a local college."],
+      ["Class","noun","sinf, dars","класс, урок","A group of students or a lesson.","Our English class starts at nine."],
+      ["Classroom","noun","sinf xonasi","классная комната","A room where students have lessons.","The classroom is bright."],
+      ["Lesson","noun","dars","урок","A period of teaching.","Today's lesson was interesting."],
+      ["Subject","noun","fan","предмет","An area of study.","Mathematics is my favourite subject."],
+      ["English","noun","ingliz tili","английский язык","A language spoken in many countries.","I study English every day."],
+      ["Mathematics","noun","matematika","математика","The study of numbers and calculations.","Mathematics helps develop logical thinking."],
+      ["Science","noun","fan, ilm-fan","наука","The study of the natural world.","Science explains how nature works."],
+      ["History","noun","tarix","история","The study of past events.","We learned about ancient history."],
+      ["Geography","noun","geografiya","география","The study of places and the Earth.","Geography is an interesting subject."],
+      ["Literature","noun","adabiyot","литература","Written artistic works and their study.","She enjoys studying literature."],
+      ["Language","noun","til","язык","A system of communication.","Learning another language takes time."],
+      ["Book","noun","kitob","книга","A written or printed work.","I borrowed a book from the library."],
+      ["Notebook","noun","daftar","тетрадь","A book used for writing notes.","Write the answer in your notebook."],
+      ["Dictionary","noun","lug‘at","словарь","A book or resource explaining words.","I use a dictionary to learn vocabulary."],
+      ["Library","noun","kutubxona","библиотека","A place where books can be read or borrowed.","The library is quiet."],
+      ["Page","noun","sahifa","страница","One side of a sheet in a book.","Read the first page."],
+      ["Paper","noun","qog‘oz","бумага","Thin material used for writing or printing.","Please give me a piece of paper."],
+      ["Pen","noun","ruchka","ручка","A tool used for writing with ink.","My pen is blue."],
+      ["Pencil","noun","qalam","карандаш","A tool used for writing or drawing.","I need a pencil."],
+      ["Eraser","noun","o‘chirg‘ich","ластик","An object used to remove pencil marks.","Can I borrow your eraser?"],
+      ["Ruler","noun","chizg‘ich","линейка","A straight tool used for measuring.","Use a ruler to draw a line."],
+      ["Board","noun","doska","доска","A flat surface used for writing or displaying information.","The teacher wrote on the board."],
+      ["Computer","noun","kompyuter","компьютер","An electronic device for processing information.","Students use computers in class."],
+      ["Homework","noun","uy vazifasi","домашнее задание","Schoolwork completed outside class.","I finished my homework early."],
+      ["Project","noun","loyiha","проект","A planned piece of work.","Our group started a science project."],
+      ["Question","noun","savol","вопрос","A sentence asking for information.","Please answer the question."],
+      ["Answer","noun/verb","javob; javob bermoq","ответ; отвечать","A response to a question.","I know the answer."],
+      ["Example","noun","misol","пример","Something that shows how a rule works.","The teacher gave an example."],
+      ["Exercise","noun","mashq","упражнение","A task designed for practice.","Complete exercise five."],
+      ["Test","noun","test, sinov","тест","An examination of knowledge or ability.","We have a vocabulary test."],
+      ["Exam","noun","imtihon","экзамен","A formal test of knowledge.","My exam is next week."],
+      ["Mark","noun","baho, ball","оценка","A score given for schoolwork.","She received a high mark."],
+      ["Grade","noun","baho, sinf","оценка, класс","A result or level in education.","He got a good grade."],
+      ["Certificate","noun","sertifikat","сертификат","An official document proving achievement.","She received an English certificate."],
+      ["Graduate","verb/noun","bitirmoq; bitiruvchi","оканчивать; выпускник","To complete a course of study.","He hopes to graduate next year."],
+      ["Learn","verb","o‘rganmoq","учить, узнавать","To gain knowledge or a skill.","I want to learn English."],
+      ["Study","verb","o‘qimoq, o‘rganmoq","учиться","To spend time learning.","I study for two hours."],
+      ["Teach","verb","o‘qitmoq","преподавать","To help someone learn.","Teachers teach new ideas."],
+      ["Explain","verb","tushuntirmoq","объяснять","To make something clear.","Please explain this rule."],
+      ["Understand","verb","tushunmoq","понимать","To know the meaning of something.","I understand the lesson."],
+      ["Remember","verb","eslab qolmoq","помнить","To keep something in your memory.","Remember these new words."],
+      ["Forget","verb","unutmoq","забывать","To fail to remember something.","Don't forget your notebook."],
+      ["Improve","verb","yaxshilamoq","улучшать","To make something better.","Practice will improve your English."],
+      ["Practise","verb","mashq qilmoq","практиковаться","To do something repeatedly to develop a skill.","I practise speaking every day."],
+      ["Repeat","verb","takrorlamoq","повторять","To say or do something again.","Please repeat the sentence."],
+      ["Translate","verb","tarjima qilmoq","переводить","To change words into another language.","Translate this paragraph into Uzbek."],
+      ["Prepare","verb","tayyorlanmoq","готовиться","To get ready for something.","I prepare for my exam."]
+    ]
+  }
+];
+
+beginnerSetsPart4.forEach(set => {
+  window.VOCAB_SETS.push(
+    createVocabSet("Beginner", set.name, set.words)
+  );
+});
+
+console.log("EIZ Beginner vocabulary: 200 words loaded.");
