@@ -1517,3 +1517,68 @@ advancedSetsPart4.forEach(set => {
 });
 
 console.log("EIZ Advanced vocabulary: 200 words loaded.");
+const advancedSetsPart5 = [
+  {
+    name: "Law, Justice and Human Rights",
+    words: [
+      ["jurisdiction", "noun", "sudlov vakolati", "юрисдикция", "The official authority of a court or institution to make legal decisions.", "The court has jurisdiction over the dispute."],
+      ["legislation", "noun", "qonunchilik", "законодательство", "Laws considered collectively or the process of making laws.", "New legislation aims to protect consumers."],
+      ["litigation", "noun", "sud jarayoni", "судебное разбирательство", "The process of taking legal action.", "The company faced lengthy litigation."],
+      ["prosecution", "noun", "jinoiy ta'qib", "обвинение", "The process of bringing someone to court for a crime.", "The prosecution presented substantial evidence."],
+      ["indictment", "noun", "rasmiy ayblov", "обвинительное заключение", "A formal accusation that someone has committed a crime.", "The indictment contained several serious charges."],
+      ["acquittal", "noun", "oqlanish", "оправдание", "A legal decision that someone is not guilty.", "The defendant celebrated his acquittal."],
+      ["jurisprudence", "noun", "huquqshunoslik nazariyasi", "юриспруденция", "The theory and philosophy of law.", "She studied jurisprudence at university."],
+      ["precedent", "noun", "huquqiy namuna", "прецедент", "An earlier decision used as an example in later cases.", "The ruling established an important precedent."],
+      ["statute", "noun", "qonun hujjati", "законодательный акт", "A written law formally passed by a legislative body.", "The statute regulates employment conditions."],
+      ["amendment", "noun", "tuzatish; o'zgartirish", "поправка", "A formal change made to a law or document.", "The amendment strengthened privacy protections."],
+      ["constitutional", "adjective", "konstitutsiyaviy", "конституционный", "Relating to a country's constitution.", "The proposal raised constitutional concerns."],
+      ["sovereignty", "noun", "suverenitet", "суверенитет", "The authority of a state to govern itself independently.", "National sovereignty remains a central principle."],
+      ["immunity", "noun", "huquqiy daxlsizlik", "иммунитет", "Protection from certain legal responsibilities or prosecution.", "Diplomatic immunity is recognised under international law."],
+      ["extradition", "noun", "ekstraditsiya", "экстрадиция", "The official transfer of a person to another country for legal proceedings.", "The government considered the extradition request."],
+      ["juror", "noun", "sud hay'ati a'zosi", "присяжный заседатель", "A member of a jury who decides a case.", "Each juror considered the available evidence."],
+      ["testimony", "noun", "guvohlik", "свидетельские показания", "A formal statement given by a witness.", "Her testimony clarified several important details."],
+      ["allegation", "noun", "da'vo; ayblov", "обвинение; утверждение", "A claim that someone has done something wrong, not yet proven.", "The allegation required further investigation."],
+      ["defamation", "noun", "tuhmat; obro'sizlantirish", "клевета", "The act of damaging someone's reputation through false statements.", "The journalist faced a defamation lawsuit."],
+      ["negligence", "noun", "e'tiborsizlik", "халатность", "Failure to take reasonable care.", "The accident was attributed to professional negligence."],
+      ["liability", "noun", "huquqiy javobgarlik", "ответственность", "Legal responsibility for something.", "The contract clearly defines financial liability."],
+      ["accountability", "noun", "hisobdorlik", "подотчётность", "The obligation to explain and accept responsibility for actions.", "Public accountability strengthens democratic institutions."],
+      ["impartiality", "noun", "xolislik", "беспристрастность", "The quality of being fair and not favouring either side.", "Judicial impartiality is essential for public trust."],
+      ["arbitrary", "adjective", "o'zboshimcha; asossiz", "произвольный", "Based on personal preference rather than reason or established rules.", "Arbitrary decisions can undermine public confidence."],
+      ["discretion", "noun", "ixtiyoriy vakolat", "усмотрение", "The freedom to make decisions within certain limits.", "The judge exercised discretion carefully."],
+      ["redress", "noun", "zararni qoplash; adolatni tiklash", "возмещение; восстановление справедливости", "A remedy or compensation for a wrong.", "Victims sought legal redress."],
+      ["restitution", "noun", "zararni qaytarish", "возмещение ущерба", "The act of returning something or compensating for a loss.", "The court ordered restitution to the victims."],
+      ["reconciliation", "noun", "yarashuv; murosaga kelish", "примирение", "The restoration of friendly relations after disagreement or conflict.", "The agreement promoted national reconciliation."],
+      ["discrimination", "noun", "kamsitish", "дискриминация", "Unfair treatment based on personal characteristics.", "The law prohibits discrimination in employment."],
+      ["persecution", "noun", "ta'qib qilish", "преследование", "Cruel or unfair treatment because of beliefs or identity.", "The organisation documented cases of persecution."],
+      ["marginalisation", "noun", "chetda qoldirish", "маргинализация", "The process of treating a group as unimportant or excluding it.", "Marginalisation can restrict access to education."],
+      ["emancipation", "noun", "ozodlikka chiqarish", "освобождение", "The process of gaining freedom from legal or social restrictions.", "The movement demanded women's emancipation."],
+      ["prohibition", "noun", "taqiq", "запрет", "An official rule that prevents something.", "The prohibition applies to certain harmful practices."],
+      ["enforcement", "noun", "qonunni ijro etish", "обеспечение соблюдения закона", "The act of making sure that laws and rules are obeyed.", "Effective enforcement is necessary for legal reform."],
+      ["compliance", "noun", "qoidalarga rioya qilish", "соблюдение", "The act of following laws, rules or requirements.", "The organisation improved its regulatory compliance."],
+      ["sanction", "noun", "sanksiya; jazo chorasi", "санкция", "An official penalty imposed for breaking a rule or law.", "The country faced international sanctions."],
+      ["deterrence", "noun", "oldini olish; tiyib turish", "сдерживание", "The use of measures intended to discourage harmful behaviour.", "The policy focuses on deterrence rather than punishment."],
+      ["rehabilitation", "noun", "qayta moslashtirish", "реабилитация", "The process of helping someone return to a healthy or productive life.", "Rehabilitation can support successful reintegration."],
+      ["incarceration", "noun", "qamoqqa olish", "заключение", "The act of putting someone in prison.", "The report examined the effects of incarceration."],
+      ["detention", "noun", "hibsda saqlash", "задержание", "The act of keeping someone in official custody.", "The organisation questioned the legality of the detention."],
+      ["asylum", "noun", "boshpana", "убежище", "Protection given by a country to someone escaping danger or persecution.", "The family applied for political asylum."],
+      ["refugee", "noun", "qochoq", "беженец", "A person forced to leave their country because of danger or persecution.", "The programme provides assistance to refugees."],
+      ["statelessness", "noun", "fuqaroliksizlik", "безгражданство", "The condition of not being recognised as a citizen by any country.", "Statelessness can prevent people from accessing basic rights."],
+      ["humanitarian", "adjective", "insonparvarlikka oid", "гуманитарный", "Concerned with reducing suffering and protecting human welfare.", "Humanitarian organisations delivered emergency assistance."],
+      ["atrocity", "noun", "o'ta shafqatsiz jinoyat", "зверство", "An extremely cruel or violent act.", "The investigation documented serious atrocities."],
+      ["impunity", "noun", "jazosizlik", "безнаказанность", "Freedom from punishment for wrongdoing.", "The report criticised the culture of impunity."],
+      ["accountable", "adjective", "javobgar; hisobdor", "подотчётный", "Required to explain or accept responsibility for actions.", "Officials must remain accountable to the public."],
+      ["unconstitutional", "adjective", "konstitutsiyaga zid", "неконституционный", "Contrary to the principles or rules of a constitution.", "The court declared the measure unconstitutional."],
+      ["enfranchisement", "noun", "saylov huquqini berish", "предоставление избирательных прав", "The granting of voting rights to a person or group.", "The reform expanded political enfranchisement."],
+      ["injunction", "noun", "sud taqiqi", "судебный запрет", "A court order requiring someone to do or stop doing something.", "The company received an injunction."],
+      ["arbitration", "noun", "hakamlik orqali nizoni hal qilish", "арбитраж", "A process in which an independent person settles a dispute.", "Both parties agreed to arbitration."]
+    ]
+  }
+];
+
+advancedSetsPart5.forEach(set => {
+  window.VOCAB_SETS.push(
+    createVocabSet("Advanced", set.name, set.words)
+  );
+});
+
+console.log("EIZ Advanced vocabulary: 250 words loaded.");
