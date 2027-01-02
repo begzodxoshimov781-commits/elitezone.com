@@ -857,7 +857,78 @@
     `).join("");
 
   }
+// ==========================================
+// VOCABULARY LEVEL SELECTION
+// ==========================================
 
+function initializeVocabularyLevels() {
+
+  const cards = Array.from(
+    document.querySelectorAll("[data-vocab-level]")
+  );
+
+  const availableLevels = new Set(
+    vocabularySets.map(set => set.level)
+  );
+
+  function chooseLevel(level) {
+
+    if (!availableLevels.has(level)) {
+      console.error("Vocabulary level not found:", level);
+      return;
+    }
+
+    activeVocabularyLevel = level;
+
+    const firstSetIndex = vocabularySets.findIndex(
+      set => set.level === level
+    );
+
+    if (firstSetIndex !== -1) {
+      activeSetIndex = firstSetIndex;
+    }
+
+    cards.forEach(card => {
+
+      const active = card.dataset.vocabLevel === level;
+
+      card.classList.toggle("active", active);
+
+      card.setAttribute("aria-pressed", String(active));
+
+    });
+
+    if ($("vocabSearch")) {
+      $("vocabSearch").value = "";
+    }
+
+    if ($("quizPanel")) {
+      $("quizPanel").style.display = "none";
+    }
+
+    renderVocabularySets();
+
+    renderVocabulary();
+
+  }
+
+  cards.forEach(card => {
+
+    card.addEventListener("click", () => {
+      chooseLevel(card.dataset.vocabLevel);
+    });
+
+  });
+
+  const selectedCard = cards.find(
+    card => card.classList.contains("active")
+  );
+
+  chooseLevel(
+    selectedCard?.dataset.vocabLevel || "Beginner"
+  );
+
+}
   // ==========================================
 
   // INITIALIZE APPLICATION
