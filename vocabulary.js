@@ -739,3 +739,68 @@ preAdvancedSetsPart1.forEach(set => {
 });
 
 console.log("EIZ Pre-Advanced vocabulary: 50 words loaded.");
+const preAdvancedSetsPart3 = [
+  {
+    name: "Business, Work and Careers",
+    words: [
+      ["Employment", "noun", "bandlik", "занятость", "The state of having paid work.", "Employment opportunities are increasing."],
+      ["Unemployment", "noun", "ishsizlik", "безработица", "The state of not having a job.", "Unemployment remains a major concern."],
+      ["Employee", "noun", "xodim", "сотрудник", "A person who works for an organisation.", "Every employee received training."],
+      ["Employer", "noun", "ish beruvchi", "работодатель", "A person or organisation that provides jobs.", "The employer offered flexible hours."],
+      ["Workforce", "noun", "ishchi kuchi", "рабочая сила", "All the people who work for an organisation or country.", "The company has a skilled workforce."],
+      ["Occupation", "noun", "kasb", "профессия", "A person's regular job or profession.", "Teaching is a rewarding occupation."],
+      ["Profession", "noun", "kasb", "профессия", "A job requiring specialised education or training.", "Medicine is a respected profession."],
+      ["Career", "noun", "karyera", "карьера", "The series of jobs a person has during working life.", "She wants a career in finance."],
+      ["Career path", "noun", "kasbiy yo‘l", "карьерный путь", "The direction someone takes in their working life.", "He planned his career path carefully."],
+      ["Qualification", "noun", "malaka", "квалификация", "An official skill or certificate needed for a job.", "This position requires a teaching qualification."],
+      ["Qualified", "adjective", "malakali", "квалифицированный", "Having the necessary skills or certificates.", "We need a qualified accountant."],
+      ["Skill", "noun", "ko‘nikma", "навык", "The ability to do something well.", "Communication is an important skill."],
+      ["Expertise", "noun", "mutaxassislik mahorati", "экспертные знания", "Special knowledge or skill in a particular area.", "She has expertise in marketing."],
+      ["Experience", "noun", "tajriba", "опыт", "Knowledge or ability gained through practice.", "Previous experience is preferred."],
+      ["Internship", "noun", "amaliyot", "стажировка", "A temporary period of practical work experience.", "I applied for a summer internship."],
+      ["Recruitment", "noun", "ishga qabul qilish", "набор персонала", "The process of finding and hiring employees.", "Recruitment takes several weeks."],
+      ["Recruit", "verb", "ishga yollamoq", "нанимать", "To find and employ new workers.", "The company plans to recruit graduates."],
+      ["Applicant", "noun", "arizachi", "кандидат", "A person who formally requests a job or position.", "Each applicant completed an interview."],
+      ["Candidate", "noun", "nomzod", "кандидат", "A person being considered for a position.", "The candidate answered confidently."],
+      ["Interview", "noun", "suhbat", "собеседование", "A formal meeting to assess someone's suitability for a job.", "She prepared for the interview."],
+      ["Vacancy", "noun", "bo‘sh ish o‘rni", "вакансия", "A job that is available to be filled.", "There is a vacancy in the sales department."],
+      ["Salary", "noun", "maosh", "зарплата", "A fixed amount of money paid regularly for work.", "The position offers a competitive salary."],
+      ["Wage", "noun", "ish haqi", "заработная плата", "Money paid for work, often calculated hourly or daily.", "Workers demanded higher wages."],
+      ["Income", "noun", "daromad", "доход", "Money received from work or other sources.", "Their household income increased."],
+      ["Bonus", "noun", "mukofot puli", "премия", "Extra money given for good performance.", "Employees received an annual bonus."],
+      ["Promotion", "noun", "lavozim ko‘tarilishi", "повышение", "Movement to a more senior position.", "He received a promotion last month."],
+      ["Resign", "verb", "iste'foga chiqmoq", "увольняться", "To officially leave a job.", "She decided to resign from her position."],
+      ["Retire", "verb", "nafaqaga chiqmoq", "выходить на пенсию", "To stop working, usually because of age.", "My grandfather plans to retire soon."],
+      ["Retirement", "noun", "nafaqaga chiqish", "выход на пенсию", "The period of life after someone stops working.", "They are saving money for retirement."],
+      ["Workload", "noun", "ish hajmi", "рабочая нагрузка", "The amount of work someone has to complete.", "My workload increased this week."],
+      ["Deadline", "noun", "oxirgi muddat", "крайний срок", "The latest time by which something must be completed.", "We must meet the deadline."],
+      ["Productivity", "noun", "unumdorlik", "производительность", "The amount of useful work completed in a period.", "Good planning improves productivity."],
+      ["Productive", "adjective", "unumli", "продуктивный", "Achieving a useful amount of work.", "It was a productive meeting."],
+      ["Performance", "noun", "samaradorlik", "результативность", "How well someone carries out a task.", "The manager evaluated staff performance."],
+      ["Professional", "adjective", "professional", "профессиональный", "Showing the standards and behaviour expected at work.", "She maintained a professional attitude."],
+      ["Professionalism", "noun", "professionallik", "профессионализм", "The skill and behaviour expected from a professional.", "Professionalism builds trust."],
+      ["Leadership", "noun", "yetakchilik", "лидерство", "The ability to guide or manage others.", "Effective leadership improves teamwork."],
+      ["Management", "noun", "boshqaruv", "управление", "The process of organising and controlling work.", "Good management is essential."],
+      ["Managerial", "adjective", "boshqaruvga oid", "управленческий", "Related to managing people or organisations.", "She has managerial responsibilities."],
+      ["Entrepreneur", "noun", "tadbirkor", "предприниматель", "A person who starts and develops a business.", "The entrepreneur launched a new company."],
+      ["Entrepreneurship", "noun", "tadbirkorlik", "предпринимательство", "The activity of starting and running businesses.", "Entrepreneurship can create jobs."],
+      ["Enterprise", "noun", "korxona", "предприятие", "A business or organisation.", "The enterprise expanded internationally."],
+      ["Investment", "noun", "investitsiya", "инвестиция", "Money or resources put into something for future benefit.", "The project requires significant investment."],
+      ["Investor", "noun", "investor", "инвестор", "A person or organisation that invests money.", "The investor supported the startup."],
+      ["Profit", "noun", "foyda", "прибыль", "Money remaining after costs are paid.", "The business made a profit."],
+      ["Revenue", "noun", "tushum", "выручка", "Money a business receives from its activities.", "Annual revenue increased."],
+      ["Expenditure", "noun", "xarajat", "расходы", "Money spent by a person or organisation.", "The company reduced unnecessary expenditure."],
+      ["Budget", "noun", "byudjet", "бюджет", "A plan for income and spending.", "We need to manage our budget."],
+      ["Strategy", "noun", "strategiya", "стратегия", "A plan designed to achieve a particular goal.", "The company developed a marketing strategy."],
+      ["Negotiation", "noun", "muzokara", "переговоры", "A discussion aimed at reaching an agreement.", "The negotiation lasted two hours."]
+    ]
+  }
+];
+
+preAdvancedSetsPart3.forEach(set => {
+  window.VOCAB_SETS.push(
+    createVocabSet("Pre-Advanced", set.name, set.words)
+  );
+});
+
+console.log("EIZ Pre-Advanced vocabulary: 150 words loaded.");
