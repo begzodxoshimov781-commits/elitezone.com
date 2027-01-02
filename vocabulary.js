@@ -1127,3 +1127,68 @@ preAdvancedSetsPart8.forEach(set => {
 });
 
 console.log("EIZ Pre-Advanced vocabulary: 400 words loaded.");
+const preAdvancedSetsPart9 = [
+  {
+    name: "Economy and Consumerism",
+    words: [
+      ["Economy", "noun", "Iqtisodiyot", "Экономика", "The system of production, trade and consumption in a country.", "A strong economy can create employment opportunities."],
+      ["Economic", "adjective", "Iqtisodiy", "Экономический", "Relating to the economy.", "The country faces several economic challenges."],
+      ["Economical", "adjective", "Tejamkor", "Экономичный", "Using money or resources carefully.", "Public transport is an economical way to travel."],
+      ["Economics", "noun", "Iqtisodiyot fani", "Экономика как наука", "The study of how money and resources are used.", "She is studying economics at university."],
+      ["Economic growth", "noun", "Iqtisodiy o‘sish", "Экономический рост", "An increase in the production of goods and services.", "Investment can contribute to economic growth."],
+      ["Recession", "noun", "Iqtisodiy pasayish", "Рецессия", "A period when economic activity declines.", "The recession affected many small businesses."],
+      ["Inflation", "noun", "Inflyatsiya", "Инфляция", "A general increase in prices over time.", "High inflation reduces purchasing power."],
+      ["Deflation", "noun", "Deflyatsiya", "Дефляция", "A general decrease in prices over time.", "Deflation can discourage consumer spending."],
+      ["Unemployment", "noun", "Ishsizlik", "Безработица", "The state of not having a job while seeking work.", "Youth unemployment remains a major concern."],
+      ["Unemployed", "adjective", "Ishsiz", "Безработный", "Without a paid job.", "The programme supports unemployed people."],
+      ["Employment", "noun", "Bandlik; ish bilan ta'minlanish", "Занятость; трудоустройство", "The condition of having paid work.", "Education can improve employment prospects."],
+      ["Workforce", "noun", "Mehnat kuchi", "Рабочая сила", "The people who are available to work.", "The workforce needs new digital skills."],
+      ["Productivity", "noun", "Mehnat unumdorligi", "Производительность", "The amount of work produced in a given period.", "Technology can improve workplace productivity."],
+      ["Productive", "adjective", "Unumdor; samarali", "Продуктивный", "Achieving useful results.", "The meeting was highly productive."],
+      ["Income", "noun", "Daromad", "Доход", "Money received from work or other sources.", "Household income affects living standards."],
+      ["Disposable income", "noun", "Erkin sarflash mumkin bo‘lgan daromad", "Располагаемый доход", "Money available after essential expenses and taxes.", "Higher disposable income may increase consumer spending."],
+      ["Expenditure", "noun", "Xarajat", "Расходы", "The money spent on goods and services.", "Government expenditure on education has increased."],
+      ["Revenue", "noun", "Tushum; daromad", "Выручка; доход", "Money received by a business or government.", "Tourism generates revenue for local communities."],
+      ["Profit", "noun", "Foyda", "Прибыль", "Money remaining after costs are paid.", "The company reported a higher profit."],
+      ["Profitable", "adjective", "Foydali; daromadli", "Прибыльный", "Producing financial gain.", "The investment proved profitable."],
+      ["Loss", "noun", "Zarar", "Убыток", "Money lost by a business or individual.", "The business experienced a financial loss."],
+      ["Investment", "noun", "Investitsiya; sarmoya", "Инвестиция", "Money or resources used to generate future benefits.", "Investment in infrastructure supports development."],
+      ["Investor", "noun", "Investor; sarmoyador", "Инвестор", "A person or organisation that invests money.", "The project attracted several investors."],
+      ["Entrepreneur", "noun", "Tadbirkor", "Предприниматель", "A person who starts and manages a business.", "The entrepreneur launched an innovative company."],
+      ["Entrepreneurship", "noun", "Tadbirkorlik", "Предпринимательство", "The activity of creating and managing businesses.", "Entrepreneurship can encourage innovation."],
+      ["Enterprise", "noun", "Korxona; tadbirkorlik faoliyati", "Предприятие", "A business or organisation.", "Small enterprises play a vital economic role."],
+      ["Consumer", "noun", "Iste'molchi", "Потребитель", "A person who buys or uses goods and services.", "Consumers increasingly prefer sustainable products."],
+      ["Consumerism", "noun", "Iste'molchilik madaniyati", "Потребительство", "A social focus on buying and owning goods.", "Consumerism can encourage unnecessary spending."],
+      ["Consumption", "noun", "Iste'mol", "Потребление", "The use of goods and services.", "Energy consumption has increased worldwide."],
+      ["Consumer behaviour", "noun", "Iste'molchi xulq-atvori", "Потребительское поведение", "The way people choose and purchase products.", "Advertising can influence consumer behaviour."],
+      ["Purchasing power", "noun", "Xarid qobiliyati", "Покупательная способность", "The amount of goods people can buy with their money.", "Inflation can weaken purchasing power."],
+      ["Affordability", "noun", "Moliyaviy jihatdan hamyonboplik", "Доступность по цене", "The quality of being reasonably priced.", "Housing affordability is a serious issue."],
+      ["Affordable", "adjective", "Hamyonbop", "Доступный по цене", "Not too expensive for people to buy.", "Affordable housing is essential for families."],
+      ["Expenditure pattern", "noun", "Xarajatlar tarkibi", "Структура расходов", "The way money is spent over time.", "Household expenditure patterns vary between regions."],
+      ["Budget", "noun/verb", "Byudjet; xarajatlarni rejalashtirmoq", "Бюджет; планировать расходы", "A financial plan for income and spending.", "Students should learn how to manage a budget."],
+      ["Budgeting", "noun", "Byudjetni rejalashtirish", "Планирование бюджета", "The process of planning how money will be spent.", "Budgeting helps households control expenses."],
+      ["Savings", "noun", "Jamg‘arma", "Сбережения", "Money kept for future use.", "Regular savings can provide financial security."],
+      ["Debt", "noun", "Qarz", "Долг", "Money that is owed to another person or organisation.", "Excessive debt can create financial difficulties."],
+      ["Loan", "noun", "Kredit; qarz", "Кредит; заём", "Money borrowed that must usually be repaid.", "The business applied for a bank loan."],
+      ["Interest rate", "noun", "Foiz stavkasi", "Процентная ставка", "The percentage charged or earned on borrowed money.", "Interest rates influence borrowing decisions."],
+      ["Taxation", "noun", "Soliqqa tortish", "Налогообложение", "The system of collecting taxes.", "Taxation provides funding for public services."],
+      ["Taxpayer", "noun", "Soliq to‘lovchi", "Налогоплательщик", "A person or organisation that pays taxes.", "Taxpayers expect public money to be used responsibly."],
+      ["Subsidy", "noun", "Subsidiya", "Субсидия", "Financial support provided to reduce costs.", "The government introduced a subsidy for farmers."],
+      ["Trade", "noun/verb", "Savdo; savdo qilmoq", "Торговля; торговать", "The buying and selling of goods and services.", "International trade connects national economies."],
+      ["Export", "noun/verb", "Eksport; eksport qilmoq", "Экспорт; экспортировать", "To sell goods or services to another country.", "The country exports agricultural products."],
+      ["Import", "noun/verb", "Import; import qilmoq", "Импорт; импортировать", "To buy goods or services from another country.", "The company imports electronic equipment."],
+      ["Trade deficit", "noun", "Savdo taqchilligi", "Торговый дефицит", "A situation where imports exceed exports.", "A trade deficit may affect the national economy."],
+      ["Competition", "noun", "Raqobat", "Конкуренция", "The activity of businesses trying to attract customers.", "Competition can encourage better products."],
+      ["Competitive", "adjective", "Raqobatbardosh", "Конкурентоспособный", "Able to compete successfully with others.", "The company offers competitive prices."],
+      ["Monopoly", "noun", "Monopoliya", "Монополия", "A market controlled by a single supplier.", "A monopoly may limit consumer choice."]
+    ]
+  }
+];
+
+preAdvancedSetsPart9.forEach(set => {
+  window.VOCAB_SETS.push(
+    createVocabSet("Pre-Advanced", set.name, set.words)
+  );
+});
+
+console.log("EIZ Pre-Advanced vocabulary: 450 words loaded.");
