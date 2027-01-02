@@ -1257,3 +1257,68 @@ preAdvancedSetsPart10.forEach(set => {
 });
 
 console.log("EIZ Pre-Advanced vocabulary: 500 words loaded.");
+const advancedSetsPart1 = [
+  {
+    name: "Society, Human Behaviour and Philosophy",
+    words: [
+      ["Paradigm", "noun", "Fikrlash modeli; paradigma", "Парадигма", "A typical pattern or model of thinking.", "Technology has created a new paradigm in education."],
+      ["Paradigm shift", "noun", "Fikrlashdagi tub o‘zgarish", "Смена парадигмы", "A fundamental change in the way something is understood.", "The internet caused a paradigm shift in communication."],
+      ["Ideology", "noun", "Mafkura", "Идеология", "A system of beliefs and ideas.", "Political ideology can influence public policy."],
+      ["Ideological", "adjective", "Mafkuraviy", "Идеологический", "Relating to a particular system of beliefs.", "The debate revealed ideological differences."],
+      ["Philosophical", "adjective", "Falsafiy", "Философский", "Relating to fundamental questions about life and knowledge.", "The discussion raised philosophical questions."],
+      ["Ethical", "adjective", "Axloqiy; etik", "Этический", "Relating to principles of right and wrong.", "Companies face ethical challenges when using personal data."],
+      ["Ethics", "noun", "Axloq; etika", "Этика", "Moral principles that guide behaviour.", "Professional ethics are essential in medicine."],
+      ["Morality", "noun", "Axloqiylik", "Мораль; нравственность", "Principles concerning right and wrong behaviour.", "Society's views on morality can change over time."],
+      ["Integrity", "noun", "Halollik; vijdonlilik", "Честность; порядочность", "The quality of being honest and having strong moral principles.", "Leaders should demonstrate integrity."],
+      ["Autonomy", "noun", "Mustaqillik; o‘zini o‘zi boshqarish", "Автономия", "The ability to make independent decisions.", "Education can strengthen individual autonomy."],
+      ["Autonomous", "adjective", "Mustaqil; avtonom", "Автономный", "Able to act independently.", "Autonomous decision-making is important in professional life."],
+      ["Accountability", "noun", "Javobgarlik; hisobdorlik", "Подотчётность; ответственность", "The responsibility to explain and accept the results of one's actions.", "Government accountability strengthens public trust."],
+      ["Responsibility", "noun", "Mas'uliyat", "Ответственность", "The duty to deal with something or accept its consequences.", "Social responsibility should be encouraged among businesses."],
+      ["Conscience", "noun", "Vijdon", "Совесть", "The inner sense of what is right and wrong.", "A person's conscience can influence difficult decisions."],
+      ["Empathy", "noun", "Hamdardlik; boshqaning holatini tushunish", "Эмпатия", "The ability to understand another person's feelings.", "Empathy improves relationships between individuals."],
+      ["Compassion", "noun", "Rahm-shafqat", "Сострадание", "Sympathy and concern for people who are suffering.", "Compassion should be reflected in public services."],
+      ["Altruism", "noun", "Beg‘araz yordam; fidoyilik", "Альтруизм", "Concern for the well-being of others without expecting rewards.", "Altruism can encourage community participation."],
+      ["Altruistic", "adjective", "Beg‘araz; fidokorona", "Альтруистический", "Showing concern for others rather than oneself.", "Her altruistic actions benefited the entire community."],
+      ["Resilience", "noun", "Qiyinchiliklardan tiklana olish qobiliyati", "Устойчивость; жизнестойкость", "The ability to recover from difficulties.", "Resilience helps communities overcome economic challenges."],
+      ["Resilient", "adjective", "Bardoshli; chidamli", "Устойчивый; стойкий", "Able to recover quickly from difficulties.", "Resilient individuals adapt to unexpected changes."],
+      ["Adversity", "noun", "Qiyinchilik; musibat", "Невзгоды; трудности", "A difficult or unpleasant situation.", "Education can help people overcome adversity."],
+      ["Ambiguity", "noun", "Noaniqlik; ikki xil ma'no", "Неоднозначность", "The quality of having more than one possible meaning.", "The ambiguity of the statement caused confusion."],
+      ["Ambiguous", "adjective", "Noaniq; ikki ma'noli", "Неоднозначный", "Having more than one possible interpretation.", "The instructions were deliberately ambiguous."],
+      ["Perception", "noun", "Idrok; qarash", "Восприятие", "The way something is understood or interpreted.", "Media coverage can influence public perception."],
+      ["Perceptive", "adjective", "Ziyrak; fahmli", "Проницательный", "Quick to understand and notice things.", "A perceptive observer can recognise subtle social changes."],
+      ["Conformity", "noun", "Moslashish; umumiy qoidalarga bo‘ysunish", "Конформизм", "Behaviour that follows accepted rules or social expectations.", "Excessive conformity may discourage independent thinking."],
+      ["Conform", "verb", "Moslashmoq; qoidalarga amal qilmoq", "Соответствовать; подчиняться", "To behave according to established standards.", "Individuals should not always conform to social pressure."],
+      ["Nonconformity", "noun", "Umumiy qoidalarga mos kelmaslik", "Несоответствие; нонконформизм", "Failure or refusal to follow established customs.", "Nonconformity can encourage creative thinking."],
+      ["Individualism", "noun", "Individualizm; shaxsiy mustaqillik", "Индивидуализм", "The belief that individual freedom and independence are important.", "Individualism is highly valued in some societies."],
+      ["Collectivism", "noun", "Jamoaviylik; kollektivizm", "Коллективизм", "The belief that group interests are more important than individual interests.", "Collectivism emphasises shared social responsibilities."],
+      ["Subjectivity", "noun", "Subyektivlik", "Субъективность", "The influence of personal feelings and opinions.", "Subjectivity can affect the interpretation of historical events."],
+      ["Subjective", "adjective", "Subyektiv", "Субъективный", "Based on personal opinions rather than facts.", "Beauty is often considered a subjective concept."],
+      ["Objectivity", "noun", "Xolislik; obyektivlik", "Объективность", "The quality of being based on facts rather than personal feelings.", "Objectivity is important in academic research."],
+      ["Rationality", "noun", "Aqlga muvofiqlik; oqilonalik", "Рациональность", "The quality of making decisions based on reason.", "Rationality plays a role in economic decision-making."],
+      ["Rational", "adjective", "Oqilona; mantiqiy", "Рациональный", "Based on reason and logical thinking.", "Governments should make rational policy decisions."],
+      ["Irrational", "adjective", "Mantiqsiz; aqlga zid", "Иррациональный", "Not based on reason or logical thinking.", "Irrational fears can influence people's behaviour."],
+      ["Scepticism", "noun", "Shubha bilan qarash", "Скептицизм", "An attitude of questioning whether something is true.", "Healthy scepticism encourages critical thinking."],
+      ["Sceptical", "adjective", "Shubha bilan qaraydigan", "Скептический", "Not easily convinced that something is true.", "Researchers remain sceptical about unsupported claims."],
+      ["Prejudice", "noun", "Xurofot; oldindan salbiy fikr", "Предубеждение", "An unfair opinion formed without sufficient knowledge.", "Education can help reduce prejudice."],
+      ["Prejudiced", "adjective", "Bir tomonlama fikrga ega", "Предубеждённый", "Having an unfair opinion about someone or something.", "Prejudiced attitudes can damage social relationships."],
+      ["Discrimination", "noun", "Kamsitish; diskriminatsiya", "Дискриминация", "Unfair treatment based on personal characteristics.", "Laws should protect individuals from discrimination."],
+      ["Marginalisation", "noun", "Jamiyat chetiga surib qo‘yish", "Маргинализация", "The process of treating a group as less important or excluding it.", "Marginalisation can limit access to education."],
+      ["Marginalise", "verb", "Jamiyat chetiga surmoq", "Маргинализировать", "To treat a person or group as unimportant.", "Certain policies may marginalise vulnerable communities."],
+      ["Alienation", "noun", "Begonalashuv; uzoqlashish", "Отчуждение", "A feeling of isolation or separation from society.", "Rapid urban development may contribute to social alienation."],
+      ["Alienated", "adjective", "Begonalashgan; uzoqlashgan", "Отчуждённый", "Feeling isolated or disconnected from others.", "Some young people feel alienated from political institutions."],
+      ["Solidarity", "noun", "Birdamlik; hamjihatlik", "Солидарность", "Unity and mutual support within a group.", "Community solidarity is vital during difficult periods."],
+      ["Cohesion", "noun", "Jipslik; hamjihatlik", "Сплочённость", "The state of being united and connected.", "Social cohesion contributes to national stability."],
+      ["Coexistence", "noun", "Birgalikda mavjud bo‘lish", "Сосуществование", "The condition of different groups living together peacefully.", "Peaceful coexistence requires mutual respect."],
+      ["Tolerance", "noun", "Bag‘rikenglik; toqat", "Толерантность", "Respect for opinions and practices different from one's own.", "Tolerance is essential in multicultural societies."],
+      ["Intolerance", "noun", "Bag‘rikenglikning yo‘qligi", "Нетолерантность", "Unwillingness to accept different beliefs or behaviour.", "Intolerance can lead to social conflict."]
+    ]
+  }
+];
+
+advancedSetsPart1.forEach(set => {
+  window.VOCAB_SETS.push(
+    createVocabSet("Advanced", set.name, set.words)
+  );
+});
+
+console.log("EIZ Advanced vocabulary: 50 words loaded.");
