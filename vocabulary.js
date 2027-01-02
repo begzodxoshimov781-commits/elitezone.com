@@ -1582,3 +1582,68 @@ advancedSetsPart5.forEach(set => {
 });
 
 console.log("EIZ Advanced vocabulary: 250 words loaded.");
+const advancedSetsPart6 = [
+  {
+    name: "Culture, Arts and Literature",
+    words: [
+      ["aesthetic", "noun/adjective", "estetika; estetik", "эстетика; эстетический", "Relating to beauty, art or the appreciation of beauty.", "The building has considerable aesthetic value."],
+      ["articulate", "verb/adjective", "aniq ifodalamoq; ravon", "чётко выражать; красноречивый", "To express thoughts clearly and effectively.", "The author articulates complex ideas clearly."],
+      ["avant-garde", "adjective/noun", "yangicha; ilg'or san'at", "авангардный; авангард", "New, experimental and unconventional in art or culture.", "The exhibition featured avant-garde artists."],
+      ["canonical", "adjective", "mumtoz; tan olingan", "канонический", "Widely accepted as an important or authoritative example.", "The novel is part of the canonical literature."],
+      ["caricature", "noun", "karikatura", "карикатура", "A humorous or exaggerated representation of a person or thing.", "The cartoon was a political caricature."],
+      ["catharsis", "noun", "ruhiy poklanish", "катарсис", "Emotional release through art or experience.", "The performance offered a sense of catharsis."],
+      ["censorship", "noun", "senzura", "цензура", "The suppression or restriction of information or artistic expression.", "Censorship can limit creative freedom."],
+      ["connotation", "noun", "qo'shimcha ma'no", "коннотация", "An associated or suggested meaning beyond the literal definition.", "The word carries a negative connotation."],
+      ["contemporary", "adjective", "zamonaviy; hozirgi", "современный", "Belonging to the present time.", "Contemporary art often challenges conventions."],
+      ["conventional", "adjective", "an'anaviy; odatiy", "традиционный; общепринятый", "Following established customs or accepted practices.", "The director rejected conventional storytelling."],
+      ["depiction", "noun", "tasvir; ifoda", "изображение", "The representation of someone or something in art or writing.", "The painting offers a vivid depiction of rural life."],
+      ["didactic", "adjective", "ta'limiy; nasihatgo'y", "дидактический", "Intended to teach or communicate a moral lesson.", "The novel has a strongly didactic message."],
+      ["discourse", "noun", "muhokama; nutq", "дискурс; рассуждение", "Communication or discussion about a particular subject.", "The film changed public discourse about identity."],
+      ["eloquence", "noun", "notiqlik; so'zamollik", "красноречие", "The ability to express ideas fluently and persuasively.", "Her eloquence impressed the audience."],
+      ["epic", "noun/adjective", "epik asar; ulkan", "эпос; эпический", "A long narrative work describing heroic events.", "The poem is an epic of national history."],
+      ["evocative", "adjective", "his-tuyg'u uyg'otuvchi", "вызывающий эмоции", "Creating strong memories, feelings or images.", "The music is deeply evocative."],
+      ["exposition", "noun", "bayon; tushuntirish", "изложение", "A detailed explanation or presentation of an idea.", "The opening chapter provides an exposition of the setting."],
+      ["figurative", "adjective", "ko'chma ma'nodagi", "переносный", "Using language symbolically rather than literally.", "The poet relies on figurative language."],
+      ["genre", "noun", "janr", "жанр", "A category of artistic or literary work.", "Historical fiction is a popular literary genre."],
+      ["iconography", "noun", "ramzlar tizimi", "иконография", "The use or study of visual symbols in art.", "The painting's iconography reflects religious traditions."],
+      ["imagery", "noun", "obrazlilik; tasviriy ifoda", "образность", "Descriptive language that creates mental pictures.", "The writer uses powerful natural imagery."],
+      ["interpretation", "noun", "talqin", "интерпретация", "An explanation of the meaning of something.", "Different readers offer different interpretations."],
+      ["irony", "noun", "kinoya", "ирония", "A contrast between what is expected and what actually happens or is meant.", "The story uses irony to criticise social attitudes."],
+      ["juxtaposition", "noun", "yonma-yon qarama-qarshi qo'yish", "сопоставление", "The act of placing contrasting things together.", "The juxtaposition highlights economic inequality."],
+      ["lyrical", "adjective", "lirik; hissiy", "лирический", "Expressing personal emotions in a poetic or musical way.", "The novel contains lyrical descriptions of nature."],
+      ["metaphorical", "adjective", "majoziy; metaforik", "метафорический", "Using a metaphor to represent an idea or experience.", "The journey is a metaphorical search for identity."],
+      ["motif", "noun", "takrorlanuvchi obraz yoki g'oya", "мотив", "A recurring idea, image or element in an artistic work.", "Light is a recurring motif in the novel."],
+      ["narrative", "noun/adjective", "hikoya; bayon", "повествование; повествовательный", "A story or the way events are presented.", "The narrative explores the consequences of ambition."],
+      ["nuance", "noun", "nozik farq; ma'no nozikligi", "оттенок; тонкость", "A small but meaningful difference in expression or meaning.", "The translation preserves the nuances of the original."],
+      ["ornate", "adjective", "bezakli; serhasham", "богато украшенный", "Highly decorated or elaborately designed.", "The palace features ornate ceilings."],
+      ["parody", "noun/verb", "parodiya", "пародия", "An imitation of a work or style for humorous effect.", "The sketch is a parody of a famous drama."],
+      ["protagonist", "noun", "bosh qahramon", "главный герой", "The main character in a story or play.", "The protagonist struggles with moral choices."],
+      ["rhetoric", "noun", "notiqlik san'ati", "риторика", "The art of persuasive speaking or writing.", "The politician's rhetoric influenced public opinion."],
+      ["satire", "noun", "hajv; satira", "сатира", "The use of humour or criticism to expose weaknesses in society.", "The novel is a satire of political corruption."],
+      ["symbolism", "noun", "ramziylik", "символизм", "The use of symbols to represent deeper meanings.", "The film's symbolism invites multiple interpretations."],
+      ["thematic", "adjective", "mavzuga oid", "тематический", "Relating to the central subjects or ideas of a work.", "The exhibition has a strong thematic structure."],
+      ["transcend", "verb", "chegaradan oshmoq; yuksalmoq", "превосходить; выходить за пределы", "To go beyond ordinary limits or expectations.", "Great literature can transcend cultural boundaries."],
+      ["vernacular", "noun/adjective", "xalq tili; mahalliy uslub", "просторечие; местный язык", "The everyday language spoken by ordinary people in a region.", "The author writes in the local vernacular."],
+      ["vivid", "adjective", "jonli; yorqin", "яркий; живой", "Producing strong, clear images or impressions.", "The memoir gives a vivid account of childhood."],
+      ["allegory", "noun", "majoziy hikoya", "аллегория", "A story in which characters and events represent deeper ideas.", "The novel functions as an allegory of power."],
+      ["allusion", "noun", "ishora; yashirin murojaat", "аллюзия; намёк", "An indirect reference to a person, event or text.", "The poem contains an allusion to ancient mythology."],
+      ["ambiguity", "noun", "ikki ma'nolilik; noaniqlik", "двусмысленность", "The quality of having more than one possible meaning.", "The ending deliberately preserves ambiguity."],
+      ["archetype", "noun", "asl namuna; arxetip", "архетип", "A typical model or recurring character pattern.", "The wise mentor is a familiar literary archetype."],
+      ["dissonance", "noun", "nomuvofiqlik; dissonans", "диссонанс", "A lack of harmony between ideas, sounds or elements.", "The artwork creates emotional dissonance."],
+      ["intertextuality", "noun", "matnlararo bog'liqlik", "интертекстуальность", "The relationship between one text and other texts.", "The novel uses intertextuality to enrich its meaning."],
+      ["paradigm", "noun", "namuna; nazariy model", "парадигма", "A framework or model for understanding something.", "The movement introduced a new artistic paradigm."],
+      ["poignant", "adjective", "chuqur ta'sirli; yurakka yetib boruvchi", "трогательный; пронзительный", "Creating a strong feeling of sadness or emotion.", "The final scene is particularly poignant."],
+      ["prose", "noun", "nasriy matn", "проза", "Written or spoken language in its ordinary form, not poetry.", "Her prose is clear and expressive."],
+      ["reminiscence", "noun", "xotiralarni eslash", "воспоминание", "The act of remembering or describing past experiences.", "The book is filled with childhood reminiscences."],
+      ["subversive", "adjective", "mavjud tartibni buzishga qaratilgan", "подрывной", "Challenging or undermining established ideas or institutions.", "The play contains subversive social commentary."]
+    ]
+  }
+];
+
+advancedSetsPart6.forEach(set => {
+  window.VOCAB_SETS.push(
+    createVocabSet("Advanced", set.name, set.words)
+  );
+});
+
+console.log("EIZ Advanced vocabulary: 300 words loaded.");
