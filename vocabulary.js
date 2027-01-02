@@ -543,3 +543,69 @@ beginnerSetsPart8.forEach(set => {
 });
 
 console.log("EIZ Beginner vocabulary: 400 words loaded.");
+
+const beginnerSetsPart9 = [
+  {
+    name: "Communication and Society",
+    words: [
+      ["Communication","noun","muloqot","общение","The exchange of information between people.","Good communication builds trust."],
+      ["Conversation","noun","suhbat","разговор","An informal talk between people.","We had a long conversation."],
+      ["Message","noun","xabar","сообщение","Information sent to another person.","I received your message."],
+      ["Email","noun","elektron pochta","электронная почта","A message sent electronically.","Please send me an email."],
+      ["Letter","noun","xat","письмо","A written message sent to someone.","She wrote a letter to her friend."],
+      ["News","noun","yangiliklar","новости","Information about recent events.","I watch the news every evening."],
+      ["Information","noun","ma'lumot","информация","Facts or details about something.","I need more information."],
+      ["Story","noun","hikoya","история, рассказ","A description of events, real or imagined.","My grandfather told us a story."],
+      ["Idea","noun","g‘oya","идея","A thought or suggestion.","That is a great idea."],
+      ["Opinion","noun","fikr","мнение","A person's view about something.","Everyone can share an opinion."],
+      ["Problem","noun","muammo","проблема","Something difficult that needs a solution.","We need to solve this problem."],
+      ["Solution","noun","yechim","решение","An answer to a problem.","We found a simple solution."],
+      ["Reason","noun","sabab","причина","The explanation for something.","What is the reason for your decision?"],
+      ["Example","noun","misol","пример","Something that helps explain an idea.","Can you give me an example?"],
+      ["Advice","noun","maslahat","совет","An opinion about what someone should do.","My teacher gave me useful advice."],
+      ["Suggestion","noun","taklif","предложение","An idea offered for consideration.","Thank you for your suggestion."],
+      ["Promise","noun/verb","va’da; va’da bermoq","обещание; обещать","A statement that you will do something.","He made a promise to help."],
+      ["Truth","noun","haqiqat","правда","The quality of being true.","Always tell the truth."],
+      ["Lie","noun/verb","yolg‘on; yolg‘on gapirmoq","ложь; лгать","Something that is not true.","It is wrong to tell a lie."],
+      ["Language","noun","til","язык","A system of words used to communicate.","English is an international language."],
+      ["Word","noun","so‘z","слово","A unit of language with meaning.","I learned a new word."],
+      ["Sentence","noun","gap","предложение","A group of words expressing a complete thought.","Write one sentence about yourself."],
+      ["Meaning","noun","ma’no","значение","What a word or expression communicates.","What is the meaning of this word?"],
+      ["Pronunciation","noun","talaffuz","произношение","The way a word is spoken.","Your pronunciation is improving."],
+      ["Voice","noun","ovoz","голос","The sound produced when someone speaks.","She has a clear voice."],
+      ["Sound","noun","tovush","звук","Something that can be heard.","I heard a strange sound."],
+      ["Conversation partner","noun","suhbatdosh","собеседник","A person you talk with.","My conversation partner speaks English."],
+      ["Meeting","noun","uchrashuv, yig‘ilish","встреча, собрание","An occasion when people come together.","We have a meeting tomorrow."],
+      ["Discussion","noun","muhokama","обсуждение","A conversation about a particular subject.","The students had a discussion."],
+      ["Debate","noun","bahs, munozara","дебаты","A formal discussion of different opinions.","Our school organised a debate."],
+      ["Speech","noun","nutq","речь","A talk given to an audience.","He gave an excellent speech."],
+      ["Audience","noun","tinglovchilar, tomoshabinlar","аудитория","A group of people watching or listening.","The audience listened carefully."],
+      ["Community","noun","hamjamiyat","сообщество","People living in the same area or sharing interests.","Our community supports education."],
+      ["Society","noun","jamiyat","общество","People living together in an organised way.","Education benefits society."],
+      ["Culture","noun","madaniyat","культура","The traditions and way of life of a group.","Uzbek culture has a rich history."],
+      ["Tradition","noun","an’ana","традиция","A custom passed from one generation to another.","Respecting elders is an important tradition."],
+      ["Custom","noun","urf-odat","обычай","A usual way of behaving in a group.","Every country has its own customs."],
+      ["Rule","noun","qoida","правило","An instruction about what is allowed.","Follow the school rules."],
+      ["Law","noun","qonun","закон","An official rule made by a government.","Everyone should respect the law."],
+      ["Right","noun","huquq","право","Something a person is legally or morally allowed to have.","Education is a basic right."],
+      ["Responsibility","noun","mas’uliyat","ответственность","A duty to deal with something.","Students have a responsibility to study."],
+      ["Respect","noun/verb","hurmat; hurmat qilmoq","уважение; уважать","A feeling of admiration or consideration.","We should respect other people."],
+      ["Support","noun/verb","qo‘llab-quvvatlash; qo‘llab-quvvatlamoq","поддержка; поддерживать","Help or encouragement given to someone.","My family gives me support."],
+      ["Volunteer","noun/verb","ko‘ngilli; ko‘ngilli bo‘lmoq","волонтёр; добровольно помогать","A person who offers help without payment.","I volunteer at local events."],
+      ["Event","noun","tadbir","мероприятие","Something organised that happens at a particular time.","Our school held a special event."],
+      ["Organisation","noun","tashkilot","организация","A group formed for a particular purpose.","The organisation helps young people."],
+      ["Project","noun","loyiha","проект","A planned activity with a particular goal.","We started a community project."],
+      ["Competition","noun","musobaqa","соревнование","An event in which people try to win.","She entered a speaking competition."],
+      ["Success","noun","muvaffaqiyat","успех","The achievement of a goal.","Hard work can lead to success."],
+      ["Opportunity","noun","imkoniyat","возможность","A chance to do something.","This programme offers a great opportunity."]
+    ]
+  }
+];
+
+beginnerSetsPart9.forEach(set => {
+  window.VOCAB_SETS.push(
+    createVocabSet("Beginner", set.name, set.words)
+  );
+});
+
+console.log("EIZ Beginner vocabulary: 450 words loaded.");
