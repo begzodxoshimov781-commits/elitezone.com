@@ -674,3 +674,68 @@ beginnerSetsPart10.forEach(set => {
 });
 
 console.log("EIZ Beginner vocabulary: 500 words loaded.");
+const preAdvancedSetsPart1 = [
+  {
+    name: "Environment and Climate",
+    words: [
+      ["Environment", "noun", "atrof-muhit", "окружающая среда", "The natural world and the conditions in which people, animals and plants live.", "We must protect the environment."],
+      ["Environmental", "adjective", "atrof-muhitga oid", "экологический", "Connected with the natural world.", "Environmental problems affect everyone."],
+      ["Pollution", "noun", "ifloslanish", "загрязнение", "The presence of harmful substances in the environment.", "Air pollution is a serious issue."],
+      ["Pollute", "verb", "ifloslantirmoq", "загрязнять", "To make air, water or land dirty or harmful.", "Factories can pollute nearby rivers."],
+      ["Pollutant", "noun", "ifloslantiruvchi modda", "загрязнитель", "A substance that causes pollution.", "Plastic is a common environmental pollutant."],
+      ["Emission", "noun", "chiqindi gaz ajralishi", "выброс", "A substance released into the air, especially gas.", "Vehicle emissions contribute to air pollution."],
+      ["Greenhouse gas", "noun", "issiqxona gazi", "парниковый газ", "A gas that traps heat in the atmosphere.", "Carbon dioxide is a greenhouse gas."],
+      ["Global warming", "noun", "global isish", "глобальное потепление", "The gradual increase in Earth's average temperature.", "Global warming is changing weather patterns."],
+      ["Climate change", "noun", "iqlim o‘zgarishi", "изменение климата", "Long-term changes in temperatures and weather patterns.", "Climate change affects many communities."],
+      ["Climate", "noun", "iqlim", "климат", "The usual weather conditions of a particular region.", "The region has a dry climate."],
+      ["Drought", "noun", "qurg‘oqchilik", "засуха", "A long period with very little rainfall.", "The drought damaged local agriculture."],
+      ["Flood", "noun", "suv toshqini", "наводнение", "A large amount of water covering normally dry land.", "Heavy rain caused a flood."],
+      ["Flooding", "noun", "suv bosishi", "затопление", "The process of an area becoming covered with water.", "Flooding disrupted transport."],
+      ["Deforestation", "noun", "o‘rmonlarning kesilishi", "вырубка лесов", "The removal of large areas of forest.", "Deforestation threatens many species."],
+      ["Conservation", "noun", "muhofaza qilish", "охрана природы", "The protection of nature and natural resources.", "Wildlife conservation requires cooperation."],
+      ["Conserve", "verb", "asrab-avaylamoq", "сохранять", "To protect something from damage or loss.", "We should conserve water."],
+      ["Preservation", "noun", "saqlab qolish", "сохранение", "The act of keeping something safe or unchanged.", "The preservation of forests is essential."],
+      ["Sustainable", "adjective", "barqaror", "устойчивый", "Able to continue without seriously damaging the environment.", "We need sustainable energy sources."],
+      ["Sustainability", "noun", "barqarorlik", "устойчивость", "The ability to maintain something over the long term.", "Sustainability should be a business priority."],
+      ["Renewable", "adjective", "qayta tiklanadigan", "возобновляемый", "Naturally replaced and not permanently used up.", "Solar power is renewable energy."],
+      ["Non-renewable", "adjective", "qayta tiklanmaydigan", "невозобновляемый", "Not naturally replaced within a short period.", "Coal is a non-renewable resource."],
+      ["Resource", "noun", "resurs", "ресурс", "A useful supply of something.", "Clean water is a valuable resource."],
+      ["Natural resource", "noun", "tabiiy resurs", "природный ресурс", "Something useful obtained from nature.", "Forests are an important natural resource."],
+      ["Ecosystem", "noun", "ekotizim", "экосистема", "A community of living things and their surroundings.", "Pollution can damage an ecosystem."],
+      ["Biodiversity", "noun", "biologik xilma-xillik", "биоразнообразие", "The variety of living organisms in an area.", "Biodiversity is important for healthy ecosystems."],
+      ["Species", "noun", "tur", "вид", "A group of similar living organisms.", "Some species are at risk of extinction."],
+      ["Habitat", "noun", "yashash muhiti", "среда обитания", "The natural home of an animal or plant.", "The forest is a habitat for many birds."],
+      ["Endangered", "adjective", "yo‘qolib ketish xavfidagi", "находящийся под угрозой исчезновения", "At risk of disappearing completely.", "Several endangered species live in this region."],
+      ["Extinction", "noun", "yo‘q bo‘lib ketish", "вымирание", "The complete disappearance of a species.", "Habitat loss can lead to extinction."],
+      ["Wildlife", "noun", "yovvoyi tabiat", "дикая природа", "Animals and plants living in natural conditions.", "The national park protects wildlife."],
+      ["Defend", "verb", "himoya qilmoq", "защищать", "To protect someone or something from harm.", "Local groups defend natural habitats."],
+      ["Organic", "adjective", "organik", "органический", "Produced without certain artificial chemicals.", "They prefer organic vegetables."],
+      ["Chemical", "noun", "kimyoviy modda", "химическое вещество", "A substance with a particular chemical composition.", "Some chemicals can harm aquatic life."],
+      ["Toxic", "adjective", "zaharli", "токсичный", "Containing substances that can cause harm.", "Toxic waste must be handled carefully."],
+      ["Waste", "noun", "chiqindi", "отходы", "Unwanted material that is thrown away.", "Households produce a lot of waste."],
+      ["Waste disposal", "noun", "chiqindilarni yo‘q qilish", "утилизация отходов", "The process of getting rid of unwanted materials.", "Proper waste disposal protects public health."],
+      ["Recycle", "verb", "qayta ishlamoq", "перерабатывать", "To process used materials so they can be used again.", "We recycle paper and plastic."],
+      ["Recycling", "noun", "qayta ishlash", "переработка", "The process of turning used materials into new products.", "Recycling reduces the amount of rubbish."],
+      ["Reusable", "adjective", "qayta foydalanish mumkin bo‘lgan", "многоразовый", "Able to be used more than once.", "Bring a reusable shopping bag."],
+      ["Biodegradable", "adjective", "tabiiy parchalanadigan", "биоразлагаемый", "Able to break down naturally through biological processes.", "Biodegradable packaging can reduce waste."],
+      ["Landfill", "noun", "chiqindi poligoni", "свалка", "A place where waste is buried in the ground.", "Too much rubbish ends up in landfill."],
+      ["Contamination", "noun", "zararli moddalar bilan ifloslanish", "загрязнение", "The presence of unwanted or harmful substances.", "Water contamination threatens public health."],
+      ["Atmosphere", "noun", "atmosfera", "атмосфера", "The layer of gases surrounding the Earth.", "The atmosphere helps regulate temperature."],
+      ["Carbon footprint", "noun", "uglerod izi", "углеродный след", "The total greenhouse gases caused by a person or activity.", "Using public transport can reduce your carbon footprint."],
+      ["Solar energy", "noun", "quyosh energiyasi", "солнечная энергия", "Energy obtained from sunlight.", "Solar energy is becoming more affordable."],
+      ["Wind energy", "noun", "shamol energiyasi", "энергия ветра", "Energy produced using the movement of air.", "Wind energy can generate electricity."],
+      ["Energy-efficient", "adjective", "energiya tejamkor", "энергоэффективный", "Using less energy to perform the same task.", "Energy-efficient buildings cost less to operate."],
+      ["Overconsumption", "noun", "haddan tashqari iste'mol", "чрезмерное потребление", "The use of more resources than necessary.", "Overconsumption puts pressure on natural resources."],
+      ["Environmental awareness", "noun", "ekologik xabardorlik", "экологическая осведомлённость", "Understanding environmental issues and their effects.", "Schools can increase environmental awareness."],
+      ["Eco-friendly", "adjective", "ekologik toza", "экологичный", "Designed to cause little or no environmental harm.", "Many customers choose eco-friendly products."]
+    ]
+  }
+];
+
+preAdvancedSetsPart1.forEach(set => {
+  window.VOCAB_SETS.push(
+    createVocabSet("Pre-Advanced", set.name, set.words)
+  );
+});
+
+console.log("EIZ Pre-Advanced vocabulary: 50 words loaded.");
