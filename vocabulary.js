@@ -281,3 +281,865 @@ window.VOCAB_SETS = [
   }
 
 ];
+/* ==========================================
+
+   ELITE IELTS ZONE — VOCABULARY EXPANSION 1
+
+   50 NEW IELTS WORDS
+
+========================================== */
+
+window.VOCAB_SETS.push(
+
+  {
+
+    name: "Academic Research and Science",
+
+    words: [
+
+      {
+
+        word: "Hypothesis",
+
+        type: "noun",
+
+        uz: "Gipoteza, ilmiy taxmin",
+
+        ru: "Гипотеза",
+
+        definition: "An idea or explanation that can be tested through research.",
+
+        example: "The researchers developed a hypothesis to explain the results."
+
+      },
+
+      {
+
+        word: "Empirical",
+
+        type: "adjective",
+
+        uz: "Tajriba va kuzatuvga asoslangan",
+
+        ru: "Эмпирический",
+
+        definition: "Based on observations, experiments or practical experience.",
+
+        example: "The study provides empirical evidence of climate change."
+
+      },
+
+      {
+
+        word: "Methodology",
+
+        type: "noun",
+
+        uz: "Tadqiqot metodologiyasi",
+
+        ru: "Методология",
+
+        definition: "A system of methods used in a particular area of research.",
+
+        example: "The methodology of the research was carefully explained."
+
+      },
+
+      {
+
+        word: "Variable",
+
+        type: "noun",
+
+        uz: "O'zgaruvchi",
+
+        ru: "Переменная",
+
+        definition: "A factor that can change in an experiment or situation.",
+
+        example: "Age was an important variable in the investigation."
+
+      },
+
+      {
+
+        word: "Correlation",
+
+        type: "noun",
+
+        uz: "O'zaro bog'liqlik",
+
+        ru: "Корреляция",
+
+        definition: "A connection between two or more things.",
+
+        example: "The study found a correlation between exercise and wellbeing."
+
+      },
+
+      {
+
+        word: "Validity",
+
+        type: "noun",
+
+        uz: "Asoslilik, haqiqiylik",
+
+        ru: "Достоверность",
+
+        definition: "The quality of being logically or scientifically sound.",
+
+        example: "Researchers questioned the validity of the findings."
+
+      },
+
+      {
+
+        word: "Quantitative",
+
+        type: "adjective",
+
+        uz: "Miqdoriy",
+
+        ru: "Количественный",
+
+        definition: "Related to numbers and measurable amounts.",
+
+        example: "The researchers collected quantitative data."
+
+      },
+
+      {
+
+        word: "Qualitative",
+
+        type: "adjective",
+
+        uz: "Sifatga oid",
+
+        ru: "Качественный",
+
+        definition: "Related to qualities, characteristics and descriptions.",
+
+        example: "Interviews provided qualitative information."
+
+      },
+
+      {
+
+        word: "Scrutinise",
+
+        type: "verb",
+
+        uz: "Sinchiklab tekshirmoq",
+
+        ru: "Тщательно изучать",
+
+        definition: "To examine something very carefully.",
+
+        example: "Scientists scrutinised the results before publishing them."
+
+      },
+
+      {
+
+        word: "Substantiate",
+
+        type: "verb",
+
+        uz: "Dalillar bilan tasdiqlamoq",
+
+        ru: "Подтверждать доказательствами",
+
+        definition: "To support a claim with evidence.",
+
+        example: "Further research is needed to substantiate this argument."
+
+      }
+
+    ]
+
+  },
+
+  {
+
+    name: "Politics and Global Affairs",
+
+    words: [
+
+      {
+
+        word: "Sovereignty",
+
+        type: "noun",
+
+        uz: "Suverenitet, mustaqillik",
+
+        ru: "Суверенитет",
+
+        definition: "The authority of a country to govern itself.",
+
+        example: "Every nation has the right to protect its sovereignty."
+
+      },
+
+      {
+
+        word: "Diplomacy",
+
+        type: "noun",
+
+        uz: "Diplomatiya",
+
+        ru: "Дипломатия",
+
+        definition: "Managing international relations through discussion and negotiation.",
+
+        example: "Diplomacy can help prevent international conflicts."
+
+      },
+
+      {
+
+        word: "Bilateral",
+
+        type: "adjective",
+
+        uz: "Ikki tomonlama",
+
+        ru: "Двусторонний",
+
+        definition: "Involving two countries, organisations or parties.",
+
+        example: "The countries signed a bilateral trade agreement."
+
+      },
+
+      {
+
+        word: "Multilateral",
+
+        type: "adjective",
+
+        uz: "Ko'p tomonlama",
+
+        ru: "Многосторонний",
+
+        definition: "Involving several countries or organisations.",
+
+        example: "Multilateral cooperation is essential for global security."
+
+      },
+
+      {
+
+        word: "Legislation",
+
+        type: "noun",
+
+        uz: "Qonunchilik",
+
+        ru: "Законодательство",
+
+        definition: "Laws considered or introduced by a government.",
+
+        example: "New legislation aims to improve environmental protection."
+
+      },
+
+      {
+
+        word: "Accountability",
+
+        type: "noun",
+
+        uz: "Hisobdorlik, javobgarlik",
+
+        ru: "Подотчётность",
+
+        definition: "The responsibility to explain and justify one's actions.",
+
+        example: "Public accountability strengthens democratic institutions."
+
+      },
+
+      {
+
+        word: "Consensus",
+
+        type: "noun",
+
+        uz: "Umumiy kelishuv",
+
+        ru: "Консенсус",
+
+        definition: "A general agreement among a group of people.",
+
+        example: "The representatives eventually reached a consensus."
+
+      },
+
+      {
+
+        word: "Sanction",
+
+        type: "noun",
+
+        uz: "Sanksiya, cheklov chorasi",
+
+        ru: "Санкция",
+
+        definition: "An official measure imposed to influence a country or organisation.",
+
+        example: "Economic sanctions can affect international trade."
+
+      },
+
+      {
+
+        word: "Jurisdiction",
+
+        type: "noun",
+
+        uz: "Yurisdiksiya, qonuniy vakolat",
+
+        ru: "Юрисдикция",
+
+        definition: "The official authority to make legal decisions.",
+
+        example: "The court has jurisdiction over the case."
+
+      },
+
+      {
+
+        word: "Ratify",
+
+        type: "verb",
+
+        uz: "Rasmiy tasdiqlamoq",
+
+        ru: "Ратифицировать",
+
+        definition: "To formally approve an agreement or treaty.",
+
+        example: "The parliament voted to ratify the international treaty."
+
+      }
+
+    ]
+
+  },
+
+  {
+
+    name: "Economics and Financial Development",
+
+    words: [
+
+      {
+
+        word: "Inflation",
+
+        type: "noun",
+
+        uz: "Inflyatsiya",
+
+        ru: "Инфляция",
+
+        definition: "A general increase in prices over time.",
+
+        example: "High inflation reduces people's purchasing power."
+
+      },
+
+      {
+
+        word: "Recession",
+
+        type: "noun",
+
+        uz: "Iqtisodiy tanazzul",
+
+        ru: "Рецессия",
+
+        definition: "A period of significant decline in economic activity.",
+
+        example: "The country experienced a recession after the financial crisis."
+
+      },
+
+      {
+
+        word: "Expenditure",
+
+        type: "noun",
+
+        uz: "Xarajat",
+
+        ru: "Расходы",
+
+        definition: "The money spent on something.",
+
+        example: "Government expenditure on education has increased."
+
+      },
+
+      {
+
+        word: "Revenue",
+
+        type: "noun",
+
+        uz: "Daromad, tushum",
+
+        ru: "Доход, выручка",
+
+        definition: "Money received by a business or government.",
+
+        example: "Tourism generates substantial revenue for the region."
+
+      },
+
+      {
+
+        word: "Entrepreneurship",
+
+        type: "noun",
+
+        uz: "Tadbirkorlik",
+
+        ru: "Предпринимательство",
+
+        definition: "The activity of creating and managing businesses.",
+
+        example: "Entrepreneurship can create employment opportunities."
+
+      },
+
+      {
+
+        word: "Productivity",
+
+        type: "noun",
+
+        uz: "Mehnat unumdorligi",
+
+        ru: "Производительность",
+
+        definition: "The efficiency with which work or resources produce results.",
+
+        example: "Technology can improve workplace productivity."
+
+      },
+
+      {
+
+        word: "Inequality",
+
+        type: "noun",
+
+        uz: "Tengsizlik",
+
+        ru: "Неравенство",
+
+        definition: "An unfair difference in opportunities, income or treatment.",
+
+        example: "Income inequality remains a major social concern."
+
+      },
+
+      {
+
+        word: "Prosperity",
+
+        type: "noun",
+
+        uz: "Farovonlik",
+
+        ru: "Процветание",
+
+        definition: "The condition of being successful and financially secure.",
+
+        example: "Education contributes to long-term economic prosperity."
+
+      },
+
+      {
+
+        word: "Subsidise",
+
+        type: "verb",
+
+        uz: "Davlat tomonidan moliyaviy qo'llab-quvvatlamoq",
+
+        ru: "Субсидировать",
+
+        definition: "To support a business or activity financially, often through government funding.",
+
+        example: "The government decided to subsidise public transport."
+
+      },
+
+      {
+
+        word: "Allocate",
+
+        type: "verb",
+
+        uz: "Ajratmoq, taqsimlamoq",
+
+        ru: "Распределять",
+
+        definition: "To distribute resources or money for a particular purpose.",
+
+        example: "More funding should be allocated to public education."
+
+      }
+
+    ]
+
+  },
+
+  {
+
+    name: "Environment and Sustainability Advanced",
+
+    words: [
+
+      {
+
+        word: "Biodiversity",
+
+        type: "noun",
+
+        uz: "Biologik xilma-xillik",
+
+        ru: "Биоразнообразие",
+
+        definition: "The variety of living organisms in an environment.",
+
+        example: "Deforestation poses a serious threat to biodiversity."
+
+      },
+
+      {
+
+        word: "Degradation",
+
+        type: "noun",
+
+        uz: "Yemirilish, yomonlashish",
+
+        ru: "Деградация",
+
+        definition: "The process of becoming damaged or lower in quality.",
+
+        example: "Soil degradation threatens agricultural production."
+
+      },
+
+      {
+
+        word: "Emissions",
+
+        type: "noun",
+
+        uz: "Atmosferaga chiqariladigan gazlar",
+
+        ru: "Выбросы",
+
+        definition: "Gases or substances released into the atmosphere.",
+
+        example: "Governments are attempting to reduce carbon emissions."
+
+      },
+
+      {
+
+        word: "Renewable",
+
+        type: "adjective",
+
+        uz: "Qayta tiklanuvchi",
+
+        ru: "Возобновляемый",
+
+        definition: "Naturally replaced and not permanently depleted.",
+
+        example: "Solar energy is a renewable source of electricity."
+
+      },
+
+      {
+
+        word: "Conservation",
+
+        type: "noun",
+
+        uz: "Tabiatni muhofaza qilish",
+
+        ru: "Сохранение, охрана природы",
+
+        definition: "The protection of natural resources and wildlife.",
+
+        example: "Wildlife conservation requires international cooperation."
+
+      },
+
+      {
+
+        word: "Deforestation",
+
+        type: "noun",
+
+        uz: "O'rmonlarning kesilishi",
+
+        ru: "Вырубка лесов",
+
+        definition: "The removal of large areas of forest.",
+
+        example: "Deforestation contributes to habitat loss."
+
+      },
+
+      {
+
+        word: "Mitigate",
+
+        type: "verb",
+
+        uz: "Yumshatmoq, kamaytirmoq",
+
+        ru: "Смягчать",
+
+        definition: "To make something harmful or serious less severe.",
+
+        example: "Governments must take action to mitigate climate change."
+
+      },
+
+      {
+
+        word: "Ecosystem",
+
+        type: "noun",
+
+        uz: "Ekotizim",
+
+        ru: "Экосистема",
+
+        definition: "A community of organisms interacting with their environment.",
+
+        example: "Pollution can disrupt an entire ecosystem."
+
+      },
+
+      {
+
+        word: "Scarcity",
+
+        type: "noun",
+
+        uz: "Tanqislik, yetishmovchilik",
+
+        ru: "Дефицит, нехватка",
+
+        definition: "A situation in which something is not available in sufficient amounts.",
+
+        example: "Water scarcity affects millions of people worldwide."
+
+      },
+
+      {
+
+        word: "Deplete",
+
+        type: "verb",
+
+        uz: "Kamaytirmoq, tugatmoq",
+
+        ru: "Истощать",
+
+        definition: "To use up a supply of something.",
+
+        example: "Excessive consumption can deplete natural resources."
+
+      }
+
+    ]
+
+  },
+
+  {
+
+    name: "Advanced Critical Thinking",
+
+    words: [
+
+      {
+
+        word: "Ambiguous",
+
+        type: "adjective",
+
+        uz: "Noaniq, ikki xil ma'noli",
+
+        ru: "Неоднозначный",
+
+        definition: "Having more than one possible meaning or interpretation.",
+
+        example: "The instructions were too ambiguous to understand."
+
+      },
+
+      {
+
+        word: "Inherent",
+
+        type: "adjective",
+
+        uz: "Tabiatan mavjud bo'lgan",
+
+        ru: "Неотъемлемый",
+
+        definition: "Existing as a natural or essential part of something.",
+
+        example: "There are inherent risks associated with technological change."
+
+      },
+
+      {
+
+        word: "Contradict",
+
+        type: "verb",
+
+        uz: "Zid kelmoq, inkor qilmoq",
+
+        ru: "Противоречить",
+
+        definition: "To state the opposite of what someone else has said.",
+
+        example: "The new evidence appears to contradict earlier findings."
+
+      },
+
+      {
+
+        word: "Exacerbate",
+
+        type: "verb",
+
+        uz: "Yanada kuchaytirmoq, og'irlashtirmoq",
+
+        ru: "Усугублять",
+
+        definition: "To make a problem or situation worse.",
+
+        example: "Poor planning may exacerbate existing social problems."
+
+      },
+
+      {
+
+        word: "Plausible",
+
+        type: "adjective",
+
+        uz: "Ishonarli, mantiqan mumkin",
+
+        ru: "Правдоподобный",
+
+        definition: "Seeming reasonable or likely to be true.",
+
+        example: "The researcher proposed a plausible explanation."
+
+      },
+
+      {
+
+        word: "Notion",
+
+        type: "noun",
+
+        uz: "Tushuncha, fikr",
+
+        ru: "Понятие, представление",
+
+        definition: "An idea, belief or understanding about something.",
+
+        example: "The notion of success differs between individuals."
+
+      },
+
+      {
+
+        word: "Implication",
+
+        type: "noun",
+
+        uz: "Oqibat, ta'sir",
+
+        ru: "Последствие, значение",
+
+        definition: "A possible effect or consequence of an action or decision.",
+
+        example: "The policy has important implications for young people."
+
+      },
+
+      {
+
+        word: "Undermine",
+
+        type: "verb",
+
+        uz: "Zaiflashtirmoq, putur yetkazmoq",
+
+        ru: "Подрывать",
+
+        definition: "To gradually weaken something or make it less effective.",
+
+        example: "A lack of trust can undermine teamwork."
+
+      },
+
+      {
+
+        word: "Coherent",
+
+        type: "adjective",
+
+        uz: "Izchil, mantiqan bog'langan",
+
+        ru: "Последовательный, связный",
+
+        definition: "Logical, clear and well organised.",
+
+        example: "A strong essay should present a coherent argument."
+
+      },
+
+      {
+
+        word: "Deteriorate",
+
+        type: "verb",
+
+        uz: "Yomonlashmoq",
+
+        ru: "Ухудшаться",
+
+        definition: "To become worse in quality or condition.",
+
+        example: "Air quality may deteriorate without effective regulations."
+
+      }
+
+    ]
+
+  }
+
+);
+
