@@ -869,3 +869,67 @@ preAdvancedSetsPart4.forEach(set => {
 });
 
 console.log("EIZ Pre-Advanced vocabulary: 200 words loaded.");
+const preAdvancedSetsPart5 = [
+  {
+    name: "Education and Academic Research",
+    words: [
+      ["Academic", "adjective", "akademik", "академический", "Related to education, learning or research.", "She has strong academic interests."],
+      ["Academically", "adverb", "akademik jihatdan", "академически", "In a way connected with education or study.", "He performs well academically."],
+      ["Academia", "noun", "akademik soha", "академическая среда", "The world of universities, teaching and research.", "She hopes to build a career in academia."],
+      ["Curriculum", "noun", "o‘quv dasturi", "учебная программа", "The subjects and content taught in an educational institution.", "The school revised its curriculum."],
+      ["Syllabus", "noun", "fan dasturi", "программа курса", "A document outlining what a course will cover.", "The teacher shared the course syllabus."],
+      ["Pedagogy", "noun", "pedagogika", "педагогика", "The methods and principles of teaching.", "Modern pedagogy encourages active learning."],
+      ["Pedagogical", "adjective", "pedagogik", "педагогический", "Related to teaching methods and education.", "The university introduced new pedagogical methods."],
+      ["Literacy", "noun", "savodxonlik", "грамотность", "The ability to read and write effectively.", "Literacy is essential for social development."],
+      ["Numeracy", "noun", "hisoblash savodxonligi", "математическая грамотность", "The ability to understand and use numbers.", "Numeracy skills are useful in everyday life."],
+      ["Competence", "noun", "layoqat", "компетентность", "The ability to do something successfully.", "Communication competence is important."],
+      ["Competent", "adjective", "layoqatli", "компетентный", "Having enough ability or knowledge to do something.", "She is a competent researcher."],
+      ["Proficiency", "noun", "mukammal bilish", "владение", "A high level of skill in a particular activity.", "Language proficiency improves through practice."],
+      ["Proficient", "adjective", "mohir", "владеющий в совершенстве", "Skilled and experienced in something.", "He is proficient in three languages."],
+      ["Fluency", "noun", "ravonlik", "беглость", "The ability to speak or write smoothly and easily.", "Regular practice improves fluency."],
+      ["Comprehension", "noun", "tushunish", "понимание", "The ability to understand information.", "Reading comprehension requires concentration."],
+      ["Interpretation", "noun", "talqin", "интерпретация", "An explanation of the meaning of something.", "The student's interpretation was interesting."],
+      ["Analyse", "verb", "tahlil qilmoq", "анализировать", "To examine something carefully in detail.", "Researchers analyse information before drawing conclusions."],
+      ["Analysis", "noun", "tahlil", "анализ", "A detailed examination of something.", "The analysis revealed several important findings."],
+      ["Analytical", "adjective", "tahliliy", "аналитический", "Using logical examination and reasoning.", "Analytical skills are valuable in research."],
+      ["Evaluate", "verb", "baholamoq", "оценивать", "To judge the quality or value of something.", "Students evaluate different arguments."],
+      ["Evaluation", "noun", "baholash", "оценка", "The process of judging quality or effectiveness.", "The evaluation identified areas for improvement."],
+      ["Assessment", "noun", "baholash", "оценивание", "The process of measuring knowledge or ability.", "The assessment includes a written examination."],
+      ["Assess", "verb", "baholamoq", "оценивать", "To examine or judge the quality of something.", "Teachers assess students' progress."],
+      ["Examination", "noun", "imtihon", "экзамен", "A formal test of knowledge or ability.", "The final examination takes place in June."],
+      ["Academic achievement", "noun", "akademik yutuq", "академическое достижение", "Success in education or learning.", "Her academic achievement impressed the teachers."],
+      ["Achievement", "noun", "yutuq", "достижение", "Something successfully completed through effort.", "Graduating from university was a major achievement."],
+      ["Attainment", "noun", "erishilgan daraja", "достижение уровня", "The achievement of a particular level or standard.", "Educational attainment varies between regions."],
+      ["Scholarship", "noun", "stipendiya", "стипендия", "Financial support awarded to help someone study.", "She received a university scholarship."],
+      ["Tuition", "noun", "o‘qish to‘lovi", "плата за обучение", "Money paid for teaching or education.", "Tuition costs have increased."],
+      ["Undergraduate", "noun", "bakalavr talabasi", "студент бакалавриата", "A university student studying for a first degree.", "He is an undergraduate student."],
+      ["Postgraduate", "noun", "magistratura yoki doktorantura talabasi", "студент магистратуры или аспирантуры", "A student who has completed a first university degree.", "She plans to pursue postgraduate studies."],
+      ["Thesis", "noun", "ilmiy ish", "тезис; диссертация", "A long piece of academic writing based on research.", "His thesis focuses on international relations."],
+      ["Dissertation", "noun", "dissertatsiya", "диссертация", "A substantial academic research project.", "The dissertation took a year to complete."],
+      ["Research", "noun", "tadqiqot", "исследование", "A systematic investigation into a subject.", "The research examined educational inequality."],
+      ["Researcher", "noun", "tadqiqotchi", "исследователь", "A person who carries out research.", "The researcher published a new report."],
+      ["Research-based", "adjective", "tadqiqotga asoslangan", "основанный на исследованиях", "Developed using findings from systematic investigation.", "The course uses research-based teaching methods."],
+      ["Methodology", "noun", "tadqiqot metodologiyasi", "методология", "The system of methods used in research.", "The methodology was explained in the introduction."],
+      ["Methodological", "adjective", "metodologik", "методологический", "Related to research methods and procedures.", "The paper discusses methodological limitations."],
+      ["Hypothesis", "noun", "ilmiy taxmin", "гипотеза", "An idea that can be tested through investigation.", "The experiment tested the hypothesis."],
+      ["Hypothetical", "adjective", "taxminiy", "гипотетический", "Based on a suggested situation rather than known facts.", "The lecturer presented a hypothetical example."],
+      ["Evidence", "noun", "dalil", "доказательство", "Information that supports a claim or conclusion.", "The argument is supported by evidence."],
+      ["Empirical", "adjective", "tajribaga asoslangan", "эмпирический", "Based on observation or experiment.", "The study provides empirical evidence."],
+      ["Quantitative", "adjective", "miqdoriy", "количественный", "Related to information expressed in numbers.", "The researchers collected quantitative data."],
+      ["Qualitative", "adjective", "sifatga oid", "качественный", "Related to qualities or characteristics rather than numbers.", "The project used qualitative interviews."],
+      ["Survey", "noun", "so‘rovnoma", "опрос", "A method of collecting information from a group of people.", "The survey included 500 participants."],
+      ["Questionnaire", "noun", "savolnoma", "анкета", "A written set of questions used to collect information.", "Participants completed an online questionnaire."],
+      ["Participant", "noun", "ishtirokchi", "участник", "A person who takes part in an activity or study.", "Each participant gave informed consent."],
+      ["Findings", "noun", "tadqiqot natijalari", "результаты исследования", "Information discovered through research or investigation.", "The findings were published last week."],
+      ["Conclusion", "noun", "xulosa", "вывод", "A final judgement based on available information.", "The conclusion summarises the main findings."]
+    ]
+  }
+];
+
+preAdvancedSetsPart5.forEach(set => {
+  window.VOCAB_SETS.push(
+    createVocabSet("Pre-Advanced", set.name, set.words)
+  );
+});
+
+console.log("EIZ Pre-Advanced vocabulary: 250 words loaded.");
