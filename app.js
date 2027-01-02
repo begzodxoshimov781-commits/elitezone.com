@@ -883,3 +883,268 @@
   initialize();
 
 })();
+/* ==========================================
+
+   ELITE IELTS ZONE — DASHBOARD CONNECTION
+
+========================================== */
+
+(() => {
+
+  const HISTORY_KEY = "eiz_quiz_history";
+
+  function getElement(id) {
+
+    return document.getElementById(id);
+
+  }
+
+  function escapeHTML(value) {
+
+    return String(value ?? "").replace(/[&<>"']/g, char => ({
+
+      "&": "&amp;",
+
+      "<": "&lt;",
+
+      ">": "&gt;",
+
+      '"': "&quot;",
+
+      "'": "&#039;"
+
+    })[char]);
+
+  }
+
+  function getHistory() {
+
+    try {
+
+      const data = JSON.parse(localStorage.getItem(HISTORY_KEY) || "[]");
+
+      return Array.isArray(data) ? data : [];
+
+    } catch {
+
+      return [];
+
+    }
+
+  }
+
+  function getPercentage(result) {
+
+    if (typeof result.percentage === "number") {
+
+      return result.percentage;
+
+    }
+
+    const score = Number(result.score ?? 0);
+
+    const total = Number(result.total ?? result.questions ?? 0);
+
+    return total > 0 ? Math.round((score / total) * 100) : 0;
+
+  }
+
+  function refreshDashboard() {
+
+    const history = getHistory();
+
+    const totalQuizzes = history.length;
+
+    const percentages = history.map(getPercentage);
+
+    const average = totalQuizzes
+
+      ? Math.round(percentages.reduce((sum, value) => sum + value, 0) / totalQuizzes)
+
+      : 0;
+
+    const best = totalQuizzes ? Math.max(...percentages) : 0;
+
+    const totalWords = Array.isArray(window.VOCAB_SETS)
+
+      ? window.VOCAB_SETS.reduce((sum, set) => {
+
+          return sum + (Array.isArray(set.words) ? set.words.length : 0);
+
+        }, 0)
+
+      : 0;
+
+    if (getElement("dashTotalQuizzes")) {
+
+      getElement("dashTotalQuizzes").textContent = totalQuizzes;
+
+    }
+
+    if (getElement("dashAverageScore")) {
+
+      getElement("dashAverageScore").textContent = average + "%";
+
+    }
+
+    if (getElement("dashBestScore")) {
+
+      getElement("dashBestScore").textContent = best + "%";
+
+    }
+
+    if (getElement("dashWordsLearned")) {
+
+      getElement("dashWordsLearned").textContent = totalWords;
+
+    }
+
+    const recentResults = getElement("dashboardRecentResults");
+
+    if (recentResults) {
+
+      const latest = [...history].reverse().slice(0, 5);
+
+      if (latest.length === 0) {
+
+        recentResults.innerHTML = `
+
+          <tr>
+
+            <td colspan="4" class="dashboard-empty">
+
+              Your learning activity will appear here.
+
+            </td>
+
+          </tr>
+
+        `;
+
+      } else {
+
+        recentResults.innerHTML = latest.map(result => {
+
+          const name = result.setName ||
+
+                       result.set ||
+
+                       result.title ||
+
+                       "Vocabulary quiz";
+
+          const score = Number(result.score ?? 0);
+
+          const total = Number(result.total ?? result.questions ?? 0);
+
+          const percentage = getPercentage(result);
+
+          let dateText = "Date unavailable";
+
+          if (result.date || result.timestamp) {
+
+            const date = new Date(result.date || result.timestamp);
+
+            if (!Number.isNaN(date.getTime())) {
+
+              dateText = date.toLocaleDateString();
+
+            }
+
+          }
+
+          return `
+
+            <tr>
+
+              <td>${escapeHTML(name)}</td>
+
+              <td>${escapeHTML(score)}${total ? " / " + escapeHTML(total) : ""}</td>
+
+              <td>${escapeHTML(percentage)}%</td>
+
+              <td>${escapeHTML(dateText)}</td>
+
+            </tr>
+
+          `;
+
+        }).join("");
+
+      }
+
+    }
+
+  }
+
+  function initializeDashboard() {
+
+    const home = getElement("homePage");
+
+    const dashboard = getElement("advancedDashboard");
+
+    // Put the dashboard inside the homepage.
+
+    if (home && dashboard && !home.contains(dashboard)) {
+
+      home.appendChild(dashboard);
+
+    }
+
+    // Display today's date.
+
+    const dateElement = getElement("dashboardDate");
+
+    if (dateElement) {
+
+      dateElement.textContent = new Date().toLocaleDateString(
+
+        "en-GB",
+
+        {
+
+          weekday: "long",
+
+          day: "numeric",
+
+          month: "long",
+
+          year: "numeric"
+
+        }
+
+      );
+
+    }
+
+    refreshDashboard();
+
+  }
+
+  if (document.readyState === "loading") {
+
+    document.addEventListener("DOMContentLoaded", initializeDashboard);
+
+  } else {
+
+    initializeDashboard();
+
+  }
+
+  // Refresh when quiz results change in another tab.
+
+  window.addEventListener("storage", refreshDashboard);
+
+  // Refresh after quiz actions and navigation clicks.
+
+  document.addEventListener("click", event => {
+
+    if (event.target.closest("#nextQuestion, #startQuiz, [data-go]")) {
+
+      setTimeout(refreshDashboard, 100);
+
+    }
+
+  });
+
+})();
