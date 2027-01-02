@@ -804,3 +804,68 @@ preAdvancedSetsPart3.forEach(set => {
 });
 
 console.log("EIZ Pre-Advanced vocabulary: 150 words loaded.");
+const preAdvancedSetsPart4 = [
+  {
+    name: "Government, Politics and Society",
+    words: [
+      ["Government", "noun", "hukumat", "правительство", "The group responsible for governing a country.", "The government introduced new policies."],
+      ["Govern", "verb", "boshqarmoq", "управлять", "To control or rule a country or organisation.", "The country is governed by elected representatives."],
+      ["Governance", "noun", "boshqaruv", "управление", "The process of making and implementing decisions.", "Good governance promotes public trust."],
+      ["Policy", "noun", "siyosat", "политика", "An official plan or set of principles.", "The government introduced an education policy."],
+      ["Political", "adjective", "siyosiy", "политический", "Related to government or public affairs.", "Political decisions affect society."],
+      ["Politician", "noun", "siyosatchi", "политик", "A person involved in politics.", "The politician addressed the public."],
+      ["Politics", "noun", "siyosat", "политика", "Activities connected with governing a country.", "Young people are becoming interested in politics."],
+      ["Election", "noun", "saylov", "выборы", "A process in which people vote for representatives.", "The election attracted public attention."],
+      ["Elect", "verb", "saylamoq", "избирать", "To choose someone through voting.", "Citizens elect their representatives."],
+      ["Voter", "noun", "saylovchi", "избиратель", "A person who has the right to vote.", "Every eligible voter can participate."],
+      ["Democracy", "noun", "demokratiya", "демократия", "A system in which people participate in choosing their government.", "Democracy depends on public participation."],
+      ["Democratic", "adjective", "demokratik", "демократический", "Based on democratic principles.", "The country introduced democratic reforms."],
+      ["Constitution", "noun", "konstitutsiya", "конституция", "The basic legal document governing a country.", "The constitution protects fundamental rights."],
+      ["Legislation", "noun", "qonunchilik", "законодательство", "Laws considered or created by a government.", "New legislation was introduced."],
+      ["Legislative", "adjective", "qonunchilikka oid", "законодательный", "Related to making laws.", "The legislative process can be complex."],
+      ["Regulation", "noun", "qoida", "правило; регулирование", "An official rule controlling an activity.", "The industry follows strict regulations."],
+      ["Regulate", "verb", "tartibga solmoq", "регулировать", "To control something through rules.", "Authorities regulate financial institutions."],
+      ["Authority", "noun", "hokimiyat", "власть", "The power or right to make decisions.", "Local authorities improved public transport."],
+      ["Administration", "noun", "ma'muriyat", "администрация", "The management of public affairs or an organisation.", "The administration announced its plans."],
+      ["Minister", "noun", "vazir", "министр", "A senior government official responsible for a department.", "The minister discussed education reforms."],
+      ["Parliament", "noun", "parlament", "парламент", "The institution responsible for making laws.", "Parliament debated the proposed changes."],
+      ["Representative", "noun", "vakil", "представитель", "Someone chosen to speak or act for others.", "The representative attended the meeting."],
+      ["Citizenship", "noun", "fuqarolik", "гражданство", "The legal status of belonging to a country.", "Citizenship comes with certain responsibilities."],
+      ["Citizen", "noun", "fuqaro", "гражданин", "A legally recognised member of a country.", "Every citizen should understand their rights."],
+      ["Civil rights", "noun", "fuqarolik huquqlari", "гражданские права", "Basic rights and freedoms protected by law.", "Civil rights must be respected."],
+      ["Human rights", "noun", "inson huquqlari", "права человека", "Basic rights belonging to every person.", "Human rights are recognised internationally."],
+      ["Equality", "noun", "tenglik", "равенство", "The condition of having equal rights and opportunities.", "Education can promote equality."],
+      ["Equal", "adjective", "teng", "равный", "The same in value, status or opportunity.", "Everyone deserves equal opportunities."],
+      ["Inequality", "noun", "tengsizlik", "неравенство", "An unfair difference in opportunities or treatment.", "Income inequality remains a concern."],
+      ["Justice", "noun", "adolat", "справедливость", "Fair treatment according to law and morality.", "Justice should apply to everyone."],
+      ["Legal", "adjective", "qonuniy", "законный", "Allowed or recognised by law.", "The organisation provides legal support."],
+      ["Illegal", "adjective", "noqonuniy", "незаконный", "Against the law.", "Illegal activities can damage communities."],
+      ["Judicial", "adjective", "sudga oid", "судебный", "Related to courts and the administration of justice.", "Judicial independence is important."],
+      ["Court", "noun", "sud", "суд", "An institution where legal cases are considered.", "The court examined the evidence."],
+      ["Judge", "noun", "sudya", "судья", "A person who makes decisions in legal cases.", "The judge listened to both sides."],
+      ["Crime", "noun", "jinoyat", "преступление", "An action that breaks the law.", "Crime prevention requires cooperation."],
+      ["Criminal", "noun", "jinoyatchi", "преступник", "A person who has committed a crime.", "The criminal was brought before the court."],
+      ["Corruption", "noun", "korrupsiya", "коррупция", "Dishonest behaviour involving the abuse of power.", "Corruption weakens public institutions."],
+      ["Transparency", "noun", "shaffoflik", "прозрачность", "Openness and clarity in decisions and activities.", "Transparency builds confidence in government."],
+      ["Accountability", "noun", "javobgarlik", "подотчётность", "The responsibility to explain and accept the results of actions.", "Public accountability is essential."],
+      ["Responsibility", "noun", "mas'uliyat", "ответственность", "A duty to deal with something properly.", "Protecting public spaces is a shared responsibility."],
+      ["Public", "adjective", "jamoatga oid", "общественный", "Related to ordinary people or the community.", "Public services should be accessible."],
+      ["Public opinion", "noun", "jamoatchilik fikri", "общественное мнение", "The views held by people about an issue.", "Public opinion influenced the debate."],
+      ["Public services", "noun", "davlat xizmatlari", "общественные услуги", "Services provided for the benefit of society.", "Public services require sufficient funding."],
+      ["Welfare", "noun", "farovonlik", "благосостояние", "The health, happiness and living conditions of people.", "Social welfare supports vulnerable families."],
+      ["Poverty", "noun", "qashshoqlik", "бедность", "The condition of having very little money or resources.", "Education can help reduce poverty."],
+      ["Wealth", "noun", "boylik", "богатство", "A large amount of money or valuable possessions.", "Wealth is not always equally distributed."],
+      ["Social class", "noun", "ijtimoiy tabaqa", "социальный класс", "A group of people with a similar economic or social position.", "Social class can influence opportunities."],
+      ["Community", "noun", "hamjamiyat", "сообщество", "A group of people living in or sharing an area or interest.", "The community organised a volunteer project."],
+      ["Reform", "noun", "islohot", "реформа", "A change intended to improve a system.", "Education reform requires careful planning."]
+    ]
+  }
+];
+
+preAdvancedSetsPart4.forEach(set => {
+  window.VOCAB_SETS.push(
+    createVocabSet("Pre-Advanced", set.name, set.words)
+  );
+});
+
+console.log("EIZ Pre-Advanced vocabulary: 200 words loaded.");
