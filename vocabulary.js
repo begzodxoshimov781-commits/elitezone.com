@@ -997,3 +997,68 @@ preAdvancedSetsPart6.forEach(set => {
 });
 
 console.log("EIZ Pre-Advanced vocabulary: 300 words loaded.");
+const preAdvancedSetsPart7 = [
+  {
+    name: "Media, Communication and Journalism",
+    words: [
+      ["Journalism", "noun", "Jurnalistika", "Журналистика", "The activity of collecting and reporting news.", "Journalism plays an important role in modern society."],
+      ["Journalist", "noun", "Jurnalist", "Журналист", "A person who reports news.", "The journalist interviewed several witnesses."],
+      ["Broadcast", "verb/noun", "Efirga uzatmoq; eshittirish", "Транслировать; передача", "To transmit information through television or radio.", "The interview was broadcast worldwide."],
+      ["Broadcasting", "noun", "Efirga uzatish", "Вещание", "The transmission of programmes by radio or television.", "Digital broadcasting has become increasingly popular."],
+      ["Headline", "noun", "Sarlavha", "Заголовок", "The title of a newspaper or news article.", "The headline attracted many readers."],
+      ["Coverage", "noun", "Yoritish; qamrov", "Освещение; охват", "The reporting of a particular event or subject.", "The election received extensive media coverage."],
+      ["Editorial", "noun/adjective", "Tahririy maqola; tahririyatga oid", "Редакционная статья; редакционный", "An article expressing a publication's opinion.", "The newspaper published an editorial on education."],
+      ["Correspondent", "noun", "Muxbir", "Корреспондент", "A journalist who reports from a particular location.", "The foreign correspondent reported from Europe."],
+      ["Press conference", "noun", "Matbuot anjumani", "Пресс-конференция", "A meeting where information is given to journalists.", "The minister held a press conference."],
+      ["Publicity", "noun", "Ommaviy e'tibor; reklama", "Огласка; реклама", "Attention given to someone or something by the media.", "The campaign received considerable publicity."],
+      ["Censorship", "noun", "Senzura", "Цензура", "The control of information that people can access.", "Censorship can restrict freedom of expression."],
+      ["Censor", "verb/noun", "Senzura qilmoq; senzura qiluvchi", "Цензурировать; цензор", "To examine and remove information considered unacceptable.", "Some governments censor online content."],
+      ["Propaganda", "noun", "Targ‘ibot", "Пропаганда", "Information designed to influence public opinion.", "Citizens should learn to recognise propaganda."],
+      ["Misinformation", "noun", "Noto‘g‘ri ma'lumot", "Дезинформация; ложная информация", "False information spread without necessarily intending harm.", "Misinformation can spread rapidly online."],
+      ["Disinformation", "noun", "Ataylab tarqatilgan yolg‘on ma'lumot", "Дезинформация", "False information deliberately spread to deceive people.", "Disinformation may influence public debates."],
+      ["Credibility", "noun", "Ishonchlilik", "Достоверность; доверие", "The quality of being trusted and believed.", "Reliable sources improve a newspaper's credibility."],
+      ["Credible", "adjective", "Ishonchli", "Достоверный; заслуживающий доверия", "Believable and worthy of trust.", "The article provides credible evidence."],
+      ["Reliable source", "noun", "Ishonchli manba", "Надёжный источник", "A source that provides accurate information.", "Researchers should use reliable sources."],
+      ["Fact-checking", "noun", "Faktlarni tekshirish", "Проверка фактов", "The process of verifying whether information is accurate.", "Fact-checking helps prevent the spread of false claims."],
+      ["Verify", "verb", "Tasdiqlamoq; tekshirmoq", "Проверять; подтверждать", "To establish that information is true or accurate.", "Always verify information before sharing it."],
+      ["Rumour", "noun", "Mish-mish", "Слух", "Information that may not be true and is spread informally.", "A rumour spread throughout the school."],
+      ["Controversy", "noun", "Bahsli masala; munozara", "Спор; противоречие", "Public disagreement about an issue.", "The article caused considerable controversy."],
+      ["Controversial", "adjective", "Bahs-munozarali", "Спорный", "Causing strong public disagreement.", "The documentary addressed a controversial subject."],
+      ["Public opinion", "noun", "Jamoatchilik fikri", "Общественное мнение", "The views held by a large group of people.", "Social media can influence public opinion."],
+      ["Audience", "noun", "Tomoshabinlar; auditoriya", "Аудитория", "The people who watch, read or listen to something.", "The programme attracted a large audience."],
+      ["Viewership", "noun", "Tomoshabinlar soni", "Количество зрителей", "The number of people who watch a programme.", "The show's viewership increased significantly."],
+      ["Readership", "noun", "O‘quvchilar auditoriyasi", "Читательская аудитория", "The people who read a publication.", "The newspaper has a growing readership."],
+      ["Subscription", "noun", "Obuna", "Подписка", "An arrangement to receive a publication or service regularly.", "The magazine offers an annual subscription."],
+      ["Subscriber", "noun", "Obunachi", "Подписчик", "A person who pays to receive a service or publication.", "The channel gained thousands of subscribers."],
+      ["Platform", "noun", "Platforma", "Платформа", "A digital service where people share or access content.", "The platform allows users to publish videos."],
+      ["Content creator", "noun", "Kontent yaratuvchi", "Создатель контента", "A person who produces material for digital platforms.", "Content creators often communicate with their audiences."],
+      ["Influencer", "noun", "Ijtimoiy tarmoq ta'sir ko‘rsatuvchisi", "Инфлюенсер", "A person who influences others through online platforms.", "Influencers can shape consumer preferences."],
+      ["Viral", "adjective", "Tez ommalashadigan", "Вирусный; быстро распространяющийся", "Becoming popular or widely shared very quickly.", "The video went viral overnight."],
+      ["Algorithm", "noun", "Algoritm", "Алгоритм", "A set of rules used by a computer to process information.", "Social media algorithms recommend content."],
+      ["Engagement", "noun", "Faollik; jalb etilish", "Вовлечённость", "The level of interaction with online content.", "The post received high audience engagement."],
+      ["Interaction", "noun", "O‘zaro aloqa", "Взаимодействие", "Communication or activity between people or systems.", "Online interaction has changed communication."],
+      ["Commentary", "noun", "Sharh; izoh", "Комментарий; обзор", "Opinions or explanations about an event or subject.", "The expert provided political commentary."],
+      ["Documentary", "noun", "Hujjatli film", "Документальный фильм", "A film or programme presenting factual information.", "We watched a documentary about climate change."],
+      ["Publication", "noun", "Nashr", "Публикация; издание", "A book, magazine or other published material.", "The research appeared in an academic publication."],
+      ["Publisher", "noun", "Nashriyotchi", "Издатель", "A person or company that produces publications.", "The publisher released a new edition."],
+      ["Press release", "noun", "Matbuot bayonoti", "Пресс-релиз", "An official statement given to the media.", "The organisation issued a press release."],
+      ["Exclusive", "adjective/noun", "Eksklyuziv; maxsus", "Эксклюзивный; эксклюзив", "Available to or reported by only one source.", "The journalist secured an exclusive interview."],
+      ["Investigative journalism", "noun", "Surishtiruv jurnalistikasi", "Журналистское расследование", "Journalism that examines hidden or complex issues.", "Investigative journalism can expose corruption."],
+      ["Privacy", "noun", "Shaxsiy hayot daxlsizligi", "Конфиденциальность; частная жизнь", "The right to keep personal information private.", "People are increasingly concerned about online privacy."],
+      ["Defamation", "noun", "Tuhmat; obro‘sizlantirish", "Клевета; диффамация", "A false statement that damages someone's reputation.", "Journalists must avoid defamation."],
+      ["Stereotype", "noun", "Qolip fikr", "Стереотип", "A fixed and oversimplified idea about a group.", "The article challenged common stereotypes."],
+      ["Bias", "noun", "Bir tomonlama qarash", "Предвзятость", "An unfair preference for or against something.", "Readers should recognise bias in news reports."],
+      ["Biased", "adjective", "Bir tomonlama; xolis bo‘lmagan", "Предвзятый", "Showing unfair support for one side.", "The report appeared biased."],
+      ["Objective", "adjective", "Xolis; obyektiv", "Объективный", "Based on facts rather than personal feelings.", "Journalists should aim to provide objective reporting."],
+      ["Sensationalism", "noun", "Shov-shuvga asoslangan yoritish", "Сенсационность", "The use of shocking information to attract attention.", "Sensationalism can reduce the quality of journalism."]
+    ]
+  }
+];
+
+preAdvancedSetsPart7.forEach(set => {
+  window.VOCAB_SETS.push(
+    createVocabSet("Pre-Advanced", set.name, set.words)
+  );
+});
+
+console.log("EIZ Pre-Advanced vocabulary: 350 words loaded.");
