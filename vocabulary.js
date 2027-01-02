@@ -1322,3 +1322,69 @@ advancedSetsPart1.forEach(set => {
 });
 
 console.log("EIZ Advanced vocabulary: 50 words loaded.");
+const advancedSetsPart2 = [
+  {
+    name: "Politics, Power and International Relations",
+    words: [
+      ["Sovereignty", "noun", "Suverenitet; mustaqillik", "Суверенитет", "The authority of a state to govern itself independently.", "National sovereignty is a central principle of international law."],
+      ["Sovereign", "adjective/noun", "Suveren; mustaqil davlat", "Суверенный; государь", "Having supreme authority over a territory.", "Every sovereign state has the right to make its own laws."],
+      ["Diplomacy", "noun", "Diplomatiya", "Дипломатия", "The management of relations between countries through negotiation.", "Diplomacy can prevent international disputes from escalating."],
+      ["Diplomatic", "adjective", "Diplomatik", "Дипломатический", "Relating to relations between countries or tactful communication.", "A diplomatic approach helped resolve the disagreement."],
+      ["Diplomat", "noun", "Diplomat", "Дипломат", "An official who represents a country abroad.", "The diplomat attended the international summit."],
+      ["Bilateral", "adjective", "Ikki tomonlama", "Двусторонний", "Involving two countries or parties.", "The countries signed a bilateral trade agreement."],
+      ["Multilateral", "adjective", "Ko‘p tomonlama", "Многосторонний", "Involving several countries or parties.", "Multilateral cooperation is necessary to address global challenges."],
+      ["Unilateral", "adjective", "Bir tomonlama", "Односторонний", "Taken by one country or party without agreement from others.", "The unilateral decision attracted international criticism."],
+      ["Geopolitics", "noun", "Geosiyosat", "Геополитика", "The influence of geography on international politics.", "Energy resources often shape geopolitics."],
+      ["Geopolitical", "adjective", "Geosiyosiy", "Геополитический", "Relating to the political importance of geographical factors.", "The region has considerable geopolitical significance."],
+      ["Hegemony", "noun", "Ustunlik; gegemonlik", "Гегемония", "Dominance or leadership exercised by one state or group.", "The country sought to maintain its regional hegemony."],
+      ["Hegemonic", "adjective", "Gegemonlikka oid", "Гегемонистский", "Relating to dominance or control over others.", "Hegemonic powers can influence international institutions."],
+      ["Autocracy", "noun", "Avtokratiya; yakka hokimlik", "Автократия", "A system of government controlled by one ruler.", "Autocracy concentrates political power in a single authority."],
+      ["Autocratic", "adjective", "Avtokratik; yakka hokimlikka asoslangan", "Автократический", "Exercising power without meaningful public participation.", "Autocratic governments often restrict political opposition."],
+      ["Authoritarianism", "noun", "Avtoritarizm", "Авторитаризм", "A system that prioritises strong central authority and limits political freedoms.", "Authoritarianism can weaken democratic institutions."],
+      ["Authoritarian", "adjective", "Avtoritar", "Авторитарный", "Expecting strict obedience to authority.", "Authoritarian leadership can limit public debate."],
+      ["Totalitarianism", "noun", "Totalitarizm", "Тоталитаризм", "A system in which the state seeks extensive control over society.", "Totalitarianism severely restricts individual freedoms."],
+      ["Democratic", "adjective", "Demokratik", "Демократический", "Based on public participation and political equality.", "Democratic institutions require public accountability."],
+      ["Legitimacy", "noun", "Qonuniylik; qonuniy hokimiyat", "Легитимность", "The acceptance of authority as rightful or justified.", "Public trust is important for political legitimacy."],
+      ["Legitimate", "adjective", "Qonuniy; asosli", "Законный; легитимный", "Lawful or justified according to accepted principles.", "Citizens have legitimate concerns about public services."],
+      ["Governance", "noun", "Boshqaruv tizimi", "Управление; государственное управление", "The process of directing and managing an organisation or country.", "Effective governance promotes economic stability."],
+      ["Governance framework", "noun", "Boshqaruv tizimi asoslari", "Система управления", "A structure of rules and processes guiding decision-making.", "A transparent governance framework improves accountability."],
+      ["Bureaucracy", "noun", "Byurokratiya", "Бюрократия", "A system of administration involving formal procedures and officials.", "Excessive bureaucracy can delay public projects."],
+      ["Bureaucratic", "adjective", "Byurokratik", "Бюрократический", "Relating to complicated administrative procedures.", "Bureaucratic obstacles discourage small businesses."],
+      ["Diplomatic immunity", "noun", "Diplomatik daxlsizlik", "Дипломатический иммунитет", "Legal protection granted to certain diplomatic representatives.", "Diplomatic immunity is governed by international agreements."],
+      ["Treaty", "noun", "Xalqaro shartnoma", "Договор", "A formal agreement between countries.", "The treaty established a framework for cooperation."],
+      ["Convention", "noun", "Konvensiya; xalqaro bitim", "Конвенция", "A formal international agreement or established practice.", "The convention sets standards for protecting human rights."],
+      ["Ratify", "verb", "Rasmiy tasdiqlamoq", "Ратифицировать", "To formally approve an agreement or treaty.", "The parliament voted to ratify the agreement."],
+      ["Ratification", "noun", "Rasmiy tasdiqlash", "Ратификация", "The formal approval of an agreement.", "The treaty requires parliamentary ratification."],
+      ["Sanction", "noun/verb", "Sanksiya; cheklov", "Санкция", "An official measure imposed to influence a country's behaviour.", "Economic sanctions can affect international trade."],
+      ["Embargo", "noun", "Savdo taqiqi; embargo", "Эмбарго", "An official restriction on trade with a country.", "The embargo disrupted several supply chains."],
+      ["Mediation", "noun", "Vositachilik", "Посредничество", "The process of helping opposing parties reach an agreement.", "International mediation may help settle disputes."],
+      ["Mediator", "noun", "Vositachi", "Посредник", "A person who helps opposing parties negotiate.", "The mediator proposed a neutral negotiation process."],
+      ["Arbitration", "noun", "Hakamlik orqali nizoni hal qilish", "Арбитраж", "A process in which an independent person settles a dispute.", "The companies agreed to resolve the dispute through arbitration."],
+      ["Negotiation", "noun", "Muzokara", "Переговоры", "A discussion intended to reach an agreement.", "Successful negotiation requires patience and compromise."],
+      ["Negotiator", "noun", "Muzokarachi", "Переговорщик", "A person who conducts formal discussions to reach an agreement.", "The negotiator presented a revised proposal."],
+      ["Compromise", "noun/verb", "Murosa; kelishuv", "Компромисс", "An agreement in which each side accepts some conditions.", "Both parties reached a compromise."],
+      ["Concession", "noun", "Yon berish; murosa", "Уступка", "Something accepted or given up during negotiations.", "The agreement required concessions from both sides."],
+      ["Reconciliation", "noun", "Yarashuv; munosabatlarni tiklash", "Примирение", "The restoration of friendly relations after disagreement.", "National reconciliation can support long-term peace."],
+      ["Bipartisan", "adjective", "Ikki siyosiy partiya qo‘llab-quvvatlagan", "Двухпартийный", "Supported by two major political parties.", "The proposal received bipartisan support."],
+      ["Coalition", "noun", "Koalitsiya; ittifoq", "Коалиция", "An alliance formed by different groups or parties.", "Several parties formed a coalition government."],
+      ["Coalition government", "noun", "Koalitsion hukumat", "Коалиционное правительство", "A government formed by multiple political parties.", "The coalition government introduced several reforms."],
+      ["Constituency", "noun", "Saylov okrugi; saylovchilar guruhi", "Избирательный округ", "A group of voters represented by an elected official.", "The representative met members of the constituency."],
+      ["Referendum", "noun", "Referendum", "Референдум", "A public vote on a particular political question.", "The constitutional amendment was put to a referendum."],
+      ["Franchise", "noun", "Saylov huquqi", "Избирательное право", "The right to vote in public elections.", "Expanding the franchise increased political participation."],
+      ["Incumbent", "noun/adjective", "Amaldagi rahbar; amaldagi lavozim egasi", "Действующий руководитель", "A person currently holding an official position.", "The incumbent president announced new reforms."],
+      ["Opposition", "noun", "Muxolifat", "Оппозиция", "Political parties or groups that challenge the government.", "The opposition demanded greater transparency."],
+      ["Dissent", "noun/verb", "Norozilik; qarshi fikr bildirmoq", "Несогласие; выражать несогласие", "The expression of disagreement with an official view.", "Political dissent is an important part of public debate."],
+      ["Dissenting", "adjective", "Qarshi fikrdagi", "Несогласный", "Expressing disagreement with an established opinion.", "The judge issued a dissenting opinion."],
+      ["Political pluralism", "noun", "Siyosiy plyuralizm", "Политический плюрализм", "The coexistence of different political opinions and groups.", "Political pluralism encourages a diversity of perspectives."]
+    ]
+  }
+];
+
+advancedSetsPart2.forEach(set => {
+  window.VOCAB_SETS.push(
+    createVocabSet("Advanced", set.name, set.words)
+  );
+});
+
+console.log("EIZ Advanced vocabulary: 100 words loaded.");
+Add Advanced vocabulary database - Part 2 (50 words)
