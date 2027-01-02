@@ -1452,3 +1452,68 @@ advancedSetsPart3.forEach(set => {
 });
 
 console.log("EIZ Advanced vocabulary: 150 words loaded.");
+const advancedSetsPart4 = [
+  {
+    name: "Science, Research and Intellectual Development",
+    words: [
+      ["Empirical", "adjective", "Tajriba va kuzatuvga asoslangan", "Эмпирический", "Based on observation or experiments rather than theory alone.", "The researchers collected empirical evidence."],
+      ["Empiricism", "noun", "Empirizm; tajribaga asoslangan bilim", "Эмпиризм", "The theory that knowledge comes primarily from experience.", "Empiricism emphasises observation and experimentation."],
+      ["Hypothesis", "noun", "Ilmiy faraz", "Гипотеза", "A proposed explanation that can be tested.", "The scientists developed a hypothesis."],
+      ["Hypothesise", "verb", "Faraz qilmoq", "Выдвигать гипотезу", "To suggest an explanation that can be tested.", "Researchers hypothesise that sleep affects memory."],
+      ["Theoretical", "adjective", "Nazariy", "Теоретический", "Based on ideas rather than practical application.", "The research challenges existing theoretical assumptions."],
+      ["Theorise", "verb", "Nazariya ishlab chiqmoq", "Теоретизировать", "To develop an explanation based on ideas and reasoning.", "Scientists theorise about the origins of the universe."],
+      ["Methodology", "noun", "Tadqiqot metodologiyasi", "Методология", "The system of methods used in research.", "The study employed a rigorous methodology."],
+      ["Methodological", "adjective", "Metodologik", "Методологический", "Relating to research methods and procedures.", "The researchers addressed methodological limitations."],
+      ["Quantitative", "adjective", "Miqdoriy", "Количественный", "Involving numerical data and measurements.", "The study used quantitative research methods."],
+      ["Qualitative", "adjective", "Sifatga oid", "Качественный", "Involving descriptions, experiences and non-numerical information.", "Qualitative interviews revealed personal experiences."],
+      ["Variable", "noun/adjective", "O‘zgaruvchi; o‘zgaruvchan", "Переменная; изменчивый", "A factor that can change in an experiment or study.", "Age was an important variable in the research."],
+      ["Correlation", "noun", "O‘zaro bog‘liqlik", "Корреляция", "A relationship between two or more factors.", "The study identified a correlation between exercise and well-being."],
+      ["Correlate", "verb", "O‘zaro bog‘liq bo‘lmoq", "Коррелировать", "To have a relationship with another factor.", "Income levels may correlate with educational opportunities."],
+      ["Causation", "noun", "Sababiy bog‘lanish", "Причинно-следственная связь", "The relationship in which one event causes another.", "Correlation does not necessarily establish causation."],
+      ["Causal", "adjective", "Sababiy", "Причинный", "Relating to the cause of something.", "Researchers examined the causal relationship between the variables."],
+      ["Inference", "noun", "Mantiqiy xulosa", "Умозаключение", "A conclusion reached using available evidence.", "The findings support a reasonable inference."],
+      ["Infer", "verb", "Xulosa chiqarmoq", "Делать вывод", "To reach a conclusion from evidence or reasoning.", "Scientists infer patterns from experimental results."],
+      ["Deduction", "noun", "Deduksiya; mantiqiy xulosa", "Дедукция", "A conclusion reached through logical reasoning.", "The argument relies on logical deduction."],
+      ["Deductive", "adjective", "Deduktiv; mantiqiy xulosa chiqarishga oid", "Дедуктивный", "Based on reasoning from general principles to specific conclusions.", "Deductive reasoning is used in mathematical proofs."],
+      ["Induction", "noun", "Induksiya; xususiy holatlardan umumiy xulosa", "Индукция", "Reasoning from specific observations to general conclusions.", "Induction helps researchers develop general explanations."],
+      ["Inductive", "adjective", "Induktiv", "Индуктивный", "Based on specific observations used to form general conclusions.", "The researcher adopted an inductive approach."],
+      ["Scrutiny", "noun", "Sinchkov tekshiruv", "Тщательное изучение", "Careful and detailed examination.", "The proposal underwent close academic scrutiny."],
+      ["Scrutinise", "verb", "Sinchiklab tekshirmoq", "Тщательно изучать", "To examine something very carefully.", "Experts scrutinised the research findings."],
+      ["Rigorous", "adjective", "Qat'iy; puxta; sinchkov", "Строгий; тщательный", "Extremely thorough, careful and accurate.", "The study followed a rigorous research process."],
+      ["Rigour", "noun", "Puxtalik; qat'iylik", "Строгость; тщательность", "The quality of being thorough and precise.", "Academic rigour strengthens scientific credibility."],
+      ["Replicate", "verb", "Takrorlamoq; qayta amalga oshirmoq", "Воспроизводить", "To repeat an experiment or study to check its findings.", "Other scientists attempted to replicate the experiment."],
+      ["Replication", "noun", "Qayta takrorlash", "Воспроизведение", "The process of repeating research to verify results.", "Replication is essential for scientific reliability."],
+      ["Replicable", "adjective", "Takrorlash mumkin bo‘lgan", "Воспроизводимый", "Able to be repeated with similar results.", "The experiment should produce replicable results."],
+      ["Reproducibility", "noun", "Qayta hosil qilish imkoniyati", "Воспроизводимость", "The ability to obtain consistent results through repeated research.", "Reproducibility is a key scientific principle."],
+      ["Validity", "noun", "Haqiqiylik; asoslanganlik", "Достоверность; валидность", "The extent to which something measures what it should.", "The researchers questioned the validity of the results."],
+      ["Valid", "adjective", "Asosli; haqiqiy", "Обоснованный; действительный", "Based on sound reasoning or acceptable evidence.", "The conclusion is supported by valid evidence."],
+      ["Reliability", "noun", "Ishonchlilik", "Надёжность", "The consistency of results or measurements.", "Reliability is important in experimental research."],
+      ["Reliable", "adjective", "Ishonchli", "Надёжный", "Producing consistent and dependable results.", "The instrument provides reliable measurements."],
+      ["Limitation", "noun", "Cheklov; kamchilik", "Ограничение", "A factor that restricts the scope or effectiveness of something.", "The researchers acknowledged several limitations."],
+      ["Constraint", "noun", "Cheklov; to‘siq", "Ограничение; препятствие", "A restriction that limits available choices or actions.", "Limited funding was a major research constraint."],
+      ["Constrain", "verb", "Cheklamoq", "Ограничивать", "To restrict someone's actions or possibilities.", "Financial difficulties can constrain scientific progress."],
+      ["Anomaly", "noun", "Me'yordan chetga chiqish; noodatiy holat", "Аномалия", "Something that differs from what is normal or expected.", "The researchers investigated an unusual anomaly."],
+      ["Anomalous", "adjective", "Noodatiy; me'yordan chetga chiqqan", "Аномальный", "Different from what is expected or usual.", "The experiment produced anomalous results."],
+      ["Outlier", "noun", "Umumiy ko‘rsatkichlardan keskin farq qiluvchi qiymat", "Выброс; нетипичное значение", "A data point that differs greatly from others.", "One outlier affected the average score."],
+      ["Discrepancy", "noun", "Nomuvofiqlik; tafovut", "Расхождение; несоответствие", "A difference between two things that should be similar.", "The report revealed a discrepancy in the data."],
+      ["Discrepant", "adjective", "Bir-biriga mos kelmaydigan", "Расходящийся; несоответствующий", "Showing a difference or inconsistency.", "The researchers examined discrepant findings."],
+      ["Extrapolate", "verb", "Mavjud ma'lumotdan kelib chiqib taxmin qilmoq", "Экстраполировать", "To estimate unknown information using known data.", "Scientists extrapolate future trends from current observations."],
+      ["Extrapolation", "noun", "Mavjud ma'lumot asosida taxmin qilish", "Экстраполяция", "An estimate based on extending known information.", "The prediction involved some degree of extrapolation."],
+      ["Provisional", "adjective", "Vaqtinchalik; dastlabki", "Предварительный; временный", "Arranged or accepted for the present but not final.", "The researchers published provisional findings."],
+      ["Tentative", "adjective", "Taxminiy; qat'iy bo‘lmagan", "Предварительный; неуверенный", "Not yet certain or fully developed.", "The conclusions remain tentative."],
+      ["Preliminary", "adjective", "Dastlabki", "Предварительный", "Occurring before a more complete investigation.", "Preliminary results suggest a possible connection."],
+      ["Conclusive", "adjective", "Aniq va yakuniy xulosa beruvchi", "Окончательный; убедительный", "Providing a definite answer or result.", "The experiment did not produce conclusive evidence."],
+      ["Inconclusive", "adjective", "Aniq xulosaga olib kelmaydigan", "Неубедительный; неопределённый", "Not leading to a definite conclusion.", "The findings were inconclusive due to limited data."],
+      ["Peer review", "noun", "Ilmiy ekspertlar tekshiruvi", "Рецензирование", "Evaluation of academic work by other specialists.", "Peer review helps maintain research standards."],
+      ["Peer-reviewed", "adjective", "Ilmiy ekspertlar tomonidan tekshirilgan", "Прошедший рецензирование", "Evaluated by experts before publication.", "The article appeared in a peer-reviewed journal."]
+    ]
+  }
+];
+
+advancedSetsPart4.forEach(set => {
+  window.VOCAB_SETS.push(
+    createVocabSet("Advanced", set.name, set.words)
+  );
+});
+
+console.log("EIZ Advanced vocabulary: 200 words loaded.");
